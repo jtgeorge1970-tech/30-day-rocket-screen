@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-01T11:20:18.928323+00:00",
+  "recorded_at": "2026-12-01T18:16:10.144984+00:00",
   "market_asof": "2026-11-30",
   "qualified_cohorts": 36,
   "all_prediction_files": 46,
-  "attempts": 185,
+  "attempts": 186,
   "cohort_rows": 5195,
   "outcome_counts": {
     "MATURE": 9210,
@@ -317,7 +317,8 @@
     "attempts/20261128T041218588237Z.json": "55d6f2a395cf93ebafc843479bb8698a6fa9ae5beea626e546fddc0847a9671f",
     "attempts/20261128T092303416275Z.json": "bc27b9ad2c3c2f3778eed8bfd42688d26eec0fc153e29c8de9fdbfa94bb1c016",
     "attempts/20261128T121445853496Z.json": "8861a36e407bbe8774517fce4bada30a03f87182ef6a06622d0c1f994cb59342",
-    "attempts/20261201T111026231081Z.json": "18c5c9973dbe2334e9cac99833882dcffeae034ca424f1686a1e20647f3fbded"
+    "attempts/20261201T111026231081Z.json": "18c5c9973dbe2334e9cac99833882dcffeae034ca424f1686a1e20647f3fbded",
+    "attempts/20261201T180254390533Z.json": "80611494c639b8e9f786c4126eceefc99a1b9f6db65390f2e1332c8cd44695e3"
   },
   "control_unchanged": {
     "cursor": 3600,
@@ -375,7 +376,11 @@
       "UTZ",
       "VABK",
       "ACH",
-      "IPFX"
+      "IPFX",
+      "INM",
+      "SCNI",
+      "SNTI",
+      "SOS"
     ],
     "last_session": "2026-11-30"
   },

@@ -1,7 +1,7 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-01T11:20:18.928323+00:00
-Market as-of: 2026-11-30; qualified cohorts: 36; cohort rows: 5195; attempts retained: 185.
+Audit UTC: 2026-12-01T18:16:10.144984+00:00
+Market as-of: 2026-11-30; qualified cohorts: 36; cohort rows: 5195; attempts retained: 186.
 Outcome counts: {'MATURE': 9210, 'PENDING': 12014, 'CORPORATE_ACTION_REVIEW': 73, 'MISSING_SESSIONS': 23, 'INELIGIBLE_DATA': 4655}.
 Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 125, 'selected': 179}.
 Cycle ledger: {'complete_signal_cohorts': 36, 'pending_entries': 5, 'open_positions': 38, 'closed_trades': 45, 'benchmark_pairs': 45, 'review_trades': 0}.
@@ -51,7 +51,7 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 | NOVT | 55.859 | CANDIDATE |
 
 ## Source failures
-- WPRT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- WPRT: ValueError: EMPTY_PROVIDER_RESPONSE
 - DYNC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BKH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BIPC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -59,41 +59,41 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - BWMN: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - SB.PRD: ValueError: EMPTY_PROVIDER_RESPONSE
 - MET.PRA: ValueError: EMPTY_PROVIDER_RESPONSE
-- WKEY: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- ACVA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- CBZ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- MIMI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- BZH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- NATH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- WALD: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- LRHC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- WKEY: ValueError: EMPTY_PROVIDER_RESPONSE
+- ACVA: ValueError: EMPTY_PROVIDER_RESPONSE
+- CBZ: ValueError: EMPTY_PROVIDER_RESPONSE
+- MIMI: ValueError: EMPTY_PROVIDER_RESPONSE
+- BZH: ValueError: EMPTY_PROVIDER_RESPONSE
+- NATH: ValueError: EMPTY_PROVIDER_RESPONSE
+- WALD: ValueError: EMPTY_PROVIDER_RESPONSE
+- LRHC: ValueError: EMPTY_PROVIDER_RESPONSE
 - WFC.PRL: ValueError: EMPTY_PROVIDER_RESPONSE
-- INDV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INDV: ValueError: EMPTY_PROVIDER_RESPONSE
 - MAMK: ValueError: EMPTY_PROVIDER_RESPONSE
 - MS.PRF: ValueError: EMPTY_PROVIDER_RESPONSE
-- PSKY: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- PSKY: ValueError: EMPTY_PROVIDER_RESPONSE
 - ALL.PRI: ValueError: EMPTY_PROVIDER_RESPONSE
 - USB.PRH: ValueError: EMPTY_PROVIDER_RESPONSE
-- ACA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- QRVO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- PERF: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- ACA: ValueError: EMPTY_PROVIDER_RESPONSE
+- QRVO: ValueError: EMPTY_PROVIDER_RESPONSE
+- PERF: ValueError: EMPTY_PROVIDER_RESPONSE
 - GAM.PRB: ValueError: EMPTY_PROVIDER_RESPONSE
 - SPG.PRJ: ValueError: EMPTY_PROVIDER_RESPONSE
 - GS.PRA: ValueError: EMPTY_PROVIDER_RESPONSE
-- NVNI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- NVNI: ValueError: EMPTY_PROVIDER_RESPONSE
 - SB.PRC: ValueError: EMPTY_PROVIDER_RESPONSE
-- SLP: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- SLP: ValueError: EMPTY_PROVIDER_RESPONSE
 - WBD: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- LNAI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- KVUE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- LNAI: ValueError: EMPTY_PROVIDER_RESPONSE
+- KVUE: ValueError: EMPTY_PROVIDER_RESPONSE
 - ADIL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- CCXI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- CCXI: ValueError: EMPTY_PROVIDER_RESPONSE
 - GNTA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - ALDF: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - MGPI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - ITGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - VSME: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- IBO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- IBO: ValueError: EMPTY_PROVIDER_RESPONSE
 - KAZR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - KNRX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - LXFR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -105,5 +105,9 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - VABK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - ACH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - IPFX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
+- SCNI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SNTI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SOS: ValueError: EMPTY_PROVIDER_RESPONSE
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.
