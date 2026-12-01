@@ -1,56 +1,57 @@
 # OFTS daily research
 
-Market session: 2026-11-27
-Selected: 177; refreshed: 123; refresh errors: 54
-Qualified prediction cohorts saved: 35; current coverage: 123/177
-Outcome counts: {'CORPORATE_ACTION_REVIEW': 69, 'INELIGIBLE_DATA': 4370, 'MATURE': 8738, 'MISSING_SESSIONS': 23, 'PENDING': 11880}
-Cycle fingerprints saved: 122/203
-Signal states: BUY=10, SELL=0, NO_TRADE=193
-Cycle ledger: pending entries=9; open positions=29; closed trades=45; SPY pairs=45
+Market session: 2026-11-30
+Selected: 179; refreshed: 125; refresh errors: 54
+Qualified prediction cohorts saved: 36; current coverage: 125/179
+Outcome counts: {'CORPORATE_ACTION_REVIEW': 73, 'INELIGIBLE_DATA': 4655, 'MATURE': 9210, 'MISSING_SESSIONS': 23, 'PENDING': 12014}
+Cycle fingerprints saved: 129/209
+Signal states: BUY=6, SELL=1, NO_TRADE=202
+Cycle ledger: pending entries=5; open positions=38; closed trades=45; SPY pairs=45
 Cycle-speed report card: READY; closed forward trades=45; groups=['MEDIUM_11_TO_25', 'SLOW_OVER_25']
-Score scale: theoretical 0-100; observed 11.688651812478852-67.91193702808391; validated BUY threshold=NONE
-Score distribution: {'BELOW_40': 19, '40_TO_49_999': 52, '50_TO_59_999': 44, '60_TO_69_999': 7, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
+Score scale: theoretical 0-100; observed 9.617016450414194-67.97558506004424; validated BUY threshold=NONE
+Score distribution: {'BELOW_40': 15, '40_TO_49_999': 56, '50_TO_59_999': 50, '60_TO_69_999': 8, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
 System actionability gate: RESEARCH_ONLY_NO_GO; OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED
 Production approval: NO. These are quality scores, not BUY signals.
 Experimental recent viability v0.5: last three minor swings, last three UP legs, old-outlier dominance, peak/trough spacing 10-40 sessions, adjacent 3-vs-3 amplitude/cadence, and hypothetical capture after costs; NOT validated.
-Experimental viable REVIEW=0; viability NO_TRADE=122
+Experimental viable REVIEW=1; viability NO_TRADE=128
 Experimental swing-health v0.1: last-four-leg stability and lower-high/lower-low deterioration (NOT validated for trading).
-Experimental swing-health NO_TRADE=101; REVIEW=21; INSUFFICIENT=82
+Experimental swing-health NO_TRADE=105; REVIEW=24; INSUFFICIENT=86
 Forward returns use next-session open, exclude dividends, and assume 0.20% round-trip costs.
 Overlapping observations are not independent trades. No portfolio win rate or drawdown claim.
 
 | Symbol | Score | Classification | Legacy signal | Swing health | Last 3 swings | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Repeatability | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Comparison | Cycle timing | Latest UP % | Old avg | Viability | Experimental review | Highs | Lows | Cycle sessions | Median swing | Confidence |
 |---|---:|---|---|---:|---|---:|---|---:|---:|---|---|---|---|---:|---:|---|
-| MWH | 67.912 | CANDIDATE | NO_TRADE | INSUFFICIENT | 9.842042335413549 | [15.21, 17.93, 9.84] | [9.76, 11.38, 13.52] | 1.3365853122913098 | 3 | STABLE_3_OF_3 | [3, 9, 5] | [9, 11, 17] | [4, 11, 2] | [12, 19, 5] | 0.3939393939393939 | STABLE_OR_MIXED | False | 9.842042335413549 | 11.421858318531408 | CYCLE_TIMING | NO_TRADE | INSUFFICIENT | INSUFFICIENT | 47.5 | 35.23344052246027 | HIGH |
-| WRBY | 63.416 | CANDIDATE | NO_TRADE | IRREGULAR | 14.200592976461513 | [11.01, 41.9, 8.87] | [18.71, 12.65, 6.29] | 0.8703031911300206 | 3 | STABLE_3_OF_3 | [8, 11, 7] | [9, 3, 9] | [6, 13, 9] | [10, 6, 8] | 1.0069444444444444 | STABLE_OR_MIXED | False | 8.873453820565746 | 13.52327415134402 | CYCLE_TIMING | NO_TRADE | MIXED | FALLING | 33.0 | 27.91928135796663 | HIGH |
-| TRNS | 63.339 | CANDIDATE | BUY | STABLE_RANGE | 9.145248611633328 | [9.97, 25.28, 9.15] | [13.37, 5.38, 7.42] | 1.3442016749303707 | 3 | STABLE_3_OF_3 | [6, 4, 3] | [17, 9, 12] | [6, 4, 11] | [9, 14, 4] | 0.5 | STABLE_OR_MIXED | False | 9.145248611633328 | 8.703646615928049 | CYCLE_TIMING | NO_TRADE | MIXED | MIXED | 34 | 17.870775968554845 | MEDIUM |
-| ASAN | 62.035 | CANDIDATE | BUY | IRREGULAR | 7.98668886511491 | [26.61, 21.91, 5.24] | [16.19, 22.3, 4.3] | 1.352700286712471 | 3 | STABLE_3_OF_3 | [16, 6, 8] | [12, 12, 4] | [13, 11, 14] | [16, 9, 5] | 1.0555555555555556 | STABLE_OR_MIXED | False | 5.244122076861135 | 15.000283902146172 | FADING | NO_TRADE | MIXED | MIXED | 33 | 26.84147887311239 | MEDIUM |
-| CLSK | 61.628 | CANDIDATE | NO_TRADE | IRREGULAR | 13.087941938589797 | [21.65, 5.18, 13.09] | [4.17, 10.42, 13.99] | 1.2554730345319052 | 3 | STABLE_3_OF_3 | [4, 2, 8] | [21, 5, 4] | [3, 3, 8] | [23, 6, 5] | 0.65 | STABLE_OR_MIXED | False | 13.087941938589797 | 12.457254952383144 | CYCLE_TIMING | NO_TRADE | MIXED | FALLING | 27 | 29.073334378324457 | MEDIUM |
-| YARW | 61.116 | CANDIDATE | NO_TRADE | DOWNTREND | 34.284257921351355 | [10.38, 4.41, 44.34] | [4.8, 6.09, 7.53] | 1.7048948678909543 | 2 | WATCH_2_OF_3 | [3, 5, 12] | [10, 5, 5] | [5, 9, 11] | [4, 5, 3] | 1.625 | DISSIPATING | False | 44.33822507470566 | 14.903910187398981 | WATCH | NO_TRADE | FALLING | FALLING | 36.5 | 44.85373798163754 | MEDIUM |
-| SMPL | 60.924 | CANDIDATE | NO_TRADE | STABLE_RANGE | 7.430826946479496 | [3.84, 36.31, 4.98] | [12.54, 3.66, 18.66] | 0.39717293579457325 | 1 | UNSTABLE | [4, 9, 6] | [11, 8, 22] | [4, 8, 12] | [12, 7, 19] | 0.606060606060606 | DISSIPATING | False | 4.979248284632765 | 9.88924246739229 | TOO_SMALL_UPSIDE | NO_TRADE | MIXED | MIXED | 37 | 18.296229912909233 | MEDIUM |
-| GLXY | 59.101 | CANDIDATE | NO_TRADE | DOWNTREND | 23.035445533438992 | [15.35, 23.04, 11.85] | [22.0, 7.7, 30.04] | 0.6977773326720461 | 3 | STABLE_3_OF_3 | [4, 6, 8] | [10, 21, 5] | [6, 3, 11] | [10, 23, 4] | 0.6 | DISSIPATING | False | 11.853831479972454 | 14.789359209428106 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 28 | 31.02357961284737 | MEDIUM |
-| SPGI | 59.055 | CANDIDATE | NO_TRADE | INSUFFICIENT | 14.272715050622754 | [7.88, 4.37, 24.7] | [6.24, 4.72, 4.3] | 1.6695164333270074 | 2 | WATCH_2_OF_3 | [11, 4, 43] | [8, 7, 13] | [12, 21, 35] | [9, 10, 7] | 1.8541666666666667 | DISSIPATING | False | 24.70293218258719 | 7.628868970437515 | WATCH | NO_TRADE | RISING | INSUFFICIENT | 35 | 12.362397606590037 | MEDIUM |
-| LEGN | 58.993 | CANDIDATE | NO_TRADE | STABLE_RANGE | 15.118485670071902 | [11.24, 21.92, 15.12] | [11.49, 10.11, 17.0] | 1.3152434398607804 | 3 | STABLE_3_OF_3 | [11, 9, 8] | [6, 10, 19] | [4, 11, 14] | [11, 12, 18] | 0.9083333333333333 | STABLE_OR_MIXED | False | 15.118485670071902 | 14.934835332052627 | CYCLE_TIMING | NO_TRADE | MIXED | FALLING | 43.5 | 24.778762331620573 | MEDIUM |
-| AKAM | 58.528 | CANDIDATE | NO_TRADE | DOWNTREND | 17.818606627850574 | [6.0, 14.14, 17.82] | [5.28, 5.39, 13.36] | 2.6259972073716815 | 3 | STABLE_3_OF_3 | [12, 12, 17] | [10, 8, 10] | [7, 13, 11] | [7, 9, 16] | 1.2111111111111112 | STABLE_OR_MIXED | False | 17.818606627850574 | 12.772893303530779 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 27 | 17.260784530300764 | MEDIUM |
-| ESNT | 58.379 | CANDIDATE | NO_TRADE | INSUFFICIENT | 3.7060436752457626 | [6.74, 8.31, 3.71] | [6.23, 3.06, 9.81] | 1.082920604364391 | 2 | UNSTABLE | [8, 11, 3] | [20, 6, 24] | [7, 12, 9] | [17, 21, 8] | 0.4647058823529412 | STABLE_OR_MIXED | False | 3.7060436752457626 | 7.271589781454671 | TOO_SMALL_UPSIDE | NO_TRADE | INSUFFICIENT | INSUFFICIENT | 53 | 12.641914967787642 | HIGH |
-| TT | 58.060 | CANDIDATE | NO_TRADE | DOWNTREND | 9.07400153593555 | [3.07, 3.63, 8.26] | [9.92, 2.73, 13.36] | 0.3663484686261195 | 1 | UNSTABLE | [6, 4, 11] | [11, 11, 33] | [6, 9, 11] | [15, 18, 21] | 0.5227272727272727 | DISSIPATING | False | 8.258798834697112 | 7.098494077273868 | TOO_SMALL_UPSIDE | NO_TRADE | FALLING | FALLING | 41 | 12.708995341084723 | MEDIUM |
-| SW | 57.987 | CANDIDATE | NO_TRADE | DOWNTREND | 12.050574200351338 | [10.17, 4.39, 12.05] | [5.55, 6.58, 4.78] | 1.8326494076968836 | 2 | WATCH_2_OF_3 | [19, 24, 6] | [5, 7, 9] | [25, 10, 17] | [4, 8, 15] | 2.419642857142857 | DISSIPATING | False | 12.050574200351338 | 10.26724368614649 | WATCH | NO_TRADE | FALLING | FALLING | 40 | 15.666353683374574 | MEDIUM |
-| SITM | 57.857 | CANDIDATE | NO_TRADE | IRREGULAR | 21.47603232950741 | [6.46, 33.12, 21.48] | [16.78, 7.85, 8.9] | 2.413013107129545 | 3 | STABLE_3_OF_3 | [4, 6, 8] | [11, 11, 5] | [3, 11, 2] | [17, 5, 6] | 0.5227272727272727 | STABLE_OR_MIXED | False | 21.47603232950741 | 14.977920422718327 | CYCLE_TIMING | NO_TRADE | FALLING | MIXED | 32 | 27.82944861320112 | MEDIUM |
-| CACC | 57.726 | CANDIDATE | BUY | IRREGULAR | 15.289628474476945 | [4.62, 7.15, 15.29] | [6.53, 7.07, 3.3] | 1.0950717066105202 | 2 | WATCH_2_OF_3 | [5, 5, 7] | [13, 27, 3] | [5, 4, 15] | [31, 9, 3] | 0.4700854700854701 | STABLE_OR_MIXED | False | 15.289628474476945 | 7.254804814247848 | WATCH | NO_TRADE | FALLING | FALLING | 29.0 | 14.342854817708329 | MEDIUM |
-| SMP | 57.579 | CANDIDATE | NO_TRADE | INSUFFICIENT | 3.083103898942907 | [2.91, 26.84, 2.73] | [7.53, 3.64, 12.21] | 0.38627950173654124 | 1 | UNSTABLE | [15, 27, 10] | [4, 3, 20] | [18, 24, 3] | [4, 16, 14] | 2.517857142857143 | DISSIPATING | False | 2.7312339569521393 | 7.518781088805409 | TOO_SMALL_UPSIDE | NO_TRADE | INSUFFICIENT | FALLING | 34.5 | 10.74892724482146 | HIGH |
-| ECG | 57.467 | CANDIDATE | NO_TRADE | DOWNTREND | 14.050055197740107 | [9.84, 23.01, 9.82] | [3.64, 21.53, 13.86] | 0.7102868229830571 | 3 | STABLE_3_OF_3 | [3, 6, 8] | [3, 17, 17] | [5, 4, 11] | [5, 3, 28] | 0.6764705882352942 | STABLE_OR_MIXED | False | 9.818520214160964 | 10.495417442166536 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 33 | 24.58437900733869 | MEDIUM |
-| TLN | 57.420 | CANDIDATE | NO_TRADE | STABLE_RANGE | 13.902963759783372 | [7.29, 22.28, 9.58] | [34.08, 6.38, 6.39] | 1.5009439453767632 | 3 | STABLE_3_OF_3 | [3, 7, 7] | [21, 4, 12] | [6, 3, 11] | [9, 17, 11] | 0.5643939393939394 | STABLE_OR_MIXED | False | 9.584876804487408 | 11.761330637123255 | CYCLE_TIMING | NO_TRADE | RISING | MIXED | 32 | 23.203330155509867 | MEDIUM |
-| SGI | 57.314 | CANDIDATE | BUY | DOWNTREND | 7.41393276469402 | [6.85, 12.36, 7.39] | [5.9, 6.67, 11.83] | 1.1080127767232346 | 3 | STABLE_3_OF_3 | [33, 9, 10] | [7, 6, 23] | [13, 16, 3] | [6, 19, 28] | 1.056390977443609 | STABLE_OR_MIXED | False | 7.394667453528592 | 9.23610396670457 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 44 | 20.52416090953542 | MEDIUM |
-| SGML | 57.184 | CANDIDATE | NO_TRADE | DOWNTREND | 14.36313617215552 | [7.87, 11.21, 14.36] | [18.3, 3.53, 12.97] | 0.8648232679139778 | 3 | STABLE_3_OF_3 | [6, 3, 10] | [11, 6, 8] | [3, 11, 2] | [9, 6, 7] | 0.5892857142857143 | STABLE_OR_MIXED | False | 14.36313617215552 | 15.523478670868316 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 24 | 25.388311193241208 | MEDIUM |
-| CD | 56.799 | CANDIDATE | NO_TRADE | DOWNTREND | 5.472637553583393 | [5.83, 9.84, 54.74] | [29.71, 32.16, 17.83] | 0.3310798357896869 | 3 | STABLE_3_OF_3 | [3, 7, 4] | [8, 5, 6] | [7, 3, 3] | [5, 9, 3] | 0.6333333333333333 | DISSIPATING | False | 54.73684705855779 | 19.809311654049683 | FADING | NO_TRADE | FALLING | FALLING | 15 | 34.63362346555654 | MEDIUM |
-| GAP | 56.319 | CANDIDATE | NO_TRADE | INSUFFICIENT | 9.557896664268096 | [5.48, 8.0, 3.49] | [16.71, 5.69, 3.84] | 0.9643884665975666 | 2 | UNSTABLE | [8, 4, 3] | [21, 5, 9] | [5, 3, 9] | [12, 8, 9] | 0.5 | STABLE_OR_MIXED | False | 3.491620186142308 | 9.517023241242113 | TOO_SMALL_UPSIDE | NO_TRADE | INSUFFICIENT | MIXED | 37.0 | 20.598169570933965 | MEDIUM |
-| MGY | 55.639 | CANDIDATE | NO_TRADE | DOWNTREND | 9.127960859404316 | [3.0, 13.2, 8.25] | [18.97, 5.41, 6.53] | 1.2632433271433978 | 2 | WATCH_2_OF_3 | [7, 24, 12] | [14, 8, 9] | [6, 28, 10] | [17, 5, 11] | 1.121212121212121 | STABLE_OR_MIXED | False | 8.24879061729189 | 8.069178542565018 | WATCH | NO_TRADE | FALLING | FALLING | 29 | 13.001615135593191 | MEDIUM |
-| USAU | 55.231 | CANDIDATE | NO_TRADE | INSUFFICIENT | 8.323137072530374 | [12.24, 13.14, 5.69] | [8.86, 8.17, 8.81] | 1.3896971586006994 | 3 | STABLE_3_OF_3 | [5, 3, 10] | [10, 12, 26] | [2, 11, 2] | [9, 29, 6] | 0.3194444444444444 | STABLE_OR_MIXED | False | 5.692109393722844 | 12.599765007779517 | CYCLE_TIMING | NO_TRADE | INSUFFICIENT | INSUFFICIENT | 37 | 28.34518755461911 | MEDIUM |
+| MWH | 67.976 | CANDIDATE | NO_TRADE | INSUFFICIENT | 9.842042335413549 | [15.21, 17.93, 9.84] | [9.76, 11.38, 13.52] | 1.3365853122913098 | 3 | STABLE_3_OF_3 | [3, 9, 5] | [9, 11, 17] | [4, 11, 2] | [12, 19, 5] | 0.3939393939393939 | STABLE_OR_MIXED | False | 9.842042335413549 | 11.421858318531408 | CYCLE_TIMING | NO_TRADE | INSUFFICIENT | INSUFFICIENT | 47.5 | 35.23344052246027 | HIGH |
+| TRNS | 63.256 | CANDIDATE | NO_TRADE | STABLE_RANGE | 9.145248611633328 | [9.97, 25.28, 9.15] | [13.37, 5.38, 7.42] | 1.3442016749303707 | 3 | STABLE_3_OF_3 | [6, 4, 3] | [17, 9, 12] | [6, 4, 11] | [9, 14, 4] | 0.5 | STABLE_OR_MIXED | False | 9.145248611633328 | 8.703646615928049 | CYCLE_TIMING | NO_TRADE | MIXED | MIXED | 34 | 17.870775968554845 | MEDIUM |
+| GAP | 62.463 | CANDIDATE | NO_TRADE | INSUFFICIENT | 9.557896664268096 | [5.48, 8.0, 3.49] | [16.71, 5.69, 3.84] | 0.9643884665975666 | 2 | UNSTABLE | [8, 4, 3] | [21, 5, 9] | [5, 3, 9] | [12, 8, 9] | 0.5 | STABLE_OR_MIXED | False | 3.491620186142308 | 9.514671418958427 | TOO_SMALL_UPSIDE | NO_TRADE | INSUFFICIENT | MIXED | 33.5 | 18.83983656332584 | HIGH |
+| ASAN | 61.952 | CANDIDATE | NO_TRADE | IRREGULAR | 13.151926162682571 | [21.91, 5.24, 13.15] | [22.3, 4.3, 26.61] | 0.5896922926312006 | 3 | STABLE_3_OF_3 | [6, 8, 16] | [12, 4, 16] | [13, 11, 14] | [16, 9, 5] | 1.0555555555555556 | DISSIPATING | False | 13.151926162682571 | 14.895993054654037 | CYCLE_TIMING | NO_TRADE | MIXED | MIXED | 33 | 26.84147887311239 | MEDIUM |
+| WRBY | 60.879 | CANDIDATE | NO_TRADE | IRREGULAR | 14.200592976461513 | [11.01, 41.9, 8.87] | [18.71, 12.65, 6.29] | 0.8703031911300206 | 3 | STABLE_3_OF_3 | [8, 11, 7] | [9, 3, 9] | [6, 13, 9] | [10, 6, 8] | 1.0069444444444444 | STABLE_OR_MIXED | False | 8.873453820565746 | 13.52327415134402 | CYCLE_TIMING | NO_TRADE | MIXED | FALLING | 33.0 | 27.599794092840966 | HIGH |
+| CLSK | 60.692 | CANDIDATE | NO_TRADE | IRREGULAR | 13.087941938589797 | [21.65, 5.18, 13.09] | [4.17, 10.42, 13.99] | 1.2554730345319052 | 3 | STABLE_3_OF_3 | [4, 2, 8] | [21, 5, 4] | [3, 3, 8] | [23, 6, 5] | 0.65 | STABLE_OR_MIXED | False | 13.087941938589797 | 12.459459516703387 | CYCLE_TIMING | NO_TRADE | MIXED | FALLING | 27 | 29.073334378324457 | MEDIUM |
+| CLFD | 60.202 | CANDIDATE | NO_TRADE | IRREGULAR | 8.506555191788268 | [20.95, 9.22, 4.02] | [10.79, 11.65, 3.83] | 0.8545877766856684 | 2 | UNSTABLE | [8, 10, 4] | [7, 13, 6] | [11, 7, 3] | [11, 13, 4] | 0.8896103896103895 | STABLE_OR_MIXED | False | 4.019572156577245 | 11.582608942268811 | TOO_SMALL_UPSIDE | NO_TRADE | MIXED | MIXED | 60.5 | 21.125000715255737 | HIGH |
+| YARW | 59.675 | CANDIDATE | NO_TRADE | DOWNTREND | 34.284257921351355 | [10.38, 4.41, 44.34] | [4.8, 6.09, 7.53] | 1.7048948678909543 | 2 | WATCH_2_OF_3 | [3, 5, 12] | [10, 5, 5] | [5, 9, 11] | [4, 5, 3] | 1.625 | DISSIPATING | False | 44.33822507470566 | 14.903910187398981 | WATCH | NO_TRADE | FALLING | FALLING | 36.5 | 44.85373798163754 | MEDIUM |
+| AMRZ | 59.183 | CANDIDATE | NO_TRADE | INSUFFICIENT | 5.194186899619213 | [2.66, 20.01, 5.19] | [2.83, 2.8, 3.89] | 1.8354149957111277 | 2 | WATCH_2_OF_3 | [3, 26, 2] | [4, 17, 12] | [12, 16, 13] | [16, 12, 4] | 0.6666666666666666 | STABLE_OR_MIXED | False | 5.194186899619213 | 6.734663076635209 | TOO_SMALL | NO_TRADE | INSUFFICIENT | MIXED | 29.0 | 12.542588382621943 | HIGH |
+| SPGI | 59.114 | CANDIDATE | NO_TRADE | INSUFFICIENT | 14.272715050622754 | [7.88, 4.37, 24.7] | [6.24, 4.72, 4.3] | 1.6695164333270074 | 2 | WATCH_2_OF_3 | [11, 4, 43] | [8, 7, 13] | [12, 21, 35] | [9, 10, 7] | 1.8541666666666667 | DISSIPATING | False | 24.70293218258719 | 7.628868970437515 | WATCH | NO_TRADE | RISING | INSUFFICIENT | 35 | 12.362397606590037 | MEDIUM |
+| ALKT | 58.950 | CANDIDATE | NO_TRADE | STABLE_RANGE | 14.677425036197334 | [3.04, 16.75, 14.68] | [3.34, 9.97, 7.18] | 2.0441371172551683 | 2 | WATCH_2_OF_3 | [5, 6, 11] | [15, 5, 19] | [2, 10, 15] | [5, 14, 11] | 0.6545454545454545 | STABLE_OR_MIXED | False | 14.677425036197334 | 10.299140171373956 | WATCH | NO_TRADE | FALLING | MIXED | 28.5 | 17.878296981068665 | MEDIUM |
+| AKAM | 58.597 | CANDIDATE | NO_TRADE | DOWNTREND | 17.818606627850574 | [6.0, 14.14, 17.82] | [5.28, 5.39, 13.36] | 2.6259972073716815 | 3 | STABLE_3_OF_3 | [12, 12, 17] | [10, 8, 10] | [7, 13, 11] | [7, 9, 16] | 1.2111111111111112 | STABLE_OR_MIXED | False | 17.818606627850574 | 12.772893303530779 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 27 | 17.260784530300764 | MEDIUM |
+| GLXY | 58.575 | CANDIDATE | NO_TRADE | DOWNTREND | 23.035445533438992 | [15.35, 23.04, 11.85] | [22.0, 7.7, 30.04] | 0.6977773326720461 | 3 | STABLE_3_OF_3 | [4, 6, 8] | [10, 21, 5] | [6, 3, 11] | [10, 23, 4] | 0.6 | DISSIPATING | False | 11.853831479972454 | 14.789359209428106 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 28 | 31.02357961284737 | MEDIUM |
+| SGML | 58.442 | CANDIDATE | BUY | DOWNTREND | 14.36313617215552 | [7.87, 11.21, 14.36] | [18.3, 3.53, 12.97] | 0.8648232679139778 | 3 | STABLE_3_OF_3 | [6, 3, 10] | [11, 6, 8] | [3, 11, 2] | [9, 6, 7] | 0.5892857142857143 | STABLE_OR_MIXED | False | 14.36313617215552 | 15.617347337145342 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 24.0 | 26.039780922788825 | MEDIUM |
+| JOE | 58.432 | CANDIDATE | NO_TRADE | IRREGULAR | 12.017291777646655 | [8.79, 6.26, 12.02] | [5.26, 17.63, 3.15] | 1.6701680140631905 | 3 | STABLE_3_OF_3 | [29, 5, 7] | [10, 42, 13] | [25, 7, 13] | [13, 44, 7] | 0.7692307692307692 | STABLE_OR_MIXED | False | 12.017291777646655 | 7.552825295314194 | CYCLE_TIMING | NO_TRADE | RISING | RISING | 40 | 12.61559884494353 | MEDIUM |
+| ESNT | 58.324 | CANDIDATE | NO_TRADE | INSUFFICIENT | 3.7060436752457626 | [8.31, 3.71, 3.73] | [3.06, 9.81, 6.74] | 0.5531912450411703 | 1 | UNSTABLE | [11, 3, 12] | [6, 24, 8] | [7, 12, 9] | [17, 21, 8] | 0.9522058823529411 | DISSIPATING | False | 3.7309879593349304 | 7.149500063450542 | TOO_SMALL_UPSIDE | NO_TRADE | INSUFFICIENT | INSUFFICIENT | 53 | 12.641914967787642 | HIGH |
+| SMP | 57.716 | CANDIDATE | NO_TRADE | INSUFFICIENT | 3.083103898942907 | [2.91, 26.84, 2.73] | [7.53, 3.64, 12.21] | 0.38627950173654124 | 1 | UNSTABLE | [15, 27, 10] | [4, 3, 20] | [18, 24, 3] | [4, 16, 14] | 2.517857142857143 | DISSIPATING | False | 2.7312339569521393 | 7.489714164200367 | TOO_SMALL_UPSIDE | NO_TRADE | INSUFFICIENT | FALLING | 34.5 | 10.74892724482146 | HIGH |
+| AAL | 57.662 | CANDIDATE | NO_TRADE | STABLE_RANGE | 9.512757256037862 | [7.88, 12.55, 9.51] | [3.18, 9.21, 4.16] | 2.288886940291178 | 3 | STABLE_3_OF_3 | [5, 9, 3] | [14, 22, 14] | [4, 9, 11] | [18, 20, 3] | 0.4285714285714286 | STABLE_OR_MIXED | False | 9.512757256037862 | 9.80029167422985 | CYCLE_TIMING | NO_TRADE | MIXED | MIXED | 25 | 18.319717861852993 | MEDIUM |
+| SMPL | 57.500 | CANDIDATE | BUY | STABLE_RANGE | 7.430826946479496 | [3.84, 36.31, 4.98] | [12.54, 3.66, 18.66] | 0.39717293579457325 | 1 | UNSTABLE | [4, 9, 6] | [11, 8, 22] | [4, 8, 12] | [12, 7, 19] | 0.606060606060606 | DISSIPATING | False | 4.979248284632765 | 9.885330149827801 | TOO_SMALL_UPSIDE | NO_TRADE | MIXED | RISING | 31.5 | 17.928629303548817 | LOW |
+| SITM | 57.432 | CANDIDATE | NO_TRADE | IRREGULAR | 21.47603232950741 | [6.46, 33.12, 21.48] | [16.78, 7.85, 8.9] | 2.413013107129545 | 3 | STABLE_3_OF_3 | [4, 6, 8] | [11, 11, 5] | [3, 11, 2] | [17, 5, 6] | 0.5227272727272727 | STABLE_OR_MIXED | False | 21.47603232950741 | 14.977920422718327 | CYCLE_TIMING | NO_TRADE | FALLING | MIXED | 32 | 27.82944861320112 | MEDIUM |
+| SW | 57.117 | CANDIDATE | NO_TRADE | DOWNTREND | 12.050574200351338 | [10.17, 4.39, 12.05] | [5.55, 6.58, 4.78] | 1.8326494076968836 | 2 | WATCH_2_OF_3 | [19, 24, 6] | [5, 7, 9] | [25, 10, 17] | [4, 8, 15] | 2.419642857142857 | DISSIPATING | False | 12.050574200351338 | 9.889256421715894 | WATCH | NO_TRADE | FALLING | FALLING | 30 | 13.687514165769958 | MEDIUM |
+| CD | 56.833 | CANDIDATE | NO_TRADE | DOWNTREND | 5.472637553583393 | [5.83, 9.84, 54.74] | [29.71, 32.16, 17.83] | 0.3310798357896869 | 3 | STABLE_3_OF_3 | [3, 7, 4] | [8, 5, 6] | [7, 3, 3] | [5, 9, 3] | 0.6333333333333333 | DISSIPATING | False | 54.73684705855779 | 19.953898427213446 | FADING | NO_TRADE | FALLING | FALLING | 15 | 34.63362346555654 | MEDIUM |
+| LEGN | 56.812 | CANDIDATE | NO_TRADE | STABLE_RANGE | 15.118485670071902 | [11.24, 21.92, 15.12] | [11.49, 10.11, 17.0] | 1.3152434398607804 | 3 | STABLE_3_OF_3 | [11, 9, 8] | [6, 10, 19] | [4, 11, 14] | [11, 12, 18] | 0.9083333333333333 | STABLE_OR_MIXED | False | 15.118485670071902 | 14.934835332052627 | CYCLE_TIMING | NO_TRADE | RISING | FALLING | 43.5 | 24.778762331620573 | MEDIUM |
+| TLN | 56.657 | CANDIDATE | BUY | IRREGULAR | 9.584876804487408 | [7.29, 22.28, 9.58] | [34.08, 6.38, 6.39] | 1.5009439453767632 | 3 | STABLE_3_OF_3 | [3, 7, 7] | [21, 4, 12] | [3, 11, 2] | [17, 11, 6] | 0.42803030303030304 | STABLE_OR_MIXED | False | 9.584876804487408 | 11.632957681172568 | CYCLE_TIMING | NO_TRADE | RISING | RISING | 24.0 | 20.976205563333505 | MEDIUM |
+| G | 56.654 | CANDIDATE | NO_TRADE | IRREGULAR | 7.7687414668975885 | [7.63, 25.5, 14.01] | [2.84, 13.0, 5.87] | 2.38590292695239 | 3 | STABLE_3_OF_3 | [13, 15, 17] | [6, 20, 6] | [3, 18, 16] | [10, 17, 13] | 1.8653846153846154 | DISSIPATING | False | 14.006175605914661 | 8.478262779151496 | CYCLE_TIMING | NO_TRADE | RISING | RISING | 33.0 | 14.844393240957633 | MEDIUM |
 
 ## Experimental recent-swing review shortlist (NOT BUY signals)
-Count: 0 of 101 scored CANDIDATE names
+Count: 1 of 108 scored CANDIDATE names
 | Symbol | Quality score | Last 3 swings % | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Historical avg % |
 |---|---:|---:|---|---|---:|---:|---|---|---|---|---:|---:|
+| INSW | 49.787 | 11.389861328669504 | [22.64, 8.58, 11.39] | [2.76, 12.23, 18.66] | 0.9314794113654906 | 3 | [17, 9, 14] | [4, 12, 18] | [19, 12, 11] | [4, 11, 19] | 1.128787878787879 | 10.566918401212948 |
 
 ## Mature outcomes by score and horizon
 ```json
@@ -215,156 +216,156 @@ Count: 0 of 101 scored CANDIDATE names
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 5,
     "score_band": "0-40",
-    "observations": 367,
-    "positive_net_pct": 36.78474114441417,
-    "average_net_pct": -1.8865445871937432,
-    "average_positive_pct": 4.324279132484111,
-    "average_nonpositive_pct": -5.500601493040772,
-    "benchmark_pairs": 367,
-    "average_excess_pct": -0.27767502644147946,
+    "observations": 381,
+    "positive_net_pct": 36.48293963254593,
+    "average_net_pct": -1.8385883107902032,
+    "average_positive_pct": 4.282744249302828,
+    "average_nonpositive_pct": -5.354560318446947,
+    "benchmark_pairs": 381,
+    "average_excess_pct": -0.32506530384241933,
     "worst_adverse_excursion_pct": -81.83229896445631
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 5,
     "score_band": "40-60",
-    "observations": 2150,
-    "positive_net_pct": 44.23255813953488,
-    "average_net_pct": -1.0154146174411054,
-    "average_positive_pct": 6.361865145535217,
-    "average_nonpositive_pct": -6.8667849715615965,
-    "benchmark_pairs": 2150,
-    "average_excess_pct": 0.46279606151427544,
+    "observations": 2213,
+    "positive_net_pct": 44.82602801626751,
+    "average_net_pct": -0.8966155179054605,
+    "average_positive_pct": 6.3677817416026095,
+    "average_nonpositive_pct": -6.798566444549191,
+    "benchmark_pairs": 2213,
+    "average_excess_pct": 0.5114459712873468,
     "worst_adverse_excursion_pct": -86.84210490198016
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 5,
     "score_band": "60-80",
-    "observations": 248,
-    "positive_net_pct": 41.53225806451613,
-    "average_net_pct": -2.2367881753308065,
-    "average_positive_pct": 4.915108774077636,
-    "average_nonpositive_pct": -7.317101180772673,
-    "benchmark_pairs": 248,
-    "average_excess_pct": -0.6498895253577557,
+    "observations": 259,
+    "positive_net_pct": 42.47104247104247,
+    "average_net_pct": -2.1461414282062354,
+    "average_positive_pct": 4.778258777399848,
+    "average_nonpositive_pct": -7.258114734358385,
+    "benchmark_pairs": 259,
+    "average_excess_pct": -0.6685130172664379,
     "worst_adverse_excursion_pct": -40.22770195885972
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 10,
     "score_band": "0-40",
-    "observations": 295,
-    "positive_net_pct": 40.33898305084746,
-    "average_net_pct": -3.098924585444279,
-    "average_positive_pct": 5.694886778818205,
-    "average_nonpositive_pct": -9.044740223780842,
-    "benchmark_pairs": 295,
-    "average_excess_pct": -0.4632573894809871,
+    "observations": 309,
+    "positive_net_pct": 40.1294498381877,
+    "average_net_pct": -3.0253653894673462,
+    "average_positive_pct": 5.5882164524042,
+    "average_nonpositive_pct": -8.798793218613678,
+    "benchmark_pairs": 309,
+    "average_excess_pct": -0.3988800241716139,
     "worst_adverse_excursion_pct": -95.51242232978043
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 10,
     "score_band": "40-60",
-    "observations": 1793,
-    "positive_net_pct": 40.15616285554936,
-    "average_net_pct": -2.1026078305596045,
-    "average_positive_pct": 9.904735539477965,
-    "average_nonpositive_pct": -10.159725469354616,
-    "benchmark_pairs": 1793,
-    "average_excess_pct": 0.6081431004618187,
+    "observations": 1863,
+    "positive_net_pct": 40.25764895330113,
+    "average_net_pct": -2.146876907538018,
+    "average_positive_pct": 9.614877768721854,
+    "average_nonpositive_pct": -10.072587605826344,
+    "benchmark_pairs": 1863,
+    "average_excess_pct": 0.5534382801471469,
     "worst_adverse_excursion_pct": -88.15789411768027
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 10,
     "score_band": "60-80",
-    "observations": 197,
-    "positive_net_pct": 45.68527918781726,
-    "average_net_pct": -1.5978480284245786,
-    "average_positive_pct": 8.105336508219144,
-    "average_nonpositive_pct": -9.759405115321172,
-    "benchmark_pairs": 197,
-    "average_excess_pct": 0.8211912656705647,
+    "observations": 208,
+    "positive_net_pct": 45.19230769230769,
+    "average_net_pct": -1.7511369005923838,
+    "average_positive_pct": 7.986351668582686,
+    "average_nonpositive_pct": -9.780294141842008,
+    "benchmark_pairs": 208,
+    "average_excess_pct": 0.6686412858271622,
     "worst_adverse_excursion_pct": -54.17457361302592
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 20,
     "score_band": "0-40",
-    "observations": 168,
-    "positive_net_pct": 46.42857142857143,
-    "average_net_pct": -5.450471507166101,
-    "average_positive_pct": 6.473217598964384,
-    "average_nonpositive_pct": -15.78433539914585,
-    "benchmark_pairs": 168,
-    "average_excess_pct": -0.9182667255090972,
+    "observations": 179,
+    "positive_net_pct": 45.81005586592179,
+    "average_net_pct": -5.226291709284672,
+    "average_positive_pct": 6.817067644224477,
+    "average_nonpositive_pct": -15.407275905034668,
+    "benchmark_pairs": 179,
+    "average_excess_pct": -0.7456384244160654,
     "worst_adverse_excursion_pct": -98.15217388688697
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 20,
     "score_band": "40-60",
-    "observations": 1018,
-    "positive_net_pct": 40.86444007858546,
-    "average_net_pct": -2.9814376481981135,
-    "average_positive_pct": 15.48925409229253,
-    "average_nonpositive_pct": -15.745237920696631,
-    "benchmark_pairs": 1018,
-    "average_excess_pct": 1.7463074764560924,
+    "observations": 1098,
+    "positive_net_pct": 40.43715846994535,
+    "average_net_pct": -3.119064812634424,
+    "average_positive_pct": 15.249993959977457,
+    "average_nonpositive_pct": -15.589801961013114,
+    "benchmark_pairs": 1098,
+    "average_excess_pct": 1.5333124584142692,
     "worst_adverse_excursion_pct": -93.04037981042042
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 20,
     "score_band": "60-80",
-    "observations": 125,
-    "positive_net_pct": 39.2,
-    "average_net_pct": -4.089467976064968,
-    "average_positive_pct": 11.425302109770277,
-    "average_nonpositive_pct": -14.092411847195589,
-    "benchmark_pairs": 125,
-    "average_excess_pct": 0.31327906590519694,
+    "observations": 133,
+    "positive_net_pct": 39.849624060150376,
+    "average_net_pct": -3.870826018071251,
+    "average_positive_pct": 11.4590727492479,
+    "average_nonpositive_pct": -14.026883951420192,
+    "benchmark_pairs": 133,
+    "average_excess_pct": 0.4892488008582136,
     "worst_adverse_excursion_pct": -47.09677302750536
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 30,
     "score_band": "0-40",
-    "observations": 49,
-    "positive_net_pct": 53.06122448979592,
-    "average_net_pct": -8.016366873738486,
-    "average_positive_pct": 3.970598153681323,
-    "average_nonpositive_pct": -21.56684907864784,
-    "benchmark_pairs": 49,
-    "average_excess_pct": -1.1043111808709116,
+    "observations": 61,
+    "positive_net_pct": 55.73770491803279,
+    "average_net_pct": -6.027751914594039,
+    "average_positive_pct": 5.751082435333558,
+    "average_nonpositive_pct": -20.86035813302139,
+    "benchmark_pairs": 61,
+    "average_excess_pct": 0.4436235677644047,
     "worst_adverse_excursion_pct": -91.17210610065763
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 30,
     "score_band": "40-60",
-    "observations": 291,
-    "positive_net_pct": 34.707903780068726,
-    "average_net_pct": -5.306703370282399,
-    "average_positive_pct": 18.607349733191455,
-    "average_nonpositive_pct": -18.018910546339548,
-    "benchmark_pairs": 291,
-    "average_excess_pct": 1.5636621319066437,
+    "observations": 370,
+    "positive_net_pct": 35.945945945945944,
+    "average_net_pct": -4.548161815621687,
+    "average_positive_pct": 17.86071636096034,
+    "average_nonpositive_pct": -17.123608218513702,
+    "benchmark_pairs": 370,
+    "average_excess_pct": 1.8528082735763065,
     "worst_adverse_excursion_pct": -92.76315784314002
   },
   {
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 30,
     "score_band": "60-80",
-    "observations": 47,
-    "positive_net_pct": 34.04255319148936,
-    "average_net_pct": -12.684417872466417,
-    "average_positive_pct": 13.010142707269143,
-    "average_nonpositive_pct": -25.946126558781547,
-    "benchmark_pairs": 47,
-    "average_excess_pct": -5.8124710078732615,
+    "observations": 56,
+    "positive_net_pct": 37.5,
+    "average_net_pct": -10.73096050976395,
+    "average_positive_pct": 13.00984976501259,
+    "average_nonpositive_pct": -24.975446674629875,
+    "benchmark_pairs": 56,
+    "average_excess_pct": -4.212587576890847,
     "worst_adverse_excursion_pct": -59.81042943637307
   }
 ]
@@ -376,7 +377,7 @@ Count: 0 of 101 scored CANDIDATE names
 - WPRT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - DYNC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BKH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- BIPC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- BIPC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - GSL.PRB: ValueError: EMPTY_PROVIDER_RESPONSE
 - BWMN: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - SB.PRD: ValueError: EMPTY_PROVIDER_RESPONSE
@@ -426,4 +427,4 @@ Count: 0 of 101 scored CANDIDATE names
 - UTZ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - VABK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - ACH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- IPFX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- IPFX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
