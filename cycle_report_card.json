@@ -2,7 +2,7 @@
   "status": "READY",
   "production_approved": false,
   "methodology": "Cycle classes use the point-in-time entry fingerprint. Capital-time efficiency is total net percentage return divided by total holding sessions, scaled to 20 sessions; it is descriptive, not an annualized or portfolio return.",
-  "closed_trades": 45,
+  "closed_trades": 46,
   "excluded_review_trades": 0,
   "groups": {
     "MEDIUM_11_TO_25": {
@@ -20,17 +20,17 @@
       "review_trades": 0
     },
     "SLOW_OVER_25": {
-      "trades": 30,
+      "trades": 31,
       "positive_net_trades": 6,
-      "net_win_rate_pct": 20.0,
-      "mean_net_return_pct": -3.1616493746817325,
-      "median_net_return_pct": -6.632914078821301,
-      "total_holding_sessions": 306,
-      "capital_time_efficiency_pct_per_20_sessions": -6.199312499375946,
-      "average_captured_observed_swing_pct": -58.464805183260594,
-      "average_missed_observed_swing_pct": 15.0999359628588,
-      "benchmark_pairs": 30,
-      "average_excess_gross_pct": -0.01978079291304704,
+      "net_win_rate_pct": 19.35483870967742,
+      "mean_net_return_pct": -3.14644834913346,
+      "median_net_return_pct": -6.282390080873945,
+      "total_holding_sessions": 310,
+      "capital_time_efficiency_pct_per_20_sessions": -6.29289669826692,
+      "average_captured_observed_swing_pct": -56.8133312574544,
+      "average_missed_observed_swing_pct": 15.718011110913872,
+      "benchmark_pairs": 31,
+      "average_excess_gross_pct": -0.258888270721609,
       "review_trades": 0
     }
   }
