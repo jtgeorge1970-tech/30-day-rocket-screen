@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:13:39.499095+00:00",
+  "generated_at": "2026-12-03T22:03:22.553605+00:00",
   "methodology": "Frozen close-confirmed BUY/SELL; hypothetical next-session open; 0.20% round-trip cost",
   "production_approved": false,
   "positions": [
@@ -195,7 +195,7 @@
     },
     {
       "symbol": "CD",
-      "status": "OPEN",
+      "status": "OPEN_PENDING_EXIT",
       "entry_signal_date": "2026-11-23",
       "planned_entry_date": "2026-11-24",
       "entry_score": 58.07180733917124,
@@ -210,7 +210,9 @@
       },
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-11-24",
-      "entry_open": 4.389999866485596
+      "entry_open": 4.389999866485596,
+      "exit_signal_date": "2026-12-03",
+      "planned_exit_date": "2026-12-04"
     },
     {
       "symbol": "CLFD",
@@ -233,7 +235,7 @@
     },
     {
       "symbol": "CLSK",
-      "status": "PENDING_ENTRY",
+      "status": "OPEN",
       "entry_signal_date": "2026-12-02",
       "planned_entry_date": "2026-12-03",
       "entry_score": 55.903428549425364,
@@ -246,7 +248,9 @@
         "amplitude_consistency": 61.80731311850276,
         "confidence": "MEDIUM"
       },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "entry_date": "2026-12-03",
+      "entry_open": 5.380000114440918
     },
     {
       "symbol": "CODX",
@@ -269,7 +273,7 @@
     },
     {
       "symbol": "DNTH",
-      "status": "OPEN",
+      "status": "OPEN_PENDING_EXIT",
       "entry_signal_date": "2026-10-26",
       "planned_entry_date": "2026-10-27",
       "entry_score": 41.89795334519956,
@@ -284,7 +288,9 @@
       },
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-10-27",
-      "entry_open": 79.55000305175781
+      "entry_open": 79.55000305175781,
+      "exit_signal_date": "2026-12-03",
+      "planned_exit_date": "2026-12-04"
     },
     {
       "symbol": "DUOT",
@@ -364,7 +370,7 @@
     },
     {
       "symbol": "GDEV",
-      "status": "OPEN",
+      "status": "OPEN_PENDING_EXIT",
       "entry_signal_date": "2026-11-04",
       "planned_entry_date": "2026-11-05",
       "entry_score": 54.928175166661106,
@@ -379,7 +385,9 @@
       },
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-11-05",
-      "entry_open": 8.59000015258789
+      "entry_open": 8.59000015258789,
+      "exit_signal_date": "2026-12-03",
+      "planned_exit_date": "2026-12-04"
     },
     {
       "symbol": "GORO",
@@ -418,6 +426,23 @@
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-11-24",
       "entry_open": 14.109999656677246
+    },
+    {
+      "symbol": "JVA",
+      "status": "PENDING_ENTRY",
+      "entry_signal_date": "2026-12-03",
+      "planned_entry_date": "2026-12-04",
+      "entry_score": 33.33283992438381,
+      "cycle": {
+        "cycle_sessions": 15,
+        "median_swing_pct": 17.89005771755814,
+        "completed_cycle_intervals": 39,
+        "confirmed_turns": 41,
+        "timing_consistency": 24.591896551724147,
+        "amplitude_consistency": 29.136056710179282,
+        "confidence": "LOW"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
     },
     {
       "symbol": "KIM",
@@ -782,7 +807,7 @@
     },
     {
       "symbol": "SPGI",
-      "status": "PENDING_ENTRY",
+      "status": "OPEN",
       "entry_signal_date": "2026-12-02",
       "planned_entry_date": "2026-12-03",
       "entry_score": 59.82378143862782,
@@ -795,7 +820,9 @@
         "amplitude_consistency": 59.349918711179164,
         "confidence": "MEDIUM"
       },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "entry_date": "2026-12-03",
+      "entry_open": 459.6000061035156
     },
     {
       "symbol": "STRR",
@@ -2964,12 +2991,24 @@
       "signal_date": "2026-12-02",
       "signal": "SELL",
       "reason": "NO_OPEN_POSITION"
+    },
+    {
+      "symbol": "ALKT",
+      "signal_date": "2026-12-03",
+      "signal": "SELL",
+      "reason": "NO_OPEN_POSITION"
+    },
+    {
+      "symbol": "JCAP",
+      "signal_date": "2026-12-03",
+      "signal": "SELL",
+      "reason": "NO_OPEN_POSITION"
     }
   ],
   "summary": {
-    "complete_signal_cohorts": 38,
-    "pending_entries": 2,
-    "open_positions": 48,
+    "complete_signal_cohorts": 39,
+    "pending_entries": 1,
+    "open_positions": 50,
     "closed_trades": 46,
     "benchmark_pairs": 46,
     "review_trades": 0
