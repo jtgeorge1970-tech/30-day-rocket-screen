@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-04T04:55:40.180904+00:00",
+  "recorded_at": "2026-12-04T11:27:14.182422+00:00",
   "market_asof": "2026-12-03",
   "qualified_cohorts": 39,
   "all_prediction_files": 49,
-  "attempts": 193,
+  "attempts": 194,
   "cohort_rows": 5751,
   "outcome_counts": {
     "MATURE": 10614,
@@ -334,12 +334,12 @@
     "attempts/20261203T030045023106Z.json": "a90bb576b98cafaafbba1e7798faa9ff3063309b83960972809e3ad0cdb17393",
     "attempts/20261203T214734205414Z.json": "390ecaa25fc38fa2c99239e914c25378485f52e57a2f66e339f3f0b9c14ab1a9",
     "attempts/20261204T023028892613Z.json": "dfd38ff1d318bfd687decf6448ae6828aac94af7f88227c151347dca9779d9a7",
-    "attempts/20261204T044500238044Z.json": "7a4bf9444b8a03148f6c6111d1a42375be697ba0f8c0bcd12eab8d6bb1cb680b"
+    "attempts/20261204T044500238044Z.json": "7a4bf9444b8a03148f6c6111d1a42375be697ba0f8c0bcd12eab8d6bb1cb680b",
+    "attempts/20261204T111449024257Z.json": "a041873a2569cf39073529addd9194a775e04b3575d6d1972edd6be591b29177"
   },
   "control_unchanged": {
     "cursor": 3900,
     "retry": [
-      "DSGR",
       "WPRT",
       "DYNC",
       "BKH",
@@ -395,29 +395,18 @@
       "IPFX",
       "INM",
       "BOW",
-      "CET",
       "PASG",
-      "PSNL",
       "VAL",
-      "AAC",
       "BNT",
-      "CLBR",
-      "GCDT",
-      "KTWO",
-      "MCI",
-      "MHNC",
-      "RDIB",
-      "RNGT",
       "SOS",
-      "TECH",
-      "WHG"
+      "TECH"
     ],
     "last_session": "2026-12-03"
   },
   "freshness_gate": {
     "passed": true,
     "required_stale": [],
-    "fresh": 128,
+    "fresh": 131,
     "selected": 188
   },
   "cycle_summary": {
