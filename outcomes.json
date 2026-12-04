@@ -75334,9 +75334,14 @@
     "score": 59.83465479087795,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-10-22",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -5.266496901345175,
+    "net_assumed_return_pct": -5.466496901345175,
+    "adverse_excursion_pct": -12.690355145647725,
+    "benchmark_price_return_pct": -3.547894961264575,
+    "excess_gross_pct": -1.7186019400805996
   },
   {
     "symbol": "ATGL",
@@ -80139,9 +80144,14 @@
     "score": null,
     "classification": "REJECT_PRICE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "CORPORATE_ACTION_REVIEW",
+    "status": "MATURE",
     "entry_date": "2026-10-22",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 60.694898256619155,
+    "net_assumed_return_pct": 60.49489825661915,
+    "adverse_excursion_pct": -99.34853419898995,
+    "benchmark_price_return_pct": -3.547894961264575,
+    "excess_gross_pct": 64.24279321788373
   },
   {
     "symbol": "FCHL",
@@ -80264,9 +80274,14 @@
     "score": 12.273509104477226,
     "classification": "REJECT_CANDIDATE_GATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-10-22",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 0.7313486926199264,
+    "net_assumed_return_pct": 0.5313486926199265,
+    "adverse_excursion_pct": -0.04875781945508084,
+    "benchmark_price_return_pct": -3.547894961264575,
+    "excess_gross_pct": 4.279243653884501
   },
   {
     "symbol": "KOYN",
@@ -82259,7 +82274,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -6.228609642685445,
     "net_assumed_return_pct": -6.428609642685445,
-    "adverse_excursion_pct": -6.913068439025716,
+    "adverse_excursion_pct": -7.152635871667156,
     "benchmark_price_return_pct": -3.547894961264575,
     "excess_gross_pct": -2.68071468142087
   },
@@ -82632,11 +82647,11 @@
     "status": "MATURE",
     "entry_date": "2026-10-22",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -0.18912171524531063,
-    "net_assumed_return_pct": -0.38912171524531064,
+    "gross_price_return_pct": -0.1664280328617429,
+    "net_assumed_return_pct": -0.3664280328617429,
     "adverse_excursion_pct": -18.170817632829607,
     "benchmark_price_return_pct": -3.547894961264575,
-    "excess_gross_pct": 3.3587732460192643
+    "excess_gross_pct": 3.381466928402832
   },
   {
     "symbol": "BWXT",
@@ -83059,9 +83074,14 @@
     "score": 13.662687157866472,
     "classification": "REJECT_CANDIDATE_GATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-10-22",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 0.0,
+    "net_assumed_return_pct": -0.2,
+    "adverse_excursion_pct": -1.2121241645957626,
+    "benchmark_price_return_pct": -3.547894961264575,
+    "excess_gross_pct": 3.547894961264575
   },
   {
     "symbol": "EURK",
@@ -83129,9 +83149,14 @@
     "score": 48.050174657035704,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-10-22",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -11.259536288583316,
+    "net_assumed_return_pct": -11.459536288583315,
+    "adverse_excursion_pct": -16.9847310183313,
+    "benchmark_price_return_pct": -3.547894961264575,
+    "excess_gross_pct": -7.711641327318741
   },
   {
     "symbol": "GSIW",
@@ -166328,9 +166353,14 @@
     "score": 57.957764760016545,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-05",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -17.96703472904437,
+    "net_assumed_return_pct": -18.16703472904437,
+    "adverse_excursion_pct": -24.39560630732919,
+    "benchmark_price_return_pct": -3.434488488581078,
+    "excess_gross_pct": -14.532546240463294
   },
   {
     "symbol": "ATGL",
@@ -168503,9 +168533,14 @@
     "score": 10.40137643498515,
     "classification": "REJECT_CANDIDATE_GATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-05",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 0.9086587060933571,
+    "net_assumed_return_pct": 0.7086587060933571,
+    "adverse_excursion_pct": -0.19129128871639978,
+    "benchmark_price_return_pct": -3.434488488581078,
+    "excess_gross_pct": 4.343147194674435
   },
   {
     "symbol": "TVAI",
@@ -170431,11 +170466,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 0.13921546926352057,
-    "net_assumed_return_pct": -0.060784530736479436,
+    "gross_price_return_pct": 0.17402199194425094,
+    "net_assumed_return_pct": -0.02597800805574907,
     "adverse_excursion_pct": -12.682723622614445,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": 3.5737039578445984
+    "excess_gross_pct": 3.6085104805253287
   },
   {
     "symbol": "ALG",
@@ -170641,11 +170676,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -9.298852069356789,
-    "net_assumed_return_pct": -9.498852069356788,
+    "gross_price_return_pct": -9.195400330141224,
+    "net_assumed_return_pct": -9.395400330141223,
     "adverse_excursion_pct": -13.793103920766104,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": -5.864363580775711
+    "excess_gross_pct": -5.760911841560146
   },
   {
     "symbol": "BRN",
@@ -170848,9 +170883,14 @@
     "score": 40.48144620166703,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-05",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -8.582840030563265,
+    "net_assumed_return_pct": -8.782840030563264,
+    "adverse_excursion_pct": -24.750502820477383,
+    "benchmark_price_return_pct": -3.434488488581078,
+    "excess_gross_pct": -5.148351541982187
   },
   {
     "symbol": "HBNB",
@@ -172493,9 +172533,14 @@
     "score": 42.84130446711716,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-05",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -8.217888749511115,
+    "net_assumed_return_pct": -8.417888749511114,
+    "adverse_excursion_pct": -8.690176719507614,
+    "benchmark_price_return_pct": -3.434488488581078,
+    "excess_gross_pct": -4.783400260930037
   },
   {
     "symbol": "FSI",
@@ -173188,9 +173233,14 @@
     "score": null,
     "classification": "REJECT_PRICE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-05",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -10.344823738786257,
+    "net_assumed_return_pct": -10.544823738786256,
+    "adverse_excursion_pct": -17.73399110240642,
+    "benchmark_price_return_pct": -3.434488488581078,
+    "excess_gross_pct": -6.910335250205179
   },
   {
     "symbol": "MRT",
@@ -173326,11 +173376,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -19.01770068066395,
-    "net_assumed_return_pct": -19.21770068066395,
+    "gross_price_return_pct": -19.02654643196573,
+    "net_assumed_return_pct": -19.22654643196573,
     "adverse_excursion_pct": -30.088493381299774,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": -15.583212192082872
+    "excess_gross_pct": -15.592057943384653
   },
   {
     "symbol": "AHMA",
@@ -173798,9 +173848,14 @@
     "score": null,
     "classification": "REJECT_PRICE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-05",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -79.54545362182884,
+    "net_assumed_return_pct": -79.74545362182884,
+    "adverse_excursion_pct": -81.81818212605705,
+    "benchmark_price_return_pct": -3.434488488581078,
+    "excess_gross_pct": -76.11096513324776
   },
   {
     "symbol": "OPTT",
@@ -260452,9 +260507,14 @@
     "score": 58.323279309227786,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-19",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -13.096623748732695,
+    "net_assumed_return_pct": -13.296623748732694,
+    "adverse_excursion_pct": -19.906868542159508,
+    "benchmark_price_return_pct": 0.233229009285707,
+    "excess_gross_pct": -13.3298527580184
   },
   {
     "symbol": "ATGL",
@@ -261880,11 +261940,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -34.09978528751775,
-    "net_assumed_return_pct": -34.29978528751775,
+    "gross_price_return_pct": -34.05640060476088,
+    "net_assumed_return_pct": -34.256400604760884,
     "adverse_excursion_pct": -55.74837349460291,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": -34.333014296803455
+    "excess_gross_pct": -34.28962961404659
   },
   {
     "symbol": "APRE",
@@ -262062,9 +262122,14 @@
     "score": 11.71634381367237,
     "classification": "REJECT_CANDIDATE_GATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-19",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 0.0,
+    "net_assumed_return_pct": -0.2,
+    "adverse_excursion_pct": -0.09606367942763816,
+    "benchmark_price_return_pct": 0.233229009285707,
+    "excess_gross_pct": -0.233229009285707
   },
   {
     "symbol": "FIGX",
@@ -262122,9 +262187,14 @@
     "score": 14.771814042055453,
     "classification": "REJECT_CANDIDATE_GATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-19",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 0.48684746671796564,
+    "net_assumed_return_pct": 0.2868474667179656,
+    "adverse_excursion_pct": -0.584229960489846,
+    "benchmark_price_return_pct": 0.233229009285707,
+    "excess_gross_pct": 0.25361845743225864
   },
   {
     "symbol": "HLXC",
@@ -264252,9 +264322,14 @@
     "score": 48.34657537581906,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-19",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -2.3032617724011106,
+    "net_assumed_return_pct": -2.503261772401111,
+    "adverse_excursion_pct": -6.394579592143767,
+    "benchmark_price_return_pct": 0.233229009285707,
+    "excess_gross_pct": -2.5364907816868176
   },
   {
     "symbol": "GEF.B",
@@ -264682,9 +264757,14 @@
     "score": 9.280062252891744,
     "classification": "REJECT_CANDIDATE_GATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-19",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 0.2915425955530182,
+    "net_assumed_return_pct": 0.09154259555301819,
+    "adverse_excursion_pct": 0.0,
+    "benchmark_price_return_pct": 0.233229009285707,
+    "excess_gross_pct": 0.0583135862673112
   },
   {
     "symbol": "HAVA",
@@ -266980,11 +267060,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 6.5992089971316,
-    "net_assumed_return_pct": 6.3992089971316,
+    "gross_price_return_pct": 6.576727425654338,
+    "net_assumed_return_pct": 6.376727425654338,
     "adverse_excursion_pct": -6.127042388785242,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 6.365979987845893
+    "excess_gross_pct": 6.343498416368631
   },
   {
     "symbol": "AGRZ",
@@ -309241,7 +309321,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -5.308961434538684,
     "net_assumed_return_pct": -5.508961434538684,
-    "adverse_excursion_pct": -6.02698109865607,
+    "adverse_excursion_pct": -6.005218399722844,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -7.144027093622685
   },
@@ -309661,7 +309741,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -22.010398355713413,
     "net_assumed_return_pct": -22.210398355713412,
-    "adverse_excursion_pct": -34.015596128677274,
+    "adverse_excursion_pct": -34.02079836424194,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -23.845464014797415
   },
@@ -309716,9 +309796,14 @@
     "score": 57.6233810096656,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-27",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 8.502907389769865,
+    "net_assumed_return_pct": 8.302907389769866,
+    "adverse_excursion_pct": 0.0,
+    "benchmark_price_return_pct": 1.8350656590840009,
+    "excess_gross_pct": 6.667841730685864
   },
   {
     "symbol": "ATGL",
@@ -312114,11 +312199,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 15.15464222612366,
-    "net_assumed_return_pct": 14.95464222612366,
+    "gross_price_return_pct": 15.25773737126257,
+    "net_assumed_return_pct": 15.05773737126257,
     "adverse_excursion_pct": -1.6494829954458612,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": 13.319576567039658
+    "excess_gross_pct": 13.42267171217857
   },
   {
     "symbol": "BCIC",
@@ -312234,11 +312319,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -86.33928600730387,
-    "net_assumed_return_pct": -86.53928600730387,
-    "adverse_excursion_pct": -88.75000011087174,
+    "gross_price_return_pct": -86.30952359833954,
+    "net_assumed_return_pct": -86.50952359833954,
+    "adverse_excursion_pct": -88.69047640166046,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -88.17435166638786
+    "excess_gross_pct": -88.14458925742353
   },
   {
     "symbol": "AMOD",
@@ -313129,11 +313214,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -5.368421019609615,
-    "net_assumed_return_pct": -5.568421019609615,
+    "gross_price_return_pct": -5.26315921561541,
+    "net_assumed_return_pct": -5.46315921561541,
     "adverse_excursion_pct": -9.473681568769177,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -7.203486678693616
+    "excess_gross_pct": -7.098224874699411
   },
   {
     "symbol": "AWRE",
@@ -314624,11 +314709,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -13.146065805404096,
-    "net_assumed_return_pct": -13.346065805404095,
-    "adverse_excursion_pct": -14.044944045971386,
+    "gross_price_return_pct": -13.033707699620978,
+    "net_assumed_return_pct": -13.233707699620977,
+    "adverse_excursion_pct": -13.93258594018828,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -14.981131464488097
+    "excess_gross_pct": -14.868773358704978
   },
   {
     "symbol": "AKBA",
@@ -315156,9 +315241,14 @@
     "score": 12.150069830673187,
     "classification": "REJECT_CANDIDATE_GATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-27",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 0.0,
+    "net_assumed_return_pct": -0.2,
+    "adverse_excursion_pct": 0.0,
+    "benchmark_price_return_pct": 1.8350656590840009,
+    "excess_gross_pct": -1.8350656590840009
   },
   {
     "symbol": "SCPQ",
@@ -315326,9 +315416,14 @@
     "score": 41.126157198414184,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-27",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": 5.109314998906522,
+    "net_assumed_return_pct": 4.909314998906522,
+    "adverse_excursion_pct": -1.4499448954039873,
+    "benchmark_price_return_pct": 1.8350656590840009,
+    "excess_gross_pct": 3.2742493398225214
   },
   {
     "symbol": "CIX",
