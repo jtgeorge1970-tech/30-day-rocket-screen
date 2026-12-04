@@ -1,9 +1,9 @@
 # OFTS daily research
 
 Market session: 2026-12-03
-Selected: 188; refreshed: 121; refresh errors: 255
+Selected: 188; refreshed: 121; refresh errors: 251
 Qualified prediction cohorts saved: 39; current coverage: 121/188
-Outcome counts: {'CORPORATE_ACTION_REVIEW': 85, 'INELIGIBLE_DATA': 5645, 'MATURE': 10594, 'MISSING_SESSIONS': 48, 'PENDING': 12383}
+Outcome counts: {'CORPORATE_ACTION_REVIEW': 85, 'INELIGIBLE_DATA': 5645, 'MATURE': 10595, 'MISSING_SESSIONS': 47, 'PENDING': 12383}
 Cycle fingerprints saved: 132/230
 Signal states: BUY=1, SELL=5, NO_TRADE=224
 Cycle ledger: pending entries=1; open positions=50; closed trades=46; SPY pairs=46
@@ -219,11 +219,11 @@ Count: 2 of 117 scored CANDIDATE names
     "score_band": "0-40",
     "observations": 429,
     "positive_net_pct": 37.52913752913753,
-    "average_net_pct": -1.3555003855536087,
+    "average_net_pct": -1.3555037435367656,
     "average_positive_pct": 4.65397685924384,
-    "average_nonpositive_pct": -4.965671416943122,
+    "average_nonpositive_pct": -4.96567679222213,
     "benchmark_pairs": 429,
-    "average_excess_pct": -0.39730127600463466,
+    "average_excess_pct": -0.3973046339877912,
     "worst_adverse_excursion_pct": -81.83229896445631
   },
   {
@@ -271,11 +271,11 @@ Count: 2 of 117 scored CANDIDATE names
     "score_band": "40-60",
     "observations": 2073,
     "positive_net_pct": 41.67872648335745,
-    "average_net_pct": -1.7278464561090254,
-    "average_positive_pct": 9.457680441884415,
-    "average_nonpositive_pct": -9.721473618943048,
+    "average_net_pct": -1.7278356433770543,
+    "average_positive_pct": 9.457801178863079,
+    "average_nonpositive_pct": -9.721541362496554,
     "benchmark_pairs": 2073,
-    "average_excess_pct": 0.6804242471090307,
+    "average_excess_pct": 0.6804350598410015,
     "worst_adverse_excursion_pct": -88.15789411768027
   },
   {
@@ -297,11 +297,11 @@ Count: 2 of 117 scored CANDIDATE names
     "score_band": "0-40",
     "observations": 208,
     "positive_net_pct": 45.67307692307692,
-    "average_net_pct": -4.8713206502674975,
-    "average_positive_pct": 6.811071306985135,
+    "average_net_pct": -4.870953740483223,
+    "average_positive_pct": 6.811874646302282,
     "average_nonpositive_pct": -14.692800614329437,
     "benchmark_pairs": 208,
-    "average_excess_pct": -0.5955391724940255,
+    "average_excess_pct": -0.5951722627097518,
     "worst_adverse_excursion_pct": -98.15217388688697
   },
   {
@@ -310,11 +310,11 @@ Count: 2 of 117 scored CANDIDATE names
     "score_band": "40-60",
     "observations": 1323,
     "positive_net_pct": 39.15343915343915,
-    "average_net_pct": -3.37643475190535,
-    "average_positive_pct": 14.640091675105406,
-    "average_nonpositive_pct": -14.96967784406877,
+    "average_net_pct": -3.3764579743524896,
+    "average_positive_pct": 14.64003054882642,
+    "average_nonpositive_pct": -14.969676676224113,
     "benchmark_pairs": 1323,
-    "average_excess_pct": 0.999594610852893,
+    "average_excess_pct": 0.9995713884057534,
     "worst_adverse_excursion_pct": -93.04037981042042
   },
   {
@@ -336,11 +336,11 @@ Count: 2 of 117 scored CANDIDATE names
     "score_band": "0-40",
     "observations": 100,
     "positive_net_pct": 47.0,
-    "average_net_pct": -8.265716054094241,
-    "average_positive_pct": 5.6151298028514,
+    "average_net_pct": -8.265688594549344,
+    "average_positive_pct": 5.615188227415014,
     "average_nonpositive_pct": -20.575145398932836,
     "benchmark_pairs": 100,
-    "average_excess_pct": -2.7575836099071527,
+    "average_excess_pct": -2.7575561503622543,
     "worst_adverse_excursion_pct": -98.91304348329096
   },
   {
@@ -349,11 +349,11 @@ Count: 2 of 117 scored CANDIDATE names
     "score_band": "40-60",
     "observations": 573,
     "positive_net_pct": 39.61605584642234,
-    "average_net_pct": -2.4093778305951576,
+    "average_net_pct": -2.40967565322362,
     "average_positive_pct": 17.834521287827577,
-    "average_nonpositive_pct": -15.690779853375375,
+    "average_nonpositive_pct": -15.691273068306325,
     "benchmark_pairs": 573,
-    "average_excess_pct": 3.127126843679138,
+    "average_excess_pct": 3.126829021050676,
     "worst_adverse_excursion_pct": -92.76315784314002
   },
   {
@@ -436,7 +436,7 @@ Count: 2 of 117 scored CANDIDATE names
 - UTZ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - ACH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - IPFX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
+- INM: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BOW: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - CET: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - PASG: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -444,7 +444,6 @@ Count: 2 of 117 scored CANDIDATE names
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - AAC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - AACI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- ACHV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - AIIA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - AKO.A: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - AKO.B: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -485,7 +484,6 @@ Count: 2 of 117 scored CANDIDATE names
 - EQS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - EURK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - EXOD: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- EZRA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - FIGX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - FJDI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - FNGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -529,7 +527,6 @@ Count: 2 of 117 scored CANDIDATE names
 - KEYY: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - KOYN: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - KPET: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- KPTI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - KRSP: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - KTWO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - LAFA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -605,7 +602,6 @@ Count: 2 of 117 scored CANDIDATE names
 - SZZL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - TAP.A: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - TAVI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- TCBI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - TECH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - TJGC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - TKLF: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE

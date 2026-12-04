@@ -43062,11 +43062,11 @@
     "status": "MATURE",
     "entry_date": "2026-10-16",
     "end_date": "2026-11-27",
-    "gross_price_return_pct": -53.4482726727597,
-    "net_assumed_return_pct": -53.6482726727597,
+    "gross_price_return_pct": 829.6552333650368,
+    "net_assumed_return_pct": 829.4552333650367,
     "adverse_excursion_pct": -70.0,
     "benchmark_price_return_pct": -5.809319677910175,
-    "excess_gross_pct": -47.638952994849525
+    "excess_gross_pct": 835.4645530429469
   },
   {
     "symbol": "INVZ",
@@ -43137,11 +43137,11 @@
     "status": "MATURE",
     "entry_date": "2026-10-16",
     "end_date": "2026-11-27",
-    "gross_price_return_pct": -64.00000208616254,
-    "net_assumed_return_pct": -64.20000208616254,
+    "gross_price_return_pct": 620.0000178813932,
+    "net_assumed_return_pct": 619.8000178813932,
     "adverse_excursion_pct": -75.0,
     "benchmark_price_return_pct": -5.809319677910175,
-    "excess_gross_pct": -58.190682408252364
+    "excess_gross_pct": 625.8093375593033
   },
   {
     "symbol": "MDXH",
@@ -77282,11 +77282,11 @@
     "status": "MATURE",
     "entry_date": "2026-10-22",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -35.27450861228697,
-    "net_assumed_return_pct": -35.474508612286975,
+    "gross_price_return_pct": -35.29411386591058,
+    "net_assumed_return_pct": -35.494113865910585,
     "adverse_excursion_pct": -58.62745109497241,
     "benchmark_price_return_pct": -3.547894961264575,
-    "excess_gross_pct": -31.726613651022397
+    "excess_gross_pct": -31.746218904646007
   },
   {
     "symbol": "FLD",
@@ -77432,11 +77432,11 @@
     "status": "MATURE",
     "entry_date": "2026-10-22",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -16.84905314080507,
-    "net_assumed_return_pct": -17.049053140805068,
+    "gross_price_return_pct": -16.792445594451777,
+    "net_assumed_return_pct": -16.992445594451777,
     "adverse_excursion_pct": -33.96226171073887,
     "benchmark_price_return_pct": -3.547894961264575,
-    "excess_gross_pct": -13.301158179540494
+    "excess_gross_pct": -13.244550633187202
   },
   {
     "symbol": "LDI",
@@ -77842,11 +77842,11 @@
     "status": "MATURE",
     "entry_date": "2026-10-22",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -16.723549432510897,
-    "net_assumed_return_pct": -16.923549432510896,
+    "gross_price_return_pct": -16.894201798619957,
+    "net_assumed_return_pct": -17.094201798619956,
     "adverse_excursion_pct": -44.53925041037695,
     "benchmark_price_return_pct": -3.547894961264575,
-    "excess_gross_pct": -13.175654471246322
+    "excess_gross_pct": -13.346306837355382
   },
   {
     "symbol": "YSS",
@@ -79399,7 +79399,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -12.387481350618668,
     "net_assumed_return_pct": -12.587481350618667,
-    "adverse_excursion_pct": -13.694812281493917,
+    "adverse_excursion_pct": -13.67338424556186,
     "benchmark_price_return_pct": -3.547894961264575,
     "excess_gross_pct": -8.839586389354093
   },
@@ -80464,9 +80464,14 @@
     "score": null,
     "classification": "REJECT_PRICE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-10-22",
-    "end_date": "2026-12-03"
+    "end_date": "2026-12-03",
+    "gross_price_return_pct": -96.56750584810896,
+    "net_assumed_return_pct": -96.76750584810897,
+    "adverse_excursion_pct": -98.1693363244544,
+    "benchmark_price_return_pct": -3.547894961264575,
+    "excess_gross_pct": -93.01961088684439
   },
   {
     "symbol": "KPTI",
@@ -80612,11 +80617,11 @@
     "status": "MATURE",
     "entry_date": "2026-10-22",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 0.5274237603170473,
-    "net_assumed_return_pct": 0.3274237603170473,
+    "gross_price_return_pct": 0.5301697148069051,
+    "net_assumed_return_pct": 0.3301697148069051,
     "adverse_excursion_pct": 0.0,
     "benchmark_price_return_pct": -3.547894961264575,
-    "excess_gross_pct": 4.075318721581622
+    "excess_gross_pct": 4.07806467607148
   },
   {
     "symbol": "TONT",
@@ -167651,11 +167656,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 10.381799180023243,
-    "net_assumed_return_pct": 10.181799180023244,
+    "gross_price_return_pct": 10.350135767508629,
+    "net_assumed_return_pct": 10.15013576750863,
     "adverse_excursion_pct": -3.476077184012216,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": 13.816287668604321
+    "excess_gross_pct": 13.784624256089707
   },
   {
     "symbol": "RBC",
@@ -168111,11 +168116,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -47.00000037252904,
-    "net_assumed_return_pct": -47.20000037252904,
+    "gross_price_return_pct": -50.0,
+    "net_assumed_return_pct": -50.2,
     "adverse_excursion_pct": -50.0,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": -43.56551188394796
+    "excess_gross_pct": -46.56551151141892
   },
   {
     "symbol": "HODO",
@@ -169391,11 +169396,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 0.8090348985101858,
-    "net_assumed_return_pct": 0.6090348985101859,
+    "gross_price_return_pct": 0.885352133639139,
+    "net_assumed_return_pct": 0.685352133639139,
     "adverse_excursion_pct": -5.449554866595074,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": 4.243523387091264
+    "excess_gross_pct": 4.319840622220217
   },
   {
     "symbol": "SHG",
@@ -169868,7 +169873,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -16.64486646594806,
     "net_assumed_return_pct": -16.84486646594806,
-    "adverse_excursion_pct": -18.852189025609935,
+    "adverse_excursion_pct": -18.835841214036762,
     "benchmark_price_return_pct": -3.434488488581078,
     "excess_gross_pct": -13.210377977366981
   },
@@ -171176,11 +171181,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -24.81045333034141,
-    "net_assumed_return_pct": -25.01045333034141,
+    "gross_price_return_pct": -24.836601459963205,
+    "net_assumed_return_pct": -25.036601459963205,
     "adverse_excursion_pct": -60.39215571694261,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": -21.375964841760332
+    "excess_gross_pct": -21.402112971382127
   },
   {
     "symbol": "SES",
@@ -171458,7 +171463,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -12.239750708938002,
     "net_assumed_return_pct": -12.439750708938002,
-    "adverse_excursion_pct": -13.343852832111814,
+    "adverse_excursion_pct": -13.312306369521409,
     "benchmark_price_return_pct": -3.434488488581078,
     "excess_gross_pct": -8.805262220356925
   },
@@ -171931,11 +171936,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -3.4132681134613874,
-    "net_assumed_return_pct": -3.6132681134613875,
+    "gross_price_return_pct": -3.4123279985124544,
+    "net_assumed_return_pct": -3.6123279985124546,
     "adverse_excursion_pct": -8.208532320564377,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": 0.021220375119690438
+    "excess_gross_pct": 0.022160490068623417
   },
   {
     "symbol": "MDRR",
@@ -172556,11 +172561,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -10.964525390752389,
-    "net_assumed_return_pct": -11.164525390752388,
+    "gross_price_return_pct": -10.97561370481256,
+    "net_assumed_return_pct": -11.175613704812559,
     "adverse_excursion_pct": -42.793795222628304,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": -7.530036902171311
+    "excess_gross_pct": -7.541125216231482
   },
   {
     "symbol": "RR",
@@ -172906,11 +172911,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -8.339449644630559,
-    "net_assumed_return_pct": -8.539449644630558,
+    "gross_price_return_pct": -8.256883543354942,
+    "net_assumed_return_pct": -8.456883543354941,
     "adverse_excursion_pct": -21.100918534889445,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": -4.904961156049481
+    "excess_gross_pct": -4.822395054773864
   },
   {
     "symbol": "GERN",
@@ -173253,7 +173258,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -5.954604797880636,
     "net_assumed_return_pct": -6.154604797880636,
-    "adverse_excursion_pct": -6.942596090388664,
+    "adverse_excursion_pct": -6.969293877650385,
     "benchmark_price_return_pct": -3.434488488581078,
     "excess_gross_pct": -2.520116309299558
   },
@@ -173531,11 +173536,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-05",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -17.78082441876492,
-    "net_assumed_return_pct": -17.980824418764918,
+    "gross_price_return_pct": -17.808218059586356,
+    "net_assumed_return_pct": -18.008218059586355,
     "adverse_excursion_pct": -45.20548006722751,
     "benchmark_price_return_pct": -3.434488488581078,
-    "excess_gross_pct": -14.346335930183841
+    "excess_gross_pct": -14.373729571005278
   },
   {
     "symbol": "EU",
@@ -233940,11 +233945,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-16",
     "end_date": "2026-11-30",
-    "gross_price_return_pct": -26.778241660430837,
-    "net_assumed_return_pct": -26.978241660430836,
+    "gross_price_return_pct": 119.66526878391184,
+    "net_assumed_return_pct": 119.46526878391184,
     "adverse_excursion_pct": -32.63598182881271,
     "benchmark_price_return_pct": -2.2330110762293076,
-    "excess_gross_pct": -24.54523058420153
+    "excess_gross_pct": 121.89827986014114
   },
   {
     "symbol": "CCHH",
@@ -259930,11 +259935,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 4.367568557326851,
-    "net_assumed_return_pct": 4.167568557326851,
+    "gross_price_return_pct": 4.4324307828336185,
+    "net_assumed_return_pct": 4.232430782833618,
     "adverse_excursion_pct": -2.45405042493666,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 4.134339548041144
+    "excess_gross_pct": 4.1992017735479115
   },
   {
     "symbol": "SKY",
@@ -261487,7 +261492,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -0.5780766483632016,
     "net_assumed_return_pct": -0.7780766483632016,
-    "adverse_excursion_pct": -1.5860071932194963,
+    "adverse_excursion_pct": -1.6082400405664665,
     "benchmark_price_return_pct": 0.233229009285707,
     "excess_gross_pct": -0.8113056576489086
   },
@@ -261745,11 +261750,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 0.8110279087529371,
-    "net_assumed_return_pct": 0.6110279087529371,
+    "gross_price_return_pct": 0.8515777572736916,
+    "net_assumed_return_pct": 0.6515777572736916,
     "adverse_excursion_pct": -5.866455488445721,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 0.5777988994672301
+    "excess_gross_pct": 0.6183487479879846
   },
   {
     "symbol": "CBT",
@@ -262495,11 +262500,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 12.433634884788969,
-    "net_assumed_return_pct": 12.23363488478897,
+    "gross_price_return_pct": 12.389388544232972,
+    "net_assumed_return_pct": 12.189388544232973,
     "adverse_excursion_pct": -7.227133793619522,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 12.200405875503261
+    "excess_gross_pct": 12.156159534947264
   },
   {
     "symbol": "TURB",
@@ -264310,11 +264315,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 3.0260898755944288,
-    "net_assumed_return_pct": 2.8260898755944286,
+    "gross_price_return_pct": 2.9913064707880466,
+    "net_assumed_return_pct": 2.7913064707880464,
     "adverse_excursion_pct": -1.773913839588992,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 2.7928608663087218
+    "excess_gross_pct": 2.7580774615023396
   },
   {
     "symbol": "RXO",
@@ -264935,11 +264940,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 11.60598750293782,
-    "net_assumed_return_pct": 11.40598750293782,
+    "gross_price_return_pct": 11.610480844719673,
+    "net_assumed_return_pct": 11.410480844719673,
     "adverse_excursion_pct": -5.468168352443725,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 11.372758493652114
+    "excess_gross_pct": 11.377251835433967
   },
   {
     "symbol": "JXG",
@@ -265177,7 +265182,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -6.168890149055162,
     "net_assumed_return_pct": -6.368890149055162,
-    "adverse_excursion_pct": -7.334959273065178,
+    "adverse_excursion_pct": -7.617076126637912,
     "benchmark_price_return_pct": 0.233229009285707,
     "excess_gross_pct": -6.402119158340869
   },
@@ -266130,11 +266135,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 3.8261665707286285,
-    "net_assumed_return_pct": 3.6261665707286284,
+    "gross_price_return_pct": 3.873404307364403,
+    "net_assumed_return_pct": 3.673404307364403,
     "adverse_excursion_pct": -10.628247481772746,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 3.5929375614429215
+    "excess_gross_pct": 3.640175298078696
   },
   {
     "symbol": "FLOC",
@@ -266650,11 +266655,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -7.04340420958559,
-    "net_assumed_return_pct": -7.243404209585591,
+    "gross_price_return_pct": -7.125306165773903,
+    "net_assumed_return_pct": -7.325306165773903,
     "adverse_excursion_pct": -26.453730432590884,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": -7.276633218871297
+    "excess_gross_pct": -7.35853517505961
   },
   {
     "symbol": "MEI",
@@ -266715,11 +266720,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 0.32921246029353757,
-    "net_assumed_return_pct": 0.12921246029353756,
+    "gross_price_return_pct": 0.3111694622188743,
+    "net_assumed_return_pct": 0.1111694622188743,
     "adverse_excursion_pct": -0.7937267619844368,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 0.09598345100783057
+    "excess_gross_pct": 0.07794045293316731
   },
   {
     "symbol": "SLAB",
@@ -266845,11 +266850,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 43.427113085635646,
-    "net_assumed_return_pct": 43.227113085635644,
+    "gross_price_return_pct": 43.47825722422392,
+    "net_assumed_return_pct": 43.278257224223914,
     "adverse_excursion_pct": -23.27365475480806,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": 43.19388407634994
+    "excess_gross_pct": 43.24502821493821
   },
   {
     "symbol": "KSCP",
@@ -267290,11 +267295,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-19",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -16.5975604109435,
-    "net_assumed_return_pct": -16.7975604109435,
+    "gross_price_return_pct": -17.073169136104084,
+    "net_assumed_return_pct": -17.273169136104084,
     "adverse_excursion_pct": -28.048783058498984,
     "benchmark_price_return_pct": 0.233229009285707,
-    "excess_gross_pct": -16.83078942022921
+    "excess_gross_pct": -17.306398145389792
   },
   {
     "symbol": "JAGU",
@@ -310191,7 +310196,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -1.9736854901274303,
     "net_assumed_return_pct": -2.1736854901274305,
-    "adverse_excursion_pct": -5.130259678618021,
+    "adverse_excursion_pct": -5.131577254992747,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -3.808751149211431
   },
@@ -310429,11 +310434,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -11.60000715255709,
-    "net_assumed_return_pct": -11.80000715255709,
+    "gross_price_return_pct": -9.999999999999998,
+    "net_assumed_return_pct": -10.199999999999998,
     "adverse_excursion_pct": -20.00000496705353,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -13.435072811641092
+    "excess_gross_pct": -11.835065659083998
   },
   {
     "symbol": "UAVS",
@@ -310851,7 +310856,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -0.040462184180034555,
     "net_assumed_return_pct": -0.24046218418003457,
-    "adverse_excursion_pct": -2.2354835836823295,
+    "adverse_excursion_pct": -2.22536610829418,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -1.8755278432640354
   },
@@ -311871,7 +311876,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -1.6470628626206296,
     "net_assumed_return_pct": -1.8470628626206296,
-    "adverse_excursion_pct": -2.0000008975758266,
+    "adverse_excursion_pct": -1.8823511460248188,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -3.4821285217046305
   },
@@ -312049,11 +312054,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -0.6999969601630629,
-    "net_assumed_return_pct": -0.8999969601630629,
+    "gross_price_return_pct": 0.0,
+    "net_assumed_return_pct": -0.2,
     "adverse_excursion_pct": -5.7142803620318094,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -2.5350626192470638
+    "excess_gross_pct": -1.8350656590840009
   },
   {
     "symbol": "GLDG",
@@ -312169,11 +312174,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -9.860786504733799,
-    "net_assumed_return_pct": -10.060786504733798,
+    "gross_price_return_pct": -9.74477871602466,
+    "net_assumed_return_pct": -9.94477871602466,
     "adverse_excursion_pct": -18.793503785102438,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -11.6958521638178
+    "excess_gross_pct": -11.57984437510866
   },
   {
     "symbol": "MRM",
@@ -312584,11 +312589,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -6.653332710266113,
-    "net_assumed_return_pct": -6.8533327102661135,
-    "adverse_excursion_pct": -6.653332710266113,
+    "gross_price_return_pct": -6.666668256123865,
+    "net_assumed_return_pct": -6.866668256123865,
+    "adverse_excursion_pct": -6.666668256123865,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -8.488398369350115
+    "excess_gross_pct": -8.501733915207865
   },
   {
     "symbol": "MYSE",
@@ -312644,11 +312649,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -3.8002362542629675,
-    "net_assumed_return_pct": -4.000236254262967,
+    "gross_price_return_pct": -3.801676829037137,
+    "net_assumed_return_pct": -4.001676829037137,
     "adverse_excursion_pct": -9.655972822902081,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -5.635301913346968
+    "excess_gross_pct": -5.636742488121138
   },
   {
     "symbol": "PDCC",
@@ -312706,7 +312711,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -8.651216455484,
     "net_assumed_return_pct": -8.851216455484,
-    "adverse_excursion_pct": -10.718959131197392,
+    "adverse_excursion_pct": -10.802143556099264,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -10.486282114568002
   },
@@ -312884,11 +312889,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": -8.116399231030691,
-    "net_assumed_return_pct": -8.31639923103069,
+    "gross_price_return_pct": -8.14815053093232,
+    "net_assumed_return_pct": -8.348150530932319,
     "adverse_excursion_pct": -9.841269360708328,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -9.951464890114693
+    "excess_gross_pct": -9.983216190016321
   },
   {
     "symbol": "YDDL",
@@ -313361,7 +313366,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -2.7684294151131494,
     "net_assumed_return_pct": -2.9684294151131496,
-    "adverse_excursion_pct": -5.156290255577723,
+    "adverse_excursion_pct": -5.167890235578742,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -4.60349507419715
   },
@@ -313541,7 +313546,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -1.4888034917292403,
     "net_assumed_return_pct": -1.6888034917292403,
-    "adverse_excursion_pct": -3.559118158225527,
+    "adverse_excursion_pct": -3.5591714020382637,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -3.323869150813241
   },
@@ -314559,11 +314564,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 4.438497969378186,
-    "net_assumed_return_pct": 4.2384979693781855,
+    "gross_price_return_pct": 4.278067451737377,
+    "net_assumed_return_pct": 4.078067451737377,
     "adverse_excursion_pct": -5.882356691075352,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": 2.6034323102941848
+    "excess_gross_pct": 2.4430017926533765
   },
   {
     "symbol": "GIPR",
@@ -314974,11 +314979,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-27",
     "end_date": "2026-12-03",
-    "gross_price_return_pct": 0.6037838380085203,
-    "net_assumed_return_pct": 0.4037838380085203,
-    "adverse_excursion_pct": -5.0377286175635305,
+    "gross_price_return_pct": 0.7547185513506305,
+    "net_assumed_return_pct": 0.5547185513506305,
+    "adverse_excursion_pct": -4.905653714539171,
     "benchmark_price_return_pct": 1.8350656590840009,
-    "excess_gross_pct": -1.2312818210754806
+    "excess_gross_pct": -1.0803471077333704
   },
   {
     "symbol": "MREO",
@@ -315736,7 +315741,7 @@
     "end_date": "2026-12-03",
     "gross_price_return_pct": -0.8540345939431759,
     "net_assumed_return_pct": -1.054034593943176,
-    "adverse_excursion_pct": -2.1731409033798332,
+    "adverse_excursion_pct": -2.1739109509576693,
     "benchmark_price_return_pct": 1.8350656590840009,
     "excess_gross_pct": -2.689100253027177
   },
