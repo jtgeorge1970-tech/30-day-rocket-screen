@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-05T04:03:21.276914+00:00",
+  "recorded_at": "2026-12-05T09:58:15.213217+00:00",
   "market_asof": "2026-12-04",
   "qualified_cohorts": 40,
   "all_prediction_files": 50,
-  "attempts": 196,
+  "attempts": 197,
   "cohort_rows": 5935,
   "outcome_counts": {
     "MATURE": 11078,
@@ -340,7 +340,8 @@
     "attempts/20261204T044500238044Z.json": "7a4bf9444b8a03148f6c6111d1a42375be697ba0f8c0bcd12eab8d6bb1cb680b",
     "attempts/20261204T111449024257Z.json": "a041873a2569cf39073529addd9194a775e04b3575d6d1972edd6be591b29177",
     "attempts/20261204T192424816018Z.json": "c7109294d5f72c6cbd67da1a2f553732b982a9da5c22dbd007e3bcec5c7544aa",
-    "attempts/20261205T034807704950Z.json": "6dd6209ea5d657d8b46de44ddc1d268c10de18dd62794cce0a5c6cc8a2de8de2"
+    "attempts/20261205T034807704950Z.json": "6dd6209ea5d657d8b46de44ddc1d268c10de18dd62794cce0a5c6cc8a2de8de2",
+    "attempts/20261205T094318478582Z.json": "5af3e880a34e498f160e45aeee1091bf16cd31b6479d0070a3ae733bd28695f9"
   },
   "control_unchanged": {
     "cursor": 4000,
@@ -405,19 +406,7 @@
       "VAL",
       "BNT",
       "TECH",
-      "ASA",
-      "CCU",
-      "CLBR",
-      "DSGR",
-      "EIC",
-      "FTW",
-      "INM",
-      "KTN",
-      "LEO",
-      "MHNC",
-      "MTAL",
-      "PSNL",
-      "RDIB"
+      "INM"
     ],
     "last_session": "2026-12-04"
   },
