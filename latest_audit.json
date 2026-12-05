@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-05T09:58:15.213217+00:00",
+  "recorded_at": "2026-12-05T12:48:02.758455+00:00",
   "market_asof": "2026-12-04",
   "qualified_cohorts": 40,
   "all_prediction_files": 50,
-  "attempts": 197,
+  "attempts": 198,
   "cohort_rows": 5935,
   "outcome_counts": {
     "MATURE": 11078,
@@ -341,7 +341,8 @@
     "attempts/20261204T111449024257Z.json": "a041873a2569cf39073529addd9194a775e04b3575d6d1972edd6be591b29177",
     "attempts/20261204T192424816018Z.json": "c7109294d5f72c6cbd67da1a2f553732b982a9da5c22dbd007e3bcec5c7544aa",
     "attempts/20261205T034807704950Z.json": "6dd6209ea5d657d8b46de44ddc1d268c10de18dd62794cce0a5c6cc8a2de8de2",
-    "attempts/20261205T094318478582Z.json": "5af3e880a34e498f160e45aeee1091bf16cd31b6479d0070a3ae733bd28695f9"
+    "attempts/20261205T094318478582Z.json": "5af3e880a34e498f160e45aeee1091bf16cd31b6479d0070a3ae733bd28695f9",
+    "attempts/20261205T123213117358Z.json": "614a9149bd0b5d4751fdd1341fcf90ea718ee29003540b953f9da968eee508b8"
   },
   "control_unchanged": {
     "cursor": 4000,
