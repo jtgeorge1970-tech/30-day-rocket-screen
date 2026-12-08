@@ -1,56 +1,59 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-05T12:48:02.758455+00:00
-Market as-of: 2026-12-04; qualified cohorts: 40; cohort rows: 5935; attempts retained: 198.
-Outcome counts: {'MATURE': 11078, 'PENDING': 12507, 'CORPORATE_ACTION_REVIEW': 89, 'MISSING_SESSIONS': 31, 'INELIGIBLE_DATA': 5970}.
-Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 124, 'selected': 184}.
-Cycle ledger: {'complete_signal_cohorts': 40, 'pending_entries': 1, 'open_positions': 48, 'closed_trades': 49, 'benchmark_pairs': 49, 'review_trades': 0}.
+Audit UTC: 2026-12-08T08:05:27.109026+00:00
+Market as-of: 2026-12-07; qualified cohorts: 41; cohort rows: 6121; attempts retained: 199.
+Outcome counts: {'MATURE': 11544, 'PENDING': 12609, 'CORPORATE_ACTION_REVIEW': 95, 'MISSING_SESSIONS': 37, 'INELIGIBLE_DATA': 6320}.
+Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 122, 'selected': 186}.
+Cycle ledger: {'complete_signal_cohorts': 41, 'pending_entries': 1, 'open_positions': 49, 'closed_trades': 49, 'benchmark_pairs': 49, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
 Rejected candidates are controls. Overlapping horizons are not independent trades.
 
 | Horizon (sessions) | Mature | Pending | Data-ineligible | Other errors | First exit date |
 |---|---:|---:|---:|---:|---|
-| 5 | 4128 | 599 | 1194 | 14 | 2026-10-16 |
-| 10 | 3507 | 1202 | 1194 | 32 | 2026-10-23 |
-| 20 | 2294 | 2402 | 1194 | 45 | 2026-11-06 |
-| 30 | 1149 | 3563 | 1194 | 29 | 2026-11-20 |
-| 60 | 0 | 4741 | 1194 | 0 | 2027-01-06 |
+| 5 | 4247 | 593 | 1264 | 17 | 2026-10-16 |
+| 10 | 3626 | 1198 | 1264 | 33 | 2026-10-23 |
+| 20 | 2412 | 2398 | 1264 | 47 | 2026-11-06 |
+| 30 | 1259 | 3563 | 1264 | 35 | 2026-11-20 |
+| 60 | 0 | 4857 | 1264 | 0 | 2027-01-06 |
 
 By model, horizon and score band: see latest_audit.json. Unavailable average gains/losses, net returns, adverse excursions and SPY comparisons are null, not zero.
 
 ## Frozen v2.3 baseline quality leaders (not current keepers or BUY recommendations)
-Cohort recorded: 2026-12-05T04:03:16.153310+00:00; model: a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b.
-Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, 'observed_min': 9.728137871955788, 'observed_max': 64.07460214346207, 'scored_rows': 99, 'distribution': {'BELOW_40': 18, '40_TO_49_999': 32, '50_TO_59_999': 43, '60_TO_69_999': 6, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}, 'validated_buy_threshold': None, 'system_actionability_gate': 'RESEARCH_ONLY_NO_GO', 'gate_reason': 'OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED'}.
+Cohort recorded: 2026-12-08T08:05:19.919044+00:00; model: a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b.
+Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, 'observed_min': 12.65111048609374, 'observed_max': 64.02628874659703, 'scored_rows': 98, 'distribution': {'BELOW_40': 11, '40_TO_49_999': 44, '50_TO_59_999': 32, '60_TO_69_999': 11, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}, 'validated_buy_threshold': None, 'system_actionability_gate': 'RESEARCH_ONLY_NO_GO', 'gate_reason': 'OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED'}.
 | Symbol | Frozen score | Frozen classification |
 |---|---:|---|
-| TRNS | 64.075 | CANDIDATE |
-| MWH | 61.875 | CANDIDATE |
-| YARW | 61.637 | CANDIDATE |
-| GLXY | 61.617 | CANDIDATE |
-| GFR | 60.517 | CANDIDATE |
-| CCCC | 60.028 | CANDIDATE |
-| SPGI | 59.716 | CANDIDATE |
-| TLN | 59.589 | CANDIDATE |
-| WRBY | 59.495 | CANDIDATE |
-| JOE | 59.125 | CANDIDATE |
-| AMRZ | 59.114 | CANDIDATE |
-| CD | 59.068 | CANDIDATE |
-| GAP | 58.792 | CANDIDATE |
-| LEGN | 58.406 | CANDIDATE |
-| SGML | 58.318 | CANDIDATE |
-| ESNT | 58.194 | CANDIDATE |
-| ASAN | 57.938 | CANDIDATE |
-| SMPL | 57.576 | CANDIDATE |
-| ALKT | 57.132 | CANDIDATE |
-| WYFI | 56.953 | CANDIDATE |
-| GLSI | 56.706 | CANDIDATE |
-| VSAT | 56.685 | CANDIDATE |
-| SMP | 56.373 | CANDIDATE |
-| RUM | 56.011 | CANDIDATE |
-| DASH | 55.302 | CANDIDATE |
+| TRNS | 62.296 | CANDIDATE |
+| MWH | 61.805 | CANDIDATE |
+| GLXY | 61.605 | CANDIDATE |
+| CCCC | 61.493 | CANDIDATE |
+| SGML | 61.179 | CANDIDATE |
+| YARW | 61.133 | CANDIDATE |
+| GFR | 60.554 | CANDIDATE |
+| GAP | 60.479 | CANDIDATE |
+| ALKT | 60.338 | CANDIDATE |
+| TLN | 60.175 | CANDIDATE |
+| SPGI | 59.683 | CANDIDATE |
+| WRBY | 59.470 | CANDIDATE |
+| TMS | 59.361 | CANDIDATE |
+| NOA | 59.360 | CANDIDATE |
+| CD | 59.085 | CANDIDATE |
+| AMRZ | 59.049 | CANDIDATE |
+| JOE | 58.937 | CANDIDATE |
+| ESNT | 58.684 | CANDIDATE |
+| LEGN | 58.116 | CANDIDATE |
+| ASAN | 57.620 | CANDIDATE |
+| SMPL | 57.469 | CANDIDATE |
+| WYFI | 57.105 | CANDIDATE |
+| VSAT | 56.711 | CANDIDATE |
+| GLSI | 56.600 | CANDIDATE |
+| SMP | 56.401 | CANDIDATE |
 
 ## Source failures
+- ALL.PRH: ValueError: EMPTY_PROVIDER_RESPONSE
+- ATKR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- WFC.PRY: ValueError: EMPTY_PROVIDER_RESPONSE
 - UUU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - SVA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - WPRT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -108,9 +111,13 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - IPFX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BOW: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - PASG: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - TECH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - INM: ValueError: EMPTY_PROVIDER_RESPONSE
+- AES: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- GCDT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.

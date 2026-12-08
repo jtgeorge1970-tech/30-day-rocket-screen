@@ -1,6 +1,9 @@
 {
-  "cursor": 4000,
+  "cursor": 4100,
   "retry": [
+    "ALL.PRH",
+    "ATKR",
+    "WFC.PRY",
     "UUU",
     "SVA",
     "WPRT",
@@ -61,7 +64,11 @@
     "VAL",
     "BNT",
     "TECH",
-    "INM"
+    "INM",
+    "AES",
+    "DSGR",
+    "GCDT",
+    "PSNL"
   ],
-  "last_session": "2026-12-04"
+  "last_session": "2026-12-07"
 }
