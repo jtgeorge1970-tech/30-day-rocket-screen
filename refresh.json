@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-07",
-  "recorded_at": "2026-12-08T07:51:36.907239+00:00",
+  "recorded_at": "2026-12-08T12:19:59.240877+00:00",
   "symbols": {
     "TRNS": {
       "status": "FRESH",
@@ -1483,12 +1483,44 @@
       "bars": 502
     },
     "INM": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "INM",
-      "latest_date": "2026-12-03",
-      "bars": 525
+      "latest_date": "2026-12-07",
+      "bars": 527
+    },
+    "AES": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
+      "source": "UNVERIFIED",
+      "provider_ticker": "AES",
+      "latest_date": "2026-12-04",
+      "bars": 527
+    },
+    "DSGR": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "source": "UNVERIFIED",
+      "provider_ticker": "DSGR",
+      "latest_date": "2026-12-04",
+      "bars": 3
+    },
+    "GCDT": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "GCDT",
+      "latest_date": "2026-12-07",
+      "bars": 73
+    },
+    "PSNL": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "PSNL",
+      "latest_date": "2026-12-07",
+      "bars": 511
     },
     "A": {
       "status": "FRESH",
@@ -2145,14 +2177,6 @@
       "provider_ticker": "AERO",
       "latest_date": "2026-12-07",
       "bars": 272
-    },
-    "AES": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "AES",
-      "latest_date": "2026-12-04",
-      "bars": 527
     },
     "AESI": {
       "status": "FRESH",
@@ -10138,14 +10162,6 @@
       "latest_date": "2026-12-07",
       "bars": 534
     },
-    "DSGR": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "DSGR",
-      "latest_date": "2026-12-04",
-      "bars": 3
-    },
     "DSGX": {
       "status": "FRESH",
       "error": "",
@@ -13097,14 +13113,6 @@
       "provider_ticker": "GCBC",
       "latest_date": "2026-12-07",
       "bars": 513
-    },
-    "GCDT": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "GCDT",
-      "latest_date": "2026-12-04",
-      "bars": 72
     },
     "GCGR": {
       "status": "FRESH",
@@ -24337,14 +24345,6 @@
       "provider_ticker": "PSN",
       "latest_date": "2026-12-07",
       "bars": 533
-    },
-    "PSNL": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "PSNL",
-      "latest_date": "2026-12-04",
-      "bars": 510
     },
     "PSNY": {
       "status": "FRESH",

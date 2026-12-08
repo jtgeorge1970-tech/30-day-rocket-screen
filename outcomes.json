@@ -287467,9 +287467,14 @@
     "score": 35.25145977921797,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-23",
-    "end_date": "2026-12-07"
+    "end_date": "2026-12-07",
+    "gross_price_return_pct": 1.5292586203059289,
+    "net_assumed_return_pct": 1.329258620305929,
+    "adverse_excursion_pct": -12.433509908923469,
+    "benchmark_price_return_pct": -0.44040732347705447,
+    "excess_gross_pct": 1.9696659437829833
   },
   {
     "symbol": "PSNL",

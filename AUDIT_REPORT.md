@@ -1,9 +1,9 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-08T08:05:27.109026+00:00
-Market as-of: 2026-12-07; qualified cohorts: 41; cohort rows: 6121; attempts retained: 199.
-Outcome counts: {'MATURE': 11544, 'PENDING': 12609, 'CORPORATE_ACTION_REVIEW': 95, 'MISSING_SESSIONS': 37, 'INELIGIBLE_DATA': 6320}.
-Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 122, 'selected': 186}.
+Audit UTC: 2026-12-08T12:28:52.522695+00:00
+Market as-of: 2026-12-07; qualified cohorts: 41; cohort rows: 6121; attempts retained: 200.
+Outcome counts: {'MATURE': 11545, 'PENDING': 12609, 'CORPORATE_ACTION_REVIEW': 95, 'MISSING_SESSIONS': 36, 'INELIGIBLE_DATA': 6320}.
+Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 123, 'selected': 186}.
 Cycle ledger: {'complete_signal_cohorts': 41, 'pending_entries': 1, 'open_positions': 49, 'closed_trades': 49, 'benchmark_pairs': 49, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
@@ -12,7 +12,7 @@ Rejected candidates are controls. Overlapping horizons are not independent trade
 | Horizon (sessions) | Mature | Pending | Data-ineligible | Other errors | First exit date |
 |---|---:|---:|---:|---:|---|
 | 5 | 4247 | 593 | 1264 | 17 | 2026-10-16 |
-| 10 | 3626 | 1198 | 1264 | 33 | 2026-10-23 |
+| 10 | 3627 | 1198 | 1264 | 32 | 2026-10-23 |
 | 20 | 2412 | 2398 | 1264 | 47 | 2026-11-06 |
 | 30 | 1259 | 3563 | 1264 | 35 | 2026-11-20 |
 | 60 | 0 | 4857 | 1264 | 0 | 2027-01-06 |
@@ -114,10 +114,7 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - TECH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AES: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- GCDT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.

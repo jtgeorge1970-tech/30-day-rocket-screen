@@ -1,9 +1,9 @@
 # OFTS daily research
 
 Market session: 2026-12-07
-Selected: 186; refreshed: 122; refresh errors: 68
-Qualified prediction cohorts saved: 41; current coverage: 122/186
-Outcome counts: {'CORPORATE_ACTION_REVIEW': 95, 'INELIGIBLE_DATA': 6320, 'MATURE': 11544, 'MISSING_SESSIONS': 37, 'PENDING': 12609}
+Selected: 186; refreshed: 123; refresh errors: 65
+Qualified prediction cohorts saved: 41; current coverage: 123/186
+Outcome counts: {'CORPORATE_ACTION_REVIEW': 95, 'INELIGIBLE_DATA': 6320, 'MATURE': 11545, 'MISSING_SESSIONS': 36, 'PENDING': 12609}
 Cycle fingerprints saved: 136/228
 Signal states: BUY=1, SELL=11, NO_TRADE=216
 Cycle ledger: pending entries=1; open positions=49; closed trades=49; SPY pairs=49
@@ -256,13 +256,13 @@ Count: 2 of 115 scored CANDIDATE names
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 10,
     "score_band": "0-40",
-    "observations": 380,
-    "positive_net_pct": 42.63157894736842,
-    "average_net_pct": -2.294998138332575,
-    "average_positive_pct": 5.972569889951291,
+    "observations": 381,
+    "positive_net_pct": 42.78215223097113,
+    "average_net_pct": -2.285485653401765,
+    "average_positive_pct": 5.944083317744878,
     "average_nonpositive_pct": -8.438787223571044,
-    "benchmark_pairs": 380,
-    "average_excess_pct": -0.22510559834678923,
+    "benchmark_pairs": 381,
+    "average_excess_pct": -0.21934504311810216,
     "worst_adverse_excursion_pct": -95.51242232978043
   },
   {
@@ -438,8 +438,5 @@ Count: 2 of 115 scored CANDIDATE names
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - TECH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AES: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- GCDT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY

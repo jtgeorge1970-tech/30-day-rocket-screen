@@ -1,15 +1,15 @@
 {
-  "recorded_at": "2026-12-08T08:05:27.109026+00:00",
+  "recorded_at": "2026-12-08T12:28:52.522695+00:00",
   "market_asof": "2026-12-07",
   "qualified_cohorts": 41,
   "all_prediction_files": 51,
-  "attempts": 199,
+  "attempts": 200,
   "cohort_rows": 6121,
   "outcome_counts": {
-    "MATURE": 11544,
+    "MATURE": 11545,
     "PENDING": 12609,
     "CORPORATE_ACTION_REVIEW": 95,
-    "MISSING_SESSIONS": 37,
+    "MISSING_SESSIONS": 36,
     "INELIGIBLE_DATA": 6320
   },
   "outcome_recompute_matches_saved": true,
@@ -346,7 +346,8 @@
     "attempts/20261205T034807704950Z.json": "6dd6209ea5d657d8b46de44ddc1d268c10de18dd62794cce0a5c6cc8a2de8de2",
     "attempts/20261205T094318478582Z.json": "5af3e880a34e498f160e45aeee1091bf16cd31b6479d0070a3ae733bd28695f9",
     "attempts/20261205T123213117358Z.json": "614a9149bd0b5d4751fdd1341fcf90ea718ee29003540b953f9da968eee508b8",
-    "attempts/20261208T075136907239Z.json": "5a6b4ab24cbd00ec1192dd22e98d102b1fcf341951a2423bcd250a720d6ee5f1"
+    "attempts/20261208T075136907239Z.json": "5a6b4ab24cbd00ec1192dd22e98d102b1fcf341951a2423bcd250a720d6ee5f1",
+    "attempts/20261208T121959240877Z.json": "cd1f5cf18e405adbedc5c90f40d3fd127f90c3f514cecaa1b9d72e84706dfda1"
   },
   "control_unchanged": {
     "cursor": 4100,
@@ -414,18 +415,15 @@
       "VAL",
       "BNT",
       "TECH",
-      "INM",
       "AES",
-      "DSGR",
-      "GCDT",
-      "PSNL"
+      "DSGR"
     ],
     "last_session": "2026-12-07"
   },
   "freshness_gate": {
     "passed": true,
     "required_stale": [],
-    "fresh": 122,
+    "fresh": 123,
     "selected": 186
   },
   "cycle_summary": {
@@ -989,19 +987,19 @@
       "score_band": "<40",
       "observations": 525,
       "statuses": {
-        "MATURE": 380,
+        "MATURE": 381,
         "CORPORATE_ACTION_REVIEW": 2,
-        "MISSING_SESSIONS": 3,
+        "MISSING_SESSIONS": 2,
         "PENDING": 140
       },
-      "mature": 380,
-      "positive": 162,
+      "mature": 381,
+      "positive": 163,
       "nonpositive": 218,
-      "average_net_pct": -2.294998138332575,
-      "average_positive_pct": 5.972569889951291,
+      "average_net_pct": -2.285485653401765,
+      "average_positive_pct": 5.944083317744878,
       "average_nonpositive_pct": -8.438787223571044,
-      "benchmark_pairs": 380,
-      "average_excess_gross_pct": -0.22510559834678923,
+      "benchmark_pairs": 381,
+      "average_excess_gross_pct": -0.21934504311810216,
       "worst_adverse_excursion_pct": -95.51242232978043
     },
     {
