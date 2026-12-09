@@ -1,8 +1,8 @@
 # OFTS daily research
 
 Market session: 2026-12-08
-Selected: 194; refreshed: 126; refresh errors: 71
-Qualified prediction cohorts saved: 42; current coverage: 126/194
+Selected: 194; refreshed: 127; refresh errors: 67
+Qualified prediction cohorts saved: 42; current coverage: 127/194
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 101, 'INELIGIBLE_DATA': 6680, 'MATURE': 12016, 'MISSING_SESSIONS': 37, 'PENDING': 12741}
 Cycle fingerprints saved: 125/236
 Signal states: BUY=1, SELL=2, NO_TRADE=233
@@ -438,9 +438,5 @@ Count: 0 of 100 scored CANDIDATE names
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - TECH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AES: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- TGL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
