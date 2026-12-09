@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-08T15:06:03.874047+00:00",
+  "generated_at": "2026-12-09T07:23:05.398056+00:00",
   "methodology": "Frozen close-confirmed BUY/SELL; hypothetical next-session open; 0.20% round-trip cost",
   "production_approved": false,
   "positions": [
-    {
-      "symbol": "ACRE",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-11-04",
-      "planned_entry_date": "2026-11-05",
-      "entry_score": 51.70208544511898,
-      "cycle": {
-        "cycle_sessions": 58,
-        "median_swing_pct": 19.673459908470747,
-        "completed_cycle_intervals": 15,
-        "confirmed_turns": 17,
-        "timing_consistency": 71.47013150204558,
-        "amplitude_consistency": 61.22482709989955,
-        "confidence": "HIGH"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-11-05",
-      "entry_open": 3.5399999618530273,
-      "exit_signal_date": "2026-12-07",
-      "planned_exit_date": "2026-12-08"
-    },
     {
       "symbol": "AKAM",
       "status": "OPEN",
@@ -44,27 +23,6 @@
       "entry_open": 93.33999633789062
     },
     {
-      "symbol": "AOMR",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-10-27",
-      "planned_entry_date": "2026-10-28",
-      "entry_score": 43.8854879412459,
-      "cycle": {
-        "cycle_sessions": 50,
-        "median_swing_pct": 13.744368135986656,
-        "completed_cycle_intervals": 17,
-        "confirmed_turns": 19,
-        "timing_consistency": 42.24050796383986,
-        "amplitude_consistency": 59.371676358605626,
-        "confidence": "MEDIUM"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-10-28",
-      "entry_open": 7.349999904632568,
-      "exit_signal_date": "2026-12-07",
-      "planned_exit_date": "2026-12-08"
-    },
-    {
       "symbol": "ARCB",
       "status": "OPEN",
       "entry_signal_date": "2026-12-01",
@@ -82,27 +40,6 @@
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-12-02",
       "entry_open": 138.39999389648438
-    },
-    {
-      "symbol": "ARCO",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-11-27",
-      "planned_entry_date": "2026-11-30",
-      "entry_score": 53.20264636211765,
-      "cycle": {
-        "cycle_sessions": 37.0,
-        "median_swing_pct": 14.205811674488967,
-        "completed_cycle_intervals": 24,
-        "confirmed_turns": 26,
-        "timing_consistency": 47.86538028169014,
-        "amplitude_consistency": 60.09785140641238,
-        "confidence": "MEDIUM"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-11-30",
-      "entry_open": 7.090000152587891,
-      "exit_signal_date": "2026-12-07",
-      "planned_exit_date": "2026-12-08"
     },
     {
       "symbol": "ASAN",
@@ -201,7 +138,7 @@
     },
     {
       "symbol": "CD",
-      "status": "PENDING_ENTRY",
+      "status": "OPEN",
       "entry_signal_date": "2026-12-07",
       "planned_entry_date": "2026-12-08",
       "entry_score": 59.084508481555176,
@@ -214,7 +151,9 @@
         "amplitude_consistency": 50.053337344652334,
         "confidence": "MEDIUM"
       },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "entry_date": "2026-12-08",
+      "entry_open": 5.0
     },
     {
       "symbol": "CLFD",
@@ -234,27 +173,6 @@
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-12-02",
       "entry_open": 30.700000762939453
-    },
-    {
-      "symbol": "CLSK",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-12-02",
-      "planned_entry_date": "2026-12-03",
-      "entry_score": 55.903428549425364,
-      "cycle": {
-        "cycle_sessions": 27.0,
-        "median_swing_pct": 29.169059505558415,
-        "completed_cycle_intervals": 28,
-        "confirmed_turns": 30,
-        "timing_consistency": 51.815500000000014,
-        "amplitude_consistency": 61.80731311850276,
-        "confidence": "MEDIUM"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-12-03",
-      "entry_open": 5.380000114440918,
-      "exit_signal_date": "2026-12-07",
-      "planned_exit_date": "2026-12-08"
     },
     {
       "symbol": "CODX",
@@ -390,27 +308,6 @@
       "entry_open": 3.2799999713897705
     },
     {
-      "symbol": "IREN",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-11-23",
-      "planned_entry_date": "2026-11-24",
-      "entry_score": 50.38227293564324,
-      "cycle": {
-        "cycle_sessions": 24,
-        "median_swing_pct": 35.916942529539924,
-        "completed_cycle_intervals": 33,
-        "confirmed_turns": 35,
-        "timing_consistency": 48.33363636363637,
-        "amplitude_consistency": 45.16602878872178,
-        "confidence": "MEDIUM"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-11-24",
-      "entry_open": 14.109999656677246,
-      "exit_signal_date": "2026-12-07",
-      "planned_exit_date": "2026-12-08"
-    },
-    {
       "symbol": "JVA",
       "status": "OPEN",
       "entry_signal_date": "2026-12-03",
@@ -447,6 +344,23 @@
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-10-23",
       "entry_open": 23.65999984741211
+    },
+    {
+      "symbol": "LAZ",
+      "status": "PENDING_ENTRY",
+      "entry_signal_date": "2026-12-08",
+      "planned_entry_date": "2026-12-09",
+      "entry_score": 48.60554365536561,
+      "cycle": {
+        "cycle_sessions": 40.0,
+        "median_swing_pct": 17.3805568122392,
+        "completed_cycle_intervals": 20,
+        "confirmed_turns": 22,
+        "timing_consistency": 42.485344827586204,
+        "amplitude_consistency": 56.135283019599335,
+        "confidence": "MEDIUM"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
     },
     {
       "symbol": "LBTYB",
@@ -658,27 +572,6 @@
       "entry_open": 33.099998474121094
     },
     {
-      "symbol": "RIGL",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-11-24",
-      "planned_entry_date": "2026-11-25",
-      "entry_score": 44.0649283177902,
-      "cycle": {
-        "cycle_sessions": 44.0,
-        "median_swing_pct": 23.38709653791331,
-        "completed_cycle_intervals": 22,
-        "confirmed_turns": 24,
-        "timing_consistency": 35.35174418604652,
-        "amplitude_consistency": 45.45823400469116,
-        "confidence": "LOW"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-11-25",
-      "entry_open": 44.0,
-      "exit_signal_date": "2026-12-07",
-      "planned_exit_date": "2026-12-08"
-    },
-    {
       "symbol": "SDOT",
       "status": "OPEN",
       "entry_signal_date": "2026-12-01",
@@ -715,27 +608,6 @@
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-11-30",
       "entry_open": 64.98999786376953
-    },
-    {
-      "symbol": "SGML",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-11-30",
-      "planned_entry_date": "2026-12-01",
-      "entry_score": 58.44247837956196,
-      "cycle": {
-        "cycle_sessions": 24.0,
-        "median_swing_pct": 26.039780922788825,
-        "completed_cycle_intervals": 38,
-        "confirmed_turns": 40,
-        "timing_consistency": 59.54524737631185,
-        "amplitude_consistency": 56.66484277444888,
-        "confidence": "MEDIUM"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-12-01",
-      "entry_open": 4.360000133514404,
-      "exit_signal_date": "2026-12-07",
-      "planned_exit_date": "2026-12-08"
     },
     {
       "symbol": "SITM",
@@ -2534,6 +2406,230 @@
       "missed_observed_swing_pct": 42.446041585964544,
       "benchmark_price_return_pct": -4.096827642076761,
       "excess_gross_pct": -8.126690077169519
+    },
+    {
+      "symbol": "ACRE",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-11-04",
+      "entry_date": "2026-11-05",
+      "entry_open": 3.5399999618530273,
+      "exit_signal_date": "2026-12-07",
+      "exit_date": "2026-12-08",
+      "exit_open": 3.440000057220459,
+      "holding_sessions": 22,
+      "gross_return_pct": -2.8248560935074996,
+      "net_assumed_return_pct": -3.0248560935074997,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 51.70208544511898,
+      "entry_cycle": {
+        "cycle_sessions": 58,
+        "median_swing_pct": 19.673459908470747,
+        "completed_cycle_intervals": 15,
+        "confirmed_turns": 17,
+        "timing_consistency": 71.47013150204558,
+        "amplitude_consistency": 61.22482709989955,
+        "confidence": "HIGH"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -5.367233312652431,
+      "best_high_return_pct": 10.169495406603367,
+      "observed_ordered_swing_pct": 16.071435033667036,
+      "captured_observed_swing_pct": -17.5768752920314,
+      "missed_observed_swing_pct": 16.071435033667036,
+      "benchmark_price_return_pct": -5.575658655371862,
+      "excess_gross_pct": 2.750802561864363
+    },
+    {
+      "symbol": "AOMR",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-10-27",
+      "entry_date": "2026-10-28",
+      "entry_open": 7.349999904632568,
+      "exit_signal_date": "2026-12-07",
+      "exit_date": "2026-12-08",
+      "exit_open": 5.019999980926514,
+      "holding_sessions": 28,
+      "gross_return_pct": -31.700679645417395,
+      "net_assumed_return_pct": -31.900679645417394,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 43.8854879412459,
+      "entry_cycle": {
+        "cycle_sessions": 50,
+        "median_swing_pct": 13.744368135986656,
+        "completed_cycle_intervals": 17,
+        "confirmed_turns": 19,
+        "timing_consistency": 42.24050796383986,
+        "amplitude_consistency": 59.371676358605626,
+        "confidence": "MEDIUM"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -32.476192039388444,
+      "best_high_return_pct": 0.6802747127023556,
+      "observed_ordered_swing_pct": 15.476194756191465,
+      "captured_observed_swing_pct": -204.83510413782497,
+      "missed_observed_swing_pct": 15.476194756191465,
+      "benchmark_price_return_pct": -6.305175467669432,
+      "excess_gross_pct": -25.395504177747963
+    },
+    {
+      "symbol": "ARCO",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-11-27",
+      "entry_date": "2026-11-30",
+      "entry_open": 7.090000152587891,
+      "exit_signal_date": "2026-12-07",
+      "exit_date": "2026-12-08",
+      "exit_open": 6.800000190734863,
+      "holding_sessions": 6,
+      "gross_return_pct": -4.090267357006693,
+      "net_assumed_return_pct": -4.290267357006694,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 53.20264636211765,
+      "entry_cycle": {
+        "cycle_sessions": 37.0,
+        "median_swing_pct": 14.205811674488967,
+        "completed_cycle_intervals": 24,
+        "confirmed_turns": 26,
+        "timing_consistency": 47.86538028169014,
+        "amplitude_consistency": 60.09785140641238,
+        "confidence": "MEDIUM"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -4.090267357006693,
+      "best_high_return_pct": 6.346964733151439,
+      "observed_ordered_swing_pct": 6.346964733151439,
+      "captured_observed_swing_pct": -64.44446328246362,
+      "missed_observed_swing_pct": 6.346964733151439,
+      "benchmark_price_return_pct": -1.2352648636152042,
+      "excess_gross_pct": -2.8550024933914893
+    },
+    {
+      "symbol": "CLSK",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-12-02",
+      "entry_date": "2026-12-03",
+      "entry_open": 5.380000114440918,
+      "exit_signal_date": "2026-12-07",
+      "exit_date": "2026-12-08",
+      "exit_open": 4.739999771118164,
+      "holding_sessions": 3,
+      "gross_return_pct": -11.895916909088422,
+      "net_assumed_return_pct": -12.095916909088421,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 55.903428549425364,
+      "entry_cycle": {
+        "cycle_sessions": 27.0,
+        "median_swing_pct": 29.169059505558415,
+        "completed_cycle_intervals": 28,
+        "confirmed_turns": 30,
+        "timing_consistency": 51.815500000000014,
+        "amplitude_consistency": 61.80731311850276,
+        "confidence": "MEDIUM"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -17.1003728015636,
+      "best_high_return_pct": 9.256499210559754,
+      "observed_ordered_swing_pct": 11.536998175260905,
+      "captured_observed_swing_pct": -103.11102358148202,
+      "missed_observed_swing_pct": 11.536998175260905,
+      "benchmark_price_return_pct": -1.4063562818090958,
+      "excess_gross_pct": -10.489560627279326
+    },
+    {
+      "symbol": "IREN",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-11-23",
+      "entry_date": "2026-11-24",
+      "entry_open": 14.109999656677246,
+      "exit_signal_date": "2026-12-07",
+      "exit_date": "2026-12-08",
+      "exit_open": 13.305000305175781,
+      "holding_sessions": 9,
+      "gross_return_pct": -5.705169178516012,
+      "net_assumed_return_pct": -5.9051691785160125,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 50.38227293564324,
+      "entry_cycle": {
+        "cycle_sessions": 24,
+        "median_swing_pct": 35.916942529539924,
+        "completed_cycle_intervals": 33,
+        "confirmed_turns": 35,
+        "timing_consistency": 48.33363636363637,
+        "amplitude_consistency": 45.16602878872178,
+        "confidence": "MEDIUM"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -19.610200652134814,
+      "best_high_return_pct": 21.68675048952693,
+      "observed_ordered_swing_pct": 51.37088471008655,
+      "captured_observed_swing_pct": -11.105841783168309,
+      "missed_observed_swing_pct": 51.37088471008655,
+      "benchmark_price_return_pct": 1.0683008253465243,
+      "excess_gross_pct": -6.773470003862537
+    },
+    {
+      "symbol": "RIGL",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-11-24",
+      "entry_date": "2026-11-25",
+      "entry_open": 44.0,
+      "exit_signal_date": "2026-12-07",
+      "exit_date": "2026-12-08",
+      "exit_open": 40.439998626708984,
+      "holding_sessions": 8,
+      "gross_return_pct": -8.090912212025037,
+      "net_assumed_return_pct": -8.290912212025036,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 44.0649283177902,
+      "entry_cycle": {
+        "cycle_sessions": 44.0,
+        "median_swing_pct": 23.38709653791331,
+        "completed_cycle_intervals": 22,
+        "confirmed_turns": 24,
+        "timing_consistency": 35.35174418604652,
+        "amplitude_consistency": 45.45823400469116,
+        "confidence": "LOW"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -10.181817141446203,
+      "best_high_return_pct": 5.84090839732776,
+      "observed_ordered_swing_pct": 9.31925202559536,
+      "captured_observed_swing_pct": -86.81933045488326,
+      "missed_observed_swing_pct": 9.31925202559536,
+      "benchmark_price_return_pct": 2.785831268521788,
+      "excess_gross_pct": -10.876743480546825
+    },
+    {
+      "symbol": "SGML",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-11-30",
+      "entry_date": "2026-12-01",
+      "entry_open": 4.360000133514404,
+      "exit_signal_date": "2026-12-07",
+      "exit_date": "2026-12-08",
+      "exit_open": 4.0,
+      "holding_sessions": 5,
+      "gross_return_pct": -8.256883543354942,
+      "net_assumed_return_pct": -8.456883543354941,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 58.44247837956196,
+      "entry_cycle": {
+        "cycle_sessions": 24.0,
+        "median_swing_pct": 26.039780922788825,
+        "completed_cycle_intervals": 38,
+        "confirmed_turns": 40,
+        "timing_consistency": 59.54524737631185,
+        "amplitude_consistency": 56.66484277444888,
+        "confidence": "MEDIUM"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -9.403671405399827,
+      "best_high_return_pct": 13.302750136352447,
+      "observed_ordered_swing_pct": 14.08776314694029,
+      "captured_observed_swing_pct": -58.61032342205617,
+      "missed_observed_swing_pct": 14.08776314694029,
+      "benchmark_price_return_pct": -1.7307539109566505,
+      "excess_gross_pct": -6.526129632398291
     }
   ],
   "exceptions": [
@@ -3112,14 +3208,26 @@
       "signal_date": "2026-12-07",
       "signal": "SELL",
       "reason": "NO_OPEN_POSITION"
+    },
+    {
+      "symbol": "MWH",
+      "signal_date": "2026-12-08",
+      "signal": "SELL",
+      "reason": "NO_OPEN_POSITION"
+    },
+    {
+      "symbol": "WYFI",
+      "signal_date": "2026-12-08",
+      "signal": "SELL",
+      "reason": "NO_OPEN_POSITION"
     }
   ],
   "summary": {
-    "complete_signal_cohorts": 41,
+    "complete_signal_cohorts": 42,
     "pending_entries": 1,
-    "open_positions": 49,
-    "closed_trades": 49,
-    "benchmark_pairs": 49,
+    "open_positions": 43,
+    "closed_trades": 56,
+    "benchmark_pairs": 56,
     "review_trades": 0
   }
 }
