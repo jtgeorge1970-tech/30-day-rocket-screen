@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-09T13:44:33.502803+00:00",
+  "recorded_at": "2026-12-09T17:34:04.390610+00:00",
   "market_asof": "2026-12-08",
   "qualified_cohorts": 42,
   "all_prediction_files": 52,
-  "attempts": 203,
+  "attempts": 204,
   "cohort_rows": 6315,
   "outcome_counts": {
     "MATURE": 12016,
@@ -353,7 +353,8 @@
     "attempts/20261208T121959240877Z.json": "cd1f5cf18e405adbedc5c90f40d3fd127f90c3f514cecaa1b9d72e84706dfda1",
     "attempts/20261208T145038584962Z.json": "506727417f31fcd4a05482ca0ab218efb9cbf0ca1adba101712e21a20ab2dec1",
     "attempts/20261209T070553188522Z.json": "abd968270f2e35c04fc98a80c8ec42ff849e23216fa5a46794b67dd0845bebb6",
-    "attempts/20261209T133244666978Z.json": "14ad11a72be94fedc116793a354c037dee22abd407e9f97512b83744be7be155"
+    "attempts/20261209T133244666978Z.json": "14ad11a72be94fedc116793a354c037dee22abd407e9f97512b83744be7be155",
+    "attempts/20261209T171621780174Z.json": "98870c391d9943988a798ac3e1054e58ba711a69aec163549340f6ba180bbbc6"
   },
   "control_unchanged": {
     "cursor": 4200,
@@ -423,15 +424,19 @@
       "VAL",
       "BNT",
       "TECH",
+      "INM",
       "AES",
-      "DSGR"
+      "DSGR",
+      "SCNI",
+      "SNTI",
+      "SOS"
     ],
     "last_session": "2026-12-08"
   },
   "freshness_gate": {
     "passed": true,
     "required_stale": [],
-    "fresh": 127,
+    "fresh": 123,
     "selected": 194
   },
   "cycle_summary": {
