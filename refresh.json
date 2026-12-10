@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-09",
-  "recorded_at": "2026-12-10T10:46:41.188065+00:00",
+  "recorded_at": "2026-12-10T15:57:34.010193+00:00",
   "symbols": {
     "GAP": {
       "status": "FRESH",
@@ -1012,7 +1012,7 @@
     },
     "DV": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "DV",
       "latest_date": "2026-11-27",
@@ -1028,7 +1028,7 @@
     },
     "ATKR": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "ATKR",
       "latest_date": "2026-10-16",
@@ -1044,7 +1044,7 @@
     },
     "UUU": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "UUU",
       "latest_date": "2026-10-16",
@@ -1060,7 +1060,7 @@
     },
     "WPRT": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "WPRT",
       "latest_date": "2026-10-30",
@@ -1068,7 +1068,7 @@
     },
     "DYNC": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "DYNC",
       "latest_date": "2026-11-06",
@@ -1100,7 +1100,7 @@
     },
     "BWMN": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "BWMN",
       "latest_date": "2026-11-09",
@@ -1124,7 +1124,7 @@
     },
     "WKEY": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "WKEY",
       "latest_date": "2026-10-14",
@@ -1132,7 +1132,7 @@
     },
     "ACVA": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "ACVA",
       "latest_date": "2026-10-15",
@@ -1140,7 +1140,7 @@
     },
     "CBZ": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "CBZ",
       "latest_date": "2026-10-30",
@@ -1148,7 +1148,7 @@
     },
     "MIMI": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "MIMI",
       "latest_date": "2026-10-22",
@@ -1156,7 +1156,7 @@
     },
     "BZH": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "BZH",
       "latest_date": "2026-10-19",
@@ -1164,7 +1164,7 @@
     },
     "NATH": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "NATH",
       "latest_date": "2026-10-27",
@@ -1172,7 +1172,7 @@
     },
     "WALD": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "WALD",
       "latest_date": "2026-10-15",
@@ -1180,7 +1180,7 @@
     },
     "LRHC": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "LRHC",
       "latest_date": "2026-10-23",
@@ -1196,7 +1196,7 @@
     },
     "INDV": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "INDV",
       "latest_date": "2026-11-02",
@@ -1220,7 +1220,7 @@
     },
     "PSKY": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "PSKY",
       "latest_date": "2026-10-16",
@@ -1244,7 +1244,7 @@
     },
     "ACA": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "ACA",
       "latest_date": "2026-10-22",
@@ -1252,7 +1252,7 @@
     },
     "QRVO": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "QRVO",
       "latest_date": "2026-10-05",
@@ -1260,7 +1260,7 @@
     },
     "PERF": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "PERF",
       "latest_date": "2026-10-22",
@@ -1292,7 +1292,7 @@
     },
     "NVNI": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "NVNI",
       "latest_date": "2026-10-16",
@@ -1308,7 +1308,7 @@
     },
     "SLP": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "SLP",
       "latest_date": "2026-10-07",
@@ -1324,7 +1324,7 @@
     },
     "LNAI": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "LNAI",
       "latest_date": "2026-10-29",
@@ -1332,7 +1332,7 @@
     },
     "KVUE": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "KVUE",
       "latest_date": "2026-10-30",
@@ -1340,7 +1340,7 @@
     },
     "ADIL": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "ADIL",
       "latest_date": "2026-11-04",
@@ -1348,7 +1348,7 @@
     },
     "CCXI": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "CCXI",
       "latest_date": "2026-11-04",
@@ -1396,7 +1396,7 @@
     },
     "IBO": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "IBO",
       "latest_date": "2026-11-17",
@@ -1508,7 +1508,7 @@
     },
     "BNT": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "BNT",
       "latest_date": "2026-12-02",
@@ -1516,7 +1516,7 @@
     },
     "TECH": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "TECH",
       "latest_date": "2026-12-02",
@@ -1532,7 +1532,7 @@
     },
     "AES": {
       "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
       "source": "UNVERIFIED",
       "provider_ticker": "AES",
       "latest_date": "2026-12-04",
@@ -1569,6 +1569,54 @@
       "provider_ticker": "SOS",
       "latest_date": "2026-12-09",
       "bars": 543
+    },
+    "ACHV": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "source": "UNVERIFIED",
+      "provider_ticker": "ACHV",
+      "latest_date": "2026-12-08",
+      "bars": 22
+    },
+    "EZRA": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "source": "UNVERIFIED",
+      "provider_ticker": "EZRA",
+      "latest_date": "2026-12-08",
+      "bars": 15
+    },
+    "JATT": {
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
+      "provider_ticker": "JATT",
+      "latest_date": "2026-12-08",
+      "bars": 163
+    },
+    "KPTI": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "source": "UNVERIFIED",
+      "provider_ticker": "KPTI",
+      "latest_date": "2026-12-08",
+      "bars": 534
+    },
+    "LAB": {
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
+      "provider_ticker": "LAB",
+      "latest_date": "2026-12-08",
+      "bars": 517
+    },
+    "TCBI": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "source": "UNVERIFIED",
+      "provider_ticker": "TCBI",
+      "latest_date": "2026-12-08",
+      "bars": 532
     },
     "A": {
       "status": "FRESH",
@@ -1889,14 +1937,6 @@
       "provider_ticker": "ACHR",
       "latest_date": "2026-12-09",
       "bars": 539
-    },
-    "ACHV": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "ACHV",
-      "latest_date": "2026-12-08",
-      "bars": 22
     },
     "ACIC": {
       "status": "FRESH",
@@ -2539,9 +2579,9 @@
       "bars": 539
     },
     "AIFC": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "AIFC",
       "latest_date": "2026-12-09",
       "bars": 516
@@ -12130,14 +12170,6 @@
       "latest_date": "2026-12-09",
       "bars": 519
     },
-    "EZRA": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "EZRA",
-      "latest_date": "2026-12-08",
-      "bars": 15
-    },
     "F": {
       "status": "FRESH",
       "error": "",
@@ -17370,14 +17402,6 @@
       "latest_date": "2026-12-09",
       "bars": 183
     },
-    "JATT": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "JATT",
-      "latest_date": "2026-12-08",
-      "bars": 163
-    },
     "JAZZ": {
       "status": "FRESH",
       "error": "",
@@ -17459,9 +17483,9 @@
       "bars": 531
     },
     "JDZG": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "JDZG",
       "latest_date": "2026-12-09",
       "bars": 535
@@ -18210,14 +18234,6 @@
       "latest_date": "2026-12-09",
       "bars": 502
     },
-    "KPTI": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "KPTI",
-      "latest_date": "2026-12-08",
-      "bars": 534
-    },
     "KRC": {
       "status": "FRESH",
       "error": "",
@@ -18449,14 +18465,6 @@
       "provider_ticker": "L",
       "latest_date": "2026-12-09",
       "bars": 531
-    },
-    "LAB": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "LAB",
-      "latest_date": "2026-12-08",
-      "bars": 517
     },
     "LAC": {
       "status": "FRESH",
@@ -21483,9 +21491,9 @@
       "bars": 510
     },
     "MYSZ": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "MYSZ",
       "latest_date": "2026-12-09",
       "bars": 543
@@ -30025,14 +30033,6 @@
       "provider_ticker": "TBLA",
       "latest_date": "2026-12-09",
       "bars": 543
-    },
-    "TCBI": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "TCBI",
-      "latest_date": "2026-12-08",
-      "bars": 532
     },
     "TCBK": {
       "status": "FRESH",
