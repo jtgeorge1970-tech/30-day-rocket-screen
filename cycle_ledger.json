@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:34:13.162626+00:00",
+  "generated_at": "2026-12-10T10:56:08.107044+00:00",
   "methodology": "Frozen close-confirmed BUY/SELL; hypothetical next-session open; 0.20% round-trip cost",
   "production_approved": false,
   "positions": [
@@ -138,7 +138,7 @@
     },
     {
       "symbol": "CD",
-      "status": "OPEN",
+      "status": "OPEN_PENDING_EXIT",
       "entry_signal_date": "2026-12-07",
       "planned_entry_date": "2026-12-08",
       "entry_score": 59.084508481555176,
@@ -153,7 +153,9 @@
       },
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-12-08",
-      "entry_open": 5.0
+      "entry_open": 5.0,
+      "exit_signal_date": "2026-12-09",
+      "planned_exit_date": "2026-12-10"
     },
     {
       "symbol": "CLFD",
@@ -173,6 +175,23 @@
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-12-02",
       "entry_open": 30.700000762939453
+    },
+    {
+      "symbol": "CNR",
+      "status": "PENDING_ENTRY",
+      "entry_signal_date": "2026-12-09",
+      "planned_entry_date": "2026-12-10",
+      "entry_score": 50.87890293606284,
+      "cycle": {
+        "cycle_sessions": 31.0,
+        "median_swing_pct": 18.859031948053662,
+        "completed_cycle_intervals": 26,
+        "confirmed_turns": 28,
+        "timing_consistency": 39.769375000000004,
+        "amplitude_consistency": 52.5417935837889,
+        "confidence": "LOW"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
     },
     {
       "symbol": "CODX",
@@ -309,7 +328,7 @@
     },
     {
       "symbol": "JVA",
-      "status": "OPEN",
+      "status": "OPEN_PENDING_EXIT",
       "entry_signal_date": "2026-12-03",
       "planned_entry_date": "2026-12-04",
       "entry_score": 33.33283992438381,
@@ -324,7 +343,9 @@
       },
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-12-04",
-      "entry_open": 5.0
+      "entry_open": 5.0,
+      "exit_signal_date": "2026-12-09",
+      "planned_exit_date": "2026-12-10"
     },
     {
       "symbol": "KIM",
@@ -347,7 +368,7 @@
     },
     {
       "symbol": "LAZ",
-      "status": "PENDING_ENTRY",
+      "status": "OPEN",
       "entry_signal_date": "2026-12-08",
       "planned_entry_date": "2026-12-09",
       "entry_score": 48.60554365536561,
@@ -360,7 +381,9 @@
         "amplitude_consistency": 56.135283019599335,
         "confidence": "MEDIUM"
       },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "entry_date": "2026-12-09",
+      "entry_open": 39.38999938964844
     },
     {
       "symbol": "LBTYB",
@@ -3220,12 +3243,24 @@
       "signal_date": "2026-12-08",
       "signal": "SELL",
       "reason": "NO_OPEN_POSITION"
+    },
+    {
+      "symbol": "CBRL",
+      "signal_date": "2026-12-09",
+      "signal": "SELL",
+      "reason": "NO_OPEN_POSITION"
+    },
+    {
+      "symbol": "KHC",
+      "signal_date": "2026-12-09",
+      "signal": "SELL",
+      "reason": "NO_OPEN_POSITION"
     }
   ],
   "summary": {
-    "complete_signal_cohorts": 42,
+    "complete_signal_cohorts": 43,
     "pending_entries": 1,
-    "open_positions": 43,
+    "open_positions": 44,
     "closed_trades": 56,
     "benchmark_pairs": 56,
     "review_trades": 0
