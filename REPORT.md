@@ -1,8 +1,8 @@
 # OFTS daily research
 
 Market session: 2026-12-09
-Selected: 196; refreshed: 129; refresh errors: 76
-Qualified prediction cohorts saved: 43; current coverage: 129/196
+Selected: 196; refreshed: 125; refresh errors: 83
+Qualified prediction cohorts saved: 43; current coverage: 125/196
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 107, 'INELIGIBLE_DATA': 7050, 'MATURE': 12486, 'MISSING_SESSIONS': 40, 'PENDING': 12872}
 Cycle fingerprints saved: 127/233
 Signal states: BUY=1, SELL=4, NO_TRADE=228
@@ -439,8 +439,12 @@ Count: 1 of 109 scored CANDIDATE names
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: EMPTY_PROVIDER_RESPONSE
 - TECH: ValueError: EMPTY_PROVIDER_RESPONSE
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AES: ValueError: EMPTY_PROVIDER_RESPONSE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- SCNI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SNTI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SOS: ValueError: EMPTY_PROVIDER_RESPONSE
 - ACHV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - EZRA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - JATT: ValueError: EMPTY_PROVIDER_RESPONSE
@@ -450,3 +454,6 @@ Count: 1 of 109 scored CANDIDATE names
 - AIFC: ValueError: EMPTY_PROVIDER_RESPONSE
 - JDZG: ValueError: EMPTY_PROVIDER_RESPONSE
 - MYSZ: ValueError: EMPTY_PROVIDER_RESPONSE
+- OMEX: ValueError: EMPTY_PROVIDER_RESPONSE
+- RPID: ValueError: EMPTY_PROVIDER_RESPONSE
+- TGHL: ValueError: EMPTY_PROVIDER_RESPONSE

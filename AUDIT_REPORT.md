@@ -1,9 +1,9 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-10T16:07:12.717598+00:00
-Market as-of: 2026-12-09; qualified cohorts: 43; cohort rows: 6511; attempts retained: 206.
+Audit UTC: 2026-12-10T19:09:54.885099+00:00
+Market as-of: 2026-12-09; qualified cohorts: 43; cohort rows: 6511; attempts retained: 207.
 Outcome counts: {'MATURE': 12486, 'PENDING': 12872, 'CORPORATE_ACTION_REVIEW': 107, 'MISSING_SESSIONS': 40, 'INELIGIBLE_DATA': 7050}.
-Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 129, 'selected': 196}.
+Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 125, 'selected': 196}.
 Cycle ledger: {'complete_signal_cohorts': 43, 'pending_entries': 1, 'open_positions': 44, 'closed_trades': 56, 'benchmark_pairs': 56, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
@@ -116,8 +116,12 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: EMPTY_PROVIDER_RESPONSE
 - TECH: ValueError: EMPTY_PROVIDER_RESPONSE
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AES: ValueError: EMPTY_PROVIDER_RESPONSE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- SCNI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SNTI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SOS: ValueError: EMPTY_PROVIDER_RESPONSE
 - ACHV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - EZRA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - JATT: ValueError: EMPTY_PROVIDER_RESPONSE
@@ -127,5 +131,8 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - AIFC: ValueError: EMPTY_PROVIDER_RESPONSE
 - JDZG: ValueError: EMPTY_PROVIDER_RESPONSE
 - MYSZ: ValueError: EMPTY_PROVIDER_RESPONSE
+- OMEX: ValueError: EMPTY_PROVIDER_RESPONSE
+- RPID: ValueError: EMPTY_PROVIDER_RESPONSE
+- TGHL: ValueError: EMPTY_PROVIDER_RESPONSE
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.

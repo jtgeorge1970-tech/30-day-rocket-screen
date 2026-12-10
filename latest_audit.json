@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-10T16:07:12.717598+00:00",
+  "recorded_at": "2026-12-10T19:09:54.885099+00:00",
   "market_asof": "2026-12-09",
   "qualified_cohorts": 43,
   "all_prediction_files": 53,
-  "attempts": 206,
+  "attempts": 207,
   "cohort_rows": 6511,
   "outcome_counts": {
     "MATURE": 12486,
@@ -359,7 +359,8 @@
     "attempts/20261209T133244666978Z.json": "14ad11a72be94fedc116793a354c037dee22abd407e9f97512b83744be7be155",
     "attempts/20261209T171621780174Z.json": "98870c391d9943988a798ac3e1054e58ba711a69aec163549340f6ba180bbbc6",
     "attempts/20261210T104641188065Z.json": "f6ab7294e22da32b204de020c958c54a2de4bdeac205dfd1e81ca05b53b17585",
-    "attempts/20261210T155734010193Z.json": "abe9f7c12ad40e4a1b18bebf3c8bee018aa55e4d96e90526eed3336cce9ff3dc"
+    "attempts/20261210T155734010193Z.json": "abe9f7c12ad40e4a1b18bebf3c8bee018aa55e4d96e90526eed3336cce9ff3dc",
+    "attempts/20261210T185037606200Z.json": "02e5e13ae751c39677661af5d9603a76d738969d0fe4b5dc6f6fc4607c78afde"
   },
   "control_unchanged": {
     "cursor": 4300,
@@ -429,8 +430,12 @@
       "VAL",
       "BNT",
       "TECH",
+      "INM",
       "AES",
       "DSGR",
+      "SCNI",
+      "SNTI",
+      "SOS",
       "ACHV",
       "EZRA",
       "JATT",
@@ -439,14 +444,17 @@
       "TCBI",
       "AIFC",
       "JDZG",
-      "MYSZ"
+      "MYSZ",
+      "OMEX",
+      "RPID",
+      "TGHL"
     ],
     "last_session": "2026-12-09"
   },
   "freshness_gate": {
     "passed": true,
     "required_stale": [],
-    "fresh": 129,
+    "fresh": 125,
     "selected": 196
   },
   "cycle_summary": {
