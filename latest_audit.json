@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-11T12:01:07.758724+00:00",
+  "recorded_at": "2026-12-11T17:17:09.642857+00:00",
   "market_asof": "2026-12-10",
   "qualified_cohorts": 44,
   "all_prediction_files": 54,
-  "attempts": 208,
+  "attempts": 209,
   "cohort_rows": 6719,
   "outcome_counts": {
     "MATURE": 12950,
@@ -364,7 +364,8 @@
     "attempts/20261210T104641188065Z.json": "f6ab7294e22da32b204de020c958c54a2de4bdeac205dfd1e81ca05b53b17585",
     "attempts/20261210T155734010193Z.json": "abe9f7c12ad40e4a1b18bebf3c8bee018aa55e4d96e90526eed3336cce9ff3dc",
     "attempts/20261210T185037606200Z.json": "02e5e13ae751c39677661af5d9603a76d738969d0fe4b5dc6f6fc4607c78afde",
-    "attempts/20261211T114642815640Z.json": "b07add93544f31397592e3cb1047b904a070bac21a42b4398cfecc9dfdbdcb29"
+    "attempts/20261211T114642815640Z.json": "b07add93544f31397592e3cb1047b904a070bac21a42b4398cfecc9dfdbdcb29",
+    "attempts/20261211T170429710665Z.json": "d18aafd5ba7df29baed9e5e03dbda970088d374e46754989b9435fc6696c1892"
   },
   "control_unchanged": {
     "cursor": 4400,
@@ -437,6 +438,9 @@
       "INM",
       "AES",
       "DSGR",
+      "SCNI",
+      "SNTI",
+      "SOS",
       "ACHV",
       "EZRA",
       "JATT",
@@ -450,7 +454,7 @@
   "freshness_gate": {
     "passed": true,
     "required_stale": [],
-    "fresh": 133,
+    "fresh": 130,
     "selected": 208
   },
   "cycle_summary": {
