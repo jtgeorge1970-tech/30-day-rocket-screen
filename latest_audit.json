@@ -1,15 +1,15 @@
 {
-  "recorded_at": "2026-12-11T17:17:09.642857+00:00",
+  "recorded_at": "2026-12-11T20:11:45.435199+00:00",
   "market_asof": "2026-12-10",
   "qualified_cohorts": 44,
   "all_prediction_files": 54,
-  "attempts": 209,
+  "attempts": 210,
   "cohort_rows": 6719,
   "outcome_counts": {
-    "MATURE": 12950,
+    "MATURE": 12951,
     "PENDING": 13034,
     "CORPORATE_ACTION_REVIEW": 110,
-    "MISSING_SESSIONS": 46,
+    "MISSING_SESSIONS": 45,
     "INELIGIBLE_DATA": 7455
   },
   "outcome_recompute_matches_saved": true,
@@ -365,7 +365,8 @@
     "attempts/20261210T155734010193Z.json": "abe9f7c12ad40e4a1b18bebf3c8bee018aa55e4d96e90526eed3336cce9ff3dc",
     "attempts/20261210T185037606200Z.json": "02e5e13ae751c39677661af5d9603a76d738969d0fe4b5dc6f6fc4607c78afde",
     "attempts/20261211T114642815640Z.json": "b07add93544f31397592e3cb1047b904a070bac21a42b4398cfecc9dfdbdcb29",
-    "attempts/20261211T170429710665Z.json": "d18aafd5ba7df29baed9e5e03dbda970088d374e46754989b9435fc6696c1892"
+    "attempts/20261211T170429710665Z.json": "d18aafd5ba7df29baed9e5e03dbda970088d374e46754989b9435fc6696c1892",
+    "attempts/20261211T200210943928Z.json": "1e98319598ff929f81524cbab7713e68ca714b50f7017b57e9075143b81afa1b"
   },
   "control_unchanged": {
     "cursor": 4400,
@@ -435,12 +436,8 @@
       "VAL",
       "BNT",
       "TECH",
-      "INM",
       "AES",
       "DSGR",
-      "SCNI",
-      "SNTI",
-      "SOS",
       "ACHV",
       "EZRA",
       "JATT",
@@ -454,7 +451,7 @@
   "freshness_gate": {
     "passed": true,
     "required_stale": [],
-    "fresh": 130,
+    "fresh": 134,
     "selected": 208
   },
   "cycle_summary": {
@@ -1039,19 +1036,19 @@
       "score_band": "40-<60",
       "observations": 3166,
       "statuses": {
-        "MATURE": 2408,
+        "MATURE": 2409,
         "CORPORATE_ACTION_REVIEW": 4,
-        "MISSING_SESSIONS": 6,
+        "MISSING_SESSIONS": 5,
         "PENDING": 748
       },
-      "mature": 2408,
-      "positive": 1042,
+      "mature": 2409,
+      "positive": 1043,
       "nonpositive": 1366,
-      "average_net_pct": -1.29855561520997,
-      "average_positive_pct": 9.305944012024936,
+      "average_net_pct": -1.2889531021670912,
+      "average_positive_pct": 9.317955473475617,
       "average_nonpositive_pct": -9.38778593115344,
-      "benchmark_pairs": 2408,
-      "average_excess_gross_pct": 0.7217251820144491,
+      "benchmark_pairs": 2409,
+      "average_excess_gross_pct": 0.7318508171356677,
       "worst_adverse_excursion_pct": -88.15789411768027
     },
     {

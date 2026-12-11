@@ -1,9 +1,9 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-11T17:17:09.642857+00:00
-Market as-of: 2026-12-10; qualified cohorts: 44; cohort rows: 6719; attempts retained: 209.
-Outcome counts: {'MATURE': 12950, 'PENDING': 13034, 'CORPORATE_ACTION_REVIEW': 110, 'MISSING_SESSIONS': 46, 'INELIGIBLE_DATA': 7455}.
-Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 130, 'selected': 208}.
+Audit UTC: 2026-12-11T20:11:45.435199+00:00
+Market as-of: 2026-12-10; qualified cohorts: 44; cohort rows: 6719; attempts retained: 210.
+Outcome counts: {'MATURE': 12951, 'PENDING': 13034, 'CORPORATE_ACTION_REVIEW': 110, 'MISSING_SESSIONS': 45, 'INELIGIBLE_DATA': 7455}.
+Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 134, 'selected': 208}.
 Cycle ledger: {'complete_signal_cohorts': 44, 'pending_entries': 0, 'open_positions': 43, 'closed_trades': 58, 'benchmark_pairs': 58, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
@@ -12,7 +12,7 @@ Rejected candidates are controls. Overlapping horizons are not independent trade
 | Horizon (sessions) | Mature | Pending | Data-ineligible | Other errors | First exit date |
 |---|---:|---:|---:|---:|---|
 | 5 | 4603 | 606 | 1491 | 19 | 2026-10-16 |
-| 10 | 3983 | 1207 | 1491 | 38 | 2026-10-23 |
+| 10 | 3984 | 1207 | 1491 | 37 | 2026-10-23 |
 | 20 | 2773 | 2404 | 1491 | 51 | 2026-11-06 |
 | 30 | 1591 | 3589 | 1491 | 48 | 2026-11-20 |
 | 60 | 0 | 5228 | 1491 | 0 | 2027-01-06 |
@@ -116,12 +116,8 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: EMPTY_PROVIDER_RESPONSE
 - TECH: ValueError: EMPTY_PROVIDER_RESPONSE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AES: ValueError: EMPTY_PROVIDER_RESPONSE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- SCNI: ValueError: EMPTY_PROVIDER_RESPONSE
-- SNTI: ValueError: EMPTY_PROVIDER_RESPONSE
-- SOS: ValueError: EMPTY_PROVIDER_RESPONSE
 - ACHV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - EZRA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - JATT: ValueError: EMPTY_PROVIDER_RESPONSE

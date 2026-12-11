@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-10",
-  "recorded_at": "2026-12-11T17:04:29.710665+00:00",
+  "recorded_at": "2026-12-11T20:02:10.943928+00:00",
   "symbols": {
     "GAP": {
       "status": "FRESH",
@@ -1523,12 +1523,12 @@
       "bars": 502
     },
     "INM": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "INM",
-      "latest_date": "2026-12-09",
-      "bars": 529
+      "latest_date": "2026-12-10",
+      "bars": 530
     },
     "AES": {
       "status": "ERROR",
@@ -1547,25 +1547,25 @@
       "bars": 3
     },
     "SCNI": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "SCNI",
       "latest_date": "2026-12-10",
       "bars": 532
     },
     "SNTI": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "SNTI",
       "latest_date": "2026-12-10",
       "bars": 537
     },
     "SOS": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "SOS",
       "latest_date": "2026-12-10",
       "bars": 544

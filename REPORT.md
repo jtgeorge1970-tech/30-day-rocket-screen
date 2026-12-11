@@ -1,9 +1,9 @@
 # OFTS daily research
 
 Market session: 2026-12-10
-Selected: 208; refreshed: 130; refresh errors: 78
-Qualified prediction cohorts saved: 44; current coverage: 130/208
-Outcome counts: {'CORPORATE_ACTION_REVIEW': 110, 'INELIGIBLE_DATA': 7455, 'MATURE': 12950, 'MISSING_SESSIONS': 46, 'PENDING': 13034}
+Selected: 208; refreshed: 134; refresh errors: 74
+Qualified prediction cohorts saved: 44; current coverage: 134/208
+Outcome counts: {'CORPORATE_ACTION_REVIEW': 110, 'INELIGIBLE_DATA': 7455, 'MATURE': 12951, 'MISSING_SESSIONS': 45, 'PENDING': 13034}
 Cycle fingerprints saved: 129/247
 Signal states: BUY=0, SELL=16, NO_TRADE=231
 Cycle ledger: pending entries=0; open positions=43; closed trades=58; SPY pairs=58
@@ -267,13 +267,13 @@ Count: 0 of 105 scored CANDIDATE names
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 10,
     "score_band": "40-60",
-    "observations": 2408,
-    "positive_net_pct": 43.27242524916944,
-    "average_net_pct": -1.29855561520997,
-    "average_positive_pct": 9.305944012024936,
+    "observations": 2409,
+    "positive_net_pct": 43.295973432959734,
+    "average_net_pct": -1.2889531021670912,
+    "average_positive_pct": 9.317955473475617,
     "average_nonpositive_pct": -9.38778593115344,
-    "benchmark_pairs": 2408,
-    "average_excess_pct": 0.7217251820144491,
+    "benchmark_pairs": 2409,
+    "average_excess_pct": 0.7318508171356677,
     "worst_adverse_excursion_pct": -88.15789411768027
   },
   {
@@ -438,12 +438,8 @@ Count: 0 of 105 scored CANDIDATE names
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BNT: ValueError: EMPTY_PROVIDER_RESPONSE
 - TECH: ValueError: EMPTY_PROVIDER_RESPONSE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AES: ValueError: EMPTY_PROVIDER_RESPONSE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- SCNI: ValueError: EMPTY_PROVIDER_RESPONSE
-- SNTI: ValueError: EMPTY_PROVIDER_RESPONSE
-- SOS: ValueError: EMPTY_PROVIDER_RESPONSE
 - ACHV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - EZRA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - JATT: ValueError: EMPTY_PROVIDER_RESPONSE

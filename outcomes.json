@@ -327877,9 +327877,14 @@
     "score": 42.60889826778538,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-27",
-    "end_date": "2026-12-10"
+    "end_date": "2026-12-10",
+    "gross_price_return_pct": 22.033898305084755,
+    "net_assumed_return_pct": 21.833898305084755,
+    "adverse_excursion_pct": -2.03389959820246,
+    "benchmark_price_return_pct": -3.080481883945241,
+    "excess_gross_pct": 25.114380189029994
   },
   {
     "symbol": "INM",
