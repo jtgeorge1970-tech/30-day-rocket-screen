@@ -1,7 +1,7 @@
 # OFTS daily research
 
 Market session: 2026-12-11
-Selected: 199; refreshed: 124; refresh errors: 77
+Selected: 199; refreshed: 124; refresh errors: 78
 Qualified prediction cohorts saved: 45; current coverage: 124/199
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 119, 'INELIGIBLE_DATA': 7860, 'MATURE': 13409, 'MISSING_SESSIONS': 49, 'PENDING': 13153}
 Cycle fingerprints saved: 133/237
@@ -452,3 +452,4 @@ Count: 1 of 110 scored CANDIDATE names
 - OMEX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - ALIS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE

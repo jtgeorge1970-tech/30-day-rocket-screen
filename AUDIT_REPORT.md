@@ -1,7 +1,7 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-12T12:10:47.283049+00:00
-Market as-of: 2026-12-11; qualified cohorts: 45; cohort rows: 6918; attempts retained: 211.
+Audit UTC: 2026-12-12T16:13:24.667324+00:00
+Market as-of: 2026-12-11; qualified cohorts: 45; cohort rows: 6918; attempts retained: 212.
 Outcome counts: {'MATURE': 13409, 'PENDING': 13153, 'CORPORATE_ACTION_REVIEW': 119, 'MISSING_SESSIONS': 49, 'INELIGIBLE_DATA': 7860}.
 Saved-data freshness gate: {'passed': True, 'required_stale': [], 'fresh': 124, 'selected': 199}.
 Cycle ledger: {'complete_signal_cohorts': 45, 'pending_entries': 1, 'open_positions': 34, 'closed_trades': 67, 'benchmark_pairs': 67, 'review_trades': 0}.
@@ -128,5 +128,6 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - OMEX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - ALIS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.

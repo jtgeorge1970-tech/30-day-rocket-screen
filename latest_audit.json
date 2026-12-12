@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-12T12:10:47.283049+00:00",
+  "recorded_at": "2026-12-12T16:13:24.667324+00:00",
   "market_asof": "2026-12-11",
   "qualified_cohorts": 45,
   "all_prediction_files": 55,
-  "attempts": 211,
+  "attempts": 212,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 13409,
@@ -370,7 +370,8 @@
     "attempts/20261211T114642815640Z.json": "b07add93544f31397592e3cb1047b904a070bac21a42b4398cfecc9dfdbdcb29",
     "attempts/20261211T170429710665Z.json": "d18aafd5ba7df29baed9e5e03dbda970088d374e46754989b9435fc6696c1892",
     "attempts/20261211T200210943928Z.json": "1e98319598ff929f81524cbab7713e68ca714b50f7017b57e9075143b81afa1b",
-    "attempts/20261212T115810673258Z.json": "928914bd056701015a19845b61e2136d910ebaa7b06efc641997b07500698686"
+    "attempts/20261212T115810673258Z.json": "928914bd056701015a19845b61e2136d910ebaa7b06efc641997b07500698686",
+    "attempts/20261212T160143814678Z.json": "53524fa7d22bd36bf852d5908f4e2d74e3946376e9c88bd69b8725729317e81c"
   },
   "control_unchanged": {
     "cursor": 4500,
@@ -451,7 +452,8 @@
       "TCBI",
       "OMEX",
       "ALIS",
-      "PSNL"
+      "PSNL",
+      "INM"
     ],
     "last_session": "2026-12-11"
   },
