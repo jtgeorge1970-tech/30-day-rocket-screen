@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:10:58.868691+00:00",
+  "generated_at": "2026-12-15T16:24:00.970698+00:00",
   "methodology": "Frozen close-confirmed BUY/SELL; hypothetical next-session open; 0.20% round-trip cost",
   "production_approved": false,
   "positions": [
@@ -21,27 +21,6 @@
       "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
       "entry_date": "2026-11-19",
       "entry_open": 93.33999633789062
-    },
-    {
-      "symbol": "ARCB",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-12-01",
-      "planned_entry_date": "2026-12-02",
-      "entry_score": 45.176177366559756,
-      "cycle": {
-        "cycle_sessions": 36.5,
-        "median_swing_pct": 17.976621067720487,
-        "completed_cycle_intervals": 26,
-        "confirmed_turns": 28,
-        "timing_consistency": 26.197718832891255,
-        "amplitude_consistency": 52.99897117484841,
-        "confidence": "LOW"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-12-02",
-      "entry_open": 138.39999389648438,
-      "exit_signal_date": "2026-12-11",
-      "planned_exit_date": "2026-12-14"
     },
     {
       "symbol": "AVR",
@@ -291,27 +270,6 @@
       "entry_open": 11.329999923706055
     },
     {
-      "symbol": "NET",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-10-26",
-      "planned_entry_date": "2026-10-27",
-      "entry_score": 47.3284583728006,
-      "cycle": {
-        "cycle_sessions": 33,
-        "median_swing_pct": 26.179738619668655,
-        "completed_cycle_intervals": 19,
-        "confirmed_turns": 21,
-        "timing_consistency": 45.906114369501466,
-        "amplitude_consistency": 57.61723335353675,
-        "confidence": "MEDIUM"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-10-27",
-      "entry_open": 331.95001220703125,
-      "exit_signal_date": "2026-12-11",
-      "planned_exit_date": "2026-12-14"
-    },
-    {
       "symbol": "NLOP",
       "status": "OPEN",
       "entry_signal_date": "2026-12-01",
@@ -388,27 +346,6 @@
       "entry_open": 8.949999809265137
     },
     {
-      "symbol": "PTRN",
-      "status": "OPEN_PENDING_EXIT",
-      "entry_signal_date": "2026-11-04",
-      "planned_entry_date": "2026-11-05",
-      "entry_score": 28.808980178140963,
-      "cycle": {
-        "cycle_sessions": 27.0,
-        "median_swing_pct": 23.44349871946685,
-        "completed_cycle_intervals": 12,
-        "confirmed_turns": 14,
-        "timing_consistency": 24.48006250000001,
-        "amplitude_consistency": 17.89754931701718,
-        "confidence": "LOW"
-      },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-      "entry_date": "2026-11-05",
-      "entry_open": 18.5,
-      "exit_signal_date": "2026-12-11",
-      "planned_exit_date": "2026-12-14"
-    },
-    {
       "symbol": "QNRX",
       "status": "OPEN",
       "entry_signal_date": "2026-11-27",
@@ -448,7 +385,7 @@
     },
     {
       "symbol": "RIVN",
-      "status": "PENDING_ENTRY",
+      "status": "OPEN",
       "entry_signal_date": "2026-12-11",
       "planned_entry_date": "2026-12-14",
       "entry_score": 54.818131510390536,
@@ -461,7 +398,9 @@
         "amplitude_consistency": 57.49956699371212,
         "confidence": "LOW"
       },
-      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b"
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "entry_date": "2026-12-14",
+      "entry_open": 12.1850004196167
     },
     {
       "symbol": "SDOT",
@@ -2817,6 +2756,102 @@
       "missed_observed_swing_pct": 6.994288180239816,
       "benchmark_price_return_pct": -4.443113961277135,
       "excess_gross_pct": 1.0354625295391444
+    },
+    {
+      "symbol": "ARCB",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-12-01",
+      "entry_date": "2026-12-02",
+      "entry_open": 138.39999389648438,
+      "exit_signal_date": "2026-12-11",
+      "exit_date": "2026-12-14",
+      "exit_open": 126.30000305175781,
+      "holding_sessions": 8,
+      "gross_return_pct": -8.742768336952889,
+      "net_assumed_return_pct": -8.942768336952888,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 45.176177366559756,
+      "entry_cycle": {
+        "cycle_sessions": 36.5,
+        "median_swing_pct": 17.976621067720487,
+        "completed_cycle_intervals": 26,
+        "confirmed_turns": 28,
+        "timing_consistency": 26.197718832891255,
+        "amplitude_consistency": 52.99897117484841,
+        "confidence": "LOW"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -10.354042509841587,
+      "best_high_return_pct": 3.728326509875979,
+      "observed_ordered_swing_pct": 8.36135948303911,
+      "captured_observed_swing_pct": -104.5615650742856,
+      "missed_observed_swing_pct": 8.36135948303911,
+      "benchmark_price_return_pct": -4.1195235329210655,
+      "excess_gross_pct": -4.623244804031823
+    },
+    {
+      "symbol": "NET",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-10-26",
+      "entry_date": "2026-10-27",
+      "entry_open": 331.95001220703125,
+      "exit_signal_date": "2026-12-11",
+      "exit_date": "2026-12-14",
+      "exit_open": 312.239990234375,
+      "holding_sessions": 33,
+      "gross_return_pct": -5.937647611943286,
+      "net_assumed_return_pct": -6.137647611943287,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 47.3284583728006,
+      "entry_cycle": {
+        "cycle_sessions": 33,
+        "median_swing_pct": 26.179738619668655,
+        "completed_cycle_intervals": 19,
+        "confirmed_turns": 21,
+        "timing_consistency": 45.906114369501466,
+        "amplitude_consistency": 57.61723335353675,
+        "confidence": "MEDIUM"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -29.621935072717243,
+      "best_high_return_pct": 17.186318932076937,
+      "observed_ordered_swing_pct": 66.5097201140131,
+      "captured_observed_swing_pct": -8.927488496064605,
+      "missed_observed_swing_pct": 66.5097201140131,
+      "benchmark_price_return_pct": -7.791857191070484,
+      "excess_gross_pct": 1.8542095791271977
+    },
+    {
+      "symbol": "PTRN",
+      "status": "CLOSED",
+      "entry_signal_date": "2026-11-04",
+      "entry_date": "2026-11-05",
+      "entry_open": 18.5,
+      "exit_signal_date": "2026-12-11",
+      "exit_date": "2026-12-14",
+      "exit_open": 20.440000534057617,
+      "holding_sessions": 26,
+      "gross_return_pct": 10.486489373284424,
+      "net_assumed_return_pct": 10.286489373284425,
+      "roundtrip_cost_pct": 0.2,
+      "entry_score": 28.808980178140963,
+      "entry_cycle": {
+        "cycle_sessions": 27.0,
+        "median_swing_pct": 23.44349871946685,
+        "completed_cycle_intervals": 12,
+        "confirmed_turns": 14,
+        "timing_consistency": 24.48006250000001,
+        "amplitude_consistency": 17.89754931701718,
+        "confidence": "LOW"
+      },
+      "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
+      "adverse_excursion_pct": -8.21621869061444,
+      "best_high_return_pct": 34.054049930057005,
+      "observed_ordered_swing_pct": 46.0541808341786,
+      "captured_observed_swing_pct": 22.769896637705454,
+      "missed_observed_swing_pct": 35.56769146089418,
+      "benchmark_price_return_pct": -7.566591130538236,
+      "excess_gross_pct": 18.05308050382266
     }
   ],
   "exceptions": [
@@ -3495,10 +3530,10 @@
   ],
   "summary": {
     "complete_signal_cohorts": 45,
-    "pending_entries": 1,
-    "open_positions": 34,
-    "closed_trades": 67,
-    "benchmark_pairs": 67,
+    "pending_entries": 0,
+    "open_positions": 32,
+    "closed_trades": 70,
+    "benchmark_pairs": 70,
     "review_trades": 0
   }
 }

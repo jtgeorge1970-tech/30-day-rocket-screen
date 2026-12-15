@@ -1,6 +1,8 @@
 {
-  "passed": true,
-  "required_stale": [],
+  "passed": false,
+  "required_stale": [
+    "NXTC"
+  ],
   "fresh": 124,
-  "selected": 199
+  "selected": 203
 }
