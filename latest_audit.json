@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-15T16:23:54.693513+00:00",
+  "recorded_at": "2026-12-15T21:08:02.505145+00:00",
   "market_asof": "2026-12-14",
   "qualified_cohorts": 45,
   "all_prediction_files": 56,
-  "attempts": 214,
+  "attempts": 215,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 13876,
@@ -374,13 +374,15 @@
     "attempts/20261212T115810673258Z.json": "928914bd056701015a19845b61e2136d910ebaa7b06efc641997b07500698686",
     "attempts/20261212T160143814678Z.json": "53524fa7d22bd36bf852d5908f4e2d74e3946376e9c88bd69b8725729317e81c",
     "attempts/20261212T185158244754Z.json": "9d948b4f493b1f3e2fca2655d6302d0a51daa45b1a5f28c5592b4b4605237a2d",
-    "attempts/20261215T161332919329Z.json": "20a2de79cef3b398dd6e5137a371f557995f671041e19dfeb0c26e5be158a6af"
+    "attempts/20261215T161332919329Z.json": "20a2de79cef3b398dd6e5137a371f557995f671041e19dfeb0c26e5be158a6af",
+    "attempts/20261215T205124764579Z.json": "e4afe630db083b2a2fbd4a245d9e14d888373e6bcc18bafa37789d47be12da62"
   },
   "control_unchanged": {
     "cursor": 4600,
     "retry": [
       "NXTC",
       "BLFS",
+      "YFOR",
       "HZO",
       "NWE",
       "DV",
@@ -458,8 +460,12 @@
       "OMEX",
       "ALIS",
       "PSNL",
+      "INM",
       "CRMT",
-      "PBK"
+      "PBK",
+      "SCNI",
+      "SNTI",
+      "SOS"
     ],
     "last_session": "2026-12-14"
   },
@@ -468,7 +474,7 @@
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 124,
+    "fresh": 122,
     "selected": 203
   },
   "cycle_summary": {

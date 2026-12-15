@@ -1,9 +1,9 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-15T16:23:54.693513+00:00
-Market as-of: 2026-12-14; qualified cohorts: 45; cohort rows: 6918; attempts retained: 214.
+Audit UTC: 2026-12-15T21:08:02.505145+00:00
+Market as-of: 2026-12-14; qualified cohorts: 45; cohort rows: 6918; attempts retained: 215.
 Outcome counts: {'MATURE': 13876, 'PENDING': 12677, 'CORPORATE_ACTION_REVIEW': 125, 'MISSING_SESSIONS': 52, 'INELIGIBLE_DATA': 7860}.
-Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 124, 'selected': 203}.
+Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 122, 'selected': 203}.
 Cycle ledger: {'complete_signal_cohorts': 45, 'pending_entries': 0, 'open_positions': 32, 'closed_trades': 70, 'benchmark_pairs': 70, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
@@ -53,6 +53,7 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 ## Source failures
 - NXTC: ValueError: EMPTY_PROVIDER_RESPONSE
 - BLFS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- YFOR: ValueError: EMPTY_PROVIDER_RESPONSE
 - HZO: ValueError: EMPTY_PROVIDER_RESPONSE
 - NWE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - DV: ValueError: EMPTY_PROVIDER_RESPONSE
@@ -130,7 +131,11 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - OMEX: ValueError: EMPTY_PROVIDER_RESPONSE
 - ALIS: ValueError: EMPTY_PROVIDER_RESPONSE
 - PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - CRMT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - PBK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- SCNI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SNTI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SOS: ValueError: EMPTY_PROVIDER_RESPONSE
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.

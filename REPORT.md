@@ -1,21 +1,21 @@
 # OFTS daily research
 
 Market session: 2026-12-14
-Selected: 203; refreshed: 124; refresh errors: 81
-Qualified prediction cohorts saved: 45; current coverage: 124/203
+Selected: 203; refreshed: 122; refresh errors: 86
+Qualified prediction cohorts saved: 45; current coverage: 122/203
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 125, 'INELIGIBLE_DATA': 7860, 'MATURE': 13876, 'MISSING_SESSIONS': 52, 'PENDING': 12677}
-Cycle fingerprints saved: 98/203
+Cycle fingerprints saved: 97/203
 Signal states: BUY=2, SELL=4, NO_TRADE=197
 Cycle ledger: pending entries=0; open positions=32; closed trades=70; SPY pairs=70
 Cycle-speed report card: READY; closed forward trades=70; groups=['MEDIUM_11_TO_25', 'SLOW_OVER_25']
 Score scale: theoretical 0-100; observed 10.363239971350492-62.200488441612784; validated BUY threshold=NONE
-Score distribution: {'BELOW_40': 17, '40_TO_49_999': 33, '50_TO_59_999': 43, '60_TO_69_999': 5, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
+Score distribution: {'BELOW_40': 17, '40_TO_49_999': 32, '50_TO_59_999': 43, '60_TO_69_999': 5, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
 System actionability gate: RESEARCH_ONLY_NO_GO; OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED
 Production approval: NO. These are quality scores, not BUY signals.
 Experimental recent viability v0.5: last three minor swings, last three UP legs, old-outlier dominance, peak/trough spacing 10-40 sessions, adjacent 3-vs-3 amplitude/cadence, and hypothetical capture after costs; NOT validated.
-Experimental viable REVIEW=1; viability NO_TRADE=95
+Experimental viable REVIEW=1; viability NO_TRADE=94
 Experimental swing-health v0.1: last-four-leg stability and lower-high/lower-low deterioration (NOT validated for trading).
-Experimental swing-health NO_TRADE=67; REVIEW=31; INSUFFICIENT=55
+Experimental swing-health NO_TRADE=66; REVIEW=31; INSUFFICIENT=55
 Forward returns use next-session open, exclude dividends, and assume 0.20% round-trip costs.
 Overlapping observations are not independent trades. No portfolio win rate or drawdown claim.
 
@@ -48,7 +48,7 @@ Overlapping observations are not independent trades. No portfolio win rate or dr
 | GWRE | 55.449 | CANDIDATE | NO_TRADE | IRREGULAR | 15.05881914126328 | [12.31, 6.59, 14.5] | [9.22, 5.96, 23.33] | 1.3353634641871754 | 3 | STABLE_3_OF_3 | [5, 9, 19] | [6, 7, 16] | [9, 16, 14] | [6, 7, 13] | 1.6428571428571428 | DISSIPATING | False | 14.503820978152127 | 13.99844342850192 | CYCLE_TIMING | NO_TRADE | FALLING | FALLING | 33.5 | 29.445959693010337 | MEDIUM |
 
 ## Experimental recent-swing review shortlist (NOT BUY signals)
-Count: 1 of 81 scored CANDIDATE names
+Count: 1 of 80 scored CANDIDATE names
 | Symbol | Quality score | Last 3 swings % | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Historical avg % |
 |---|---:|---:|---|---|---:|---:|---|---|---|---|---:|---:|
 | TRGP | 54.404 | 12.373857926421717 | [11.48, 12.37, 13.47] | [3.19, 2.61, 8.41] | 3.879984689769178 | 3 | [13, 10, 16] | [8, 12, 17] | [11, 16, 11] | [12, 15, 10] | 1.0 | 7.699873812121747 |
@@ -376,6 +376,7 @@ Count: 1 of 81 scored CANDIDATE names
 ## Refresh failures
 - NXTC: ValueError: EMPTY_PROVIDER_RESPONSE
 - BLFS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- YFOR: ValueError: EMPTY_PROVIDER_RESPONSE
 - HZO: ValueError: EMPTY_PROVIDER_RESPONSE
 - NWE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - DV: ValueError: EMPTY_PROVIDER_RESPONSE
@@ -453,5 +454,9 @@ Count: 1 of 81 scored CANDIDATE names
 - OMEX: ValueError: EMPTY_PROVIDER_RESPONSE
 - ALIS: ValueError: EMPTY_PROVIDER_RESPONSE
 - PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - CRMT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - PBK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- SCNI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SNTI: ValueError: EMPTY_PROVIDER_RESPONSE
+- SOS: ValueError: EMPTY_PROVIDER_RESPONSE

@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-14",
-  "recorded_at": "2026-12-15T16:13:32.919329+00:00",
+  "recorded_at": "2026-12-15T20:51:24.764579+00:00",
   "symbols": {
     "TLN": {
       "status": "FRESH",
@@ -923,9 +923,9 @@
       "bars": 500
     },
     "YFOR": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "YFOR",
       "latest_date": "2026-12-14",
       "bars": 500
@@ -1619,12 +1619,28 @@
       "bars": 514
     },
     "INM": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "INM",
       "latest_date": "2026-12-14",
       "bars": 532
+    },
+    "CRMT": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "source": "UNVERIFIED",
+      "provider_ticker": "CRMT",
+      "latest_date": "2026-12-11",
+      "bars": 9
+    },
+    "PBK": {
+      "status": "ERROR",
+      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
+      "source": "UNVERIFIED",
+      "provider_ticker": "PBK",
+      "latest_date": "2026-12-11",
+      "bars": 498
     },
     "A": {
       "status": "FRESH",
@@ -9681,14 +9697,6 @@
       "provider_ticker": "CRML",
       "latest_date": "2026-12-14",
       "bars": 524
-    },
-    "CRMT": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "CRMT",
-      "latest_date": "2026-12-11",
-      "bars": 9
     },
     "CRNC": {
       "status": "FRESH",
@@ -25882,14 +25890,6 @@
       "latest_date": "2026-12-14",
       "bars": 524
     },
-    "PBK": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY",
-      "source": "UNVERIFIED",
-      "provider_ticker": "PBK",
-      "latest_date": "2026-12-11",
-      "bars": 498
-    },
     "PBLS": {
       "status": "FRESH",
       "error": "",
@@ -29547,9 +29547,9 @@
       "bars": 510
     },
     "SCNI": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "SCNI",
       "latest_date": "2026-12-14",
       "bars": 534
@@ -30787,9 +30787,9 @@
       "bars": 505
     },
     "SNTI": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "SNTI",
       "latest_date": "2026-12-14",
       "bars": 539
@@ -30931,9 +30931,9 @@
       "bars": 201
     },
     "SOS": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "SOS",
       "latest_date": "2026-12-14",
       "bars": 546
