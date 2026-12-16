@@ -256529,11 +256529,11 @@
     "status": "MATURE",
     "entry_date": "2026-11-17",
     "end_date": "2026-11-23",
-    "gross_price_return_pct": -58.57142993990255,
-    "net_assumed_return_pct": -58.77142993990255,
-    "adverse_excursion_pct": -84.14285753819406,
+    "gross_price_return_pct": -58.57142646296485,
+    "net_assumed_return_pct": -58.771426462964854,
+    "adverse_excursion_pct": -84.14285621837689,
     "benchmark_price_return_pct": -2.1804244778092396,
-    "excess_gross_pct": -56.39100546209331
+    "excess_gross_pct": -56.39100198515561
   },
   {
     "symbol": "ACH",
@@ -256542,9 +256542,14 @@
     "score": null,
     "classification": "REJECT_PRICE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-11-17",
-    "end_date": "2026-12-01"
+    "end_date": "2026-12-01",
+    "gross_price_return_pct": -6.857140035045262,
+    "net_assumed_return_pct": -7.057140035045262,
+    "adverse_excursion_pct": -84.14285621837689,
+    "benchmark_price_return_pct": 0.08938002023841651,
+    "excess_gross_pct": -6.9465200552836786
   },
   {
     "symbol": "ACH",
@@ -356347,9 +356352,14 @@
     "score": null,
     "classification": "REJECT_PRICE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-12-02",
-    "end_date": "2026-12-15"
+    "end_date": "2026-12-15",
+    "gross_price_return_pct": 74.48716842887222,
+    "net_assumed_return_pct": 74.28716842887222,
+    "adverse_excursion_pct": -35.89743626482152,
+    "benchmark_price_return_pct": -6.69151081590591,
+    "excess_gross_pct": 81.17867924477814
   },
   {
     "symbol": "INV",
