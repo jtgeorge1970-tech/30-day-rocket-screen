@@ -1,21 +1,21 @@
 # OFTS daily research
 
 Market session: 2026-12-16
-Selected: 215; refreshed: 127; refresh errors: 90
-Qualified prediction cohorts saved: 45; current coverage: 127/215
+Selected: 215; refreshed: 128; refresh errors: 91
+Qualified prediction cohorts saved: 45; current coverage: 128/215
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 130, 'INELIGIBLE_DATA': 7860, 'MATURE': 14830, 'MISSING_SESSIONS': 56, 'PENDING': 11714}
-Cycle fingerprints saved: 92/215
+Cycle fingerprints saved: 93/215
 Signal states: BUY=4, SELL=2, NO_TRADE=209
 Cycle ledger: pending entries=0; open positions=32; closed trades=70; SPY pairs=70
 Cycle-speed report card: READY; closed forward trades=70; groups=['MEDIUM_11_TO_25', 'SLOW_OVER_25']
 Score scale: theoretical 0-100; observed 10.493320334191221-64.99890178987437; validated BUY threshold=NONE
-Score distribution: {'BELOW_40': 14, '40_TO_49_999': 23, '50_TO_59_999': 48, '60_TO_69_999': 7, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
+Score distribution: {'BELOW_40': 14, '40_TO_49_999': 24, '50_TO_59_999': 48, '60_TO_69_999': 7, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
 System actionability gate: RESEARCH_ONLY_NO_GO; OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED
 Production approval: NO. These are quality scores, not BUY signals.
 Experimental recent viability v0.5: last three minor swings, last three UP legs, old-outlier dominance, peak/trough spacing 10-40 sessions, adjacent 3-vs-3 amplitude/cadence, and hypothetical capture after costs; NOT validated.
-Experimental viable REVIEW=2; viability NO_TRADE=89
+Experimental viable REVIEW=2; viability NO_TRADE=90
 Experimental swing-health v0.1: last-four-leg stability and lower-high/lower-low deterioration (NOT validated for trading).
-Experimental swing-health NO_TRADE=56; REVIEW=36; INSUFFICIENT=40
+Experimental swing-health NO_TRADE=57; REVIEW=36; INSUFFICIENT=40
 Forward returns use next-session open, exclude dividends, and assume 0.20% round-trip costs.
 Overlapping observations are not independent trades. No portfolio win rate or drawdown claim.
 
@@ -48,7 +48,7 @@ Overlapping observations are not independent trades. No portfolio win rate or dr
 | CRWV | 55.130 | CANDIDATE | BUY | STABLE_RANGE | 15.743501503733548 | [22.32, 28.31, 4.61] | [17.88, 7.16, 39.19] | 1.248802030915458 | 2 | UNSTABLE | [8, 7, 4] | [9, 4, 6] | [3, 8, 4] | [6, 3, 11] | 0.9166666666666667 | STABLE_OR_MIXED | False | 4.613326819923924 | 18.641607783076175 | TOO_SMALL_UPSIDE | NO_TRADE | FALLING | MIXED | 25 | 34.00256773530717 | LOW |
 
 ## Experimental recent-swing review shortlist (NOT BUY signals)
-Count: 2 of 70 scored CANDIDATE names
+Count: 2 of 71 scored CANDIDATE names
 | Symbol | Quality score | Last 3 swings % | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Historical avg % |
 |---|---:|---:|---|---|---:|---:|---|---|---|---|---:|---:|
 | ALKT | 60.883 | 11.270981787489042 | [14.68, 11.27, 5.34] | [9.97, 7.18, 16.75] | 1.1301276186000886 | 3 | [11, 13, 11] | [5, 19, 11] | [10, 15, 13] | [5, 14, 13] | 1.0 | 11.618537959239642 |
@@ -375,63 +375,63 @@ Count: 2 of 70 scored CANDIDATE names
 ## Identity-boundary exclusions (current processing; prior snapshots immutable)
 
 ## Refresh failures
-- NXTC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- NXTC: ValueError: EMPTY_PROVIDER_RESPONSE
 - PCRX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - MS.PRE: ValueError: EMPTY_PROVIDER_RESPONSE
-- OGN: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- ROKU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- OGN: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- ROKU: ValueError: EMPTY_PROVIDER_RESPONSE
 - BLFS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- HZO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- NWE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- DV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- HZO: ValueError: EMPTY_PROVIDER_RESPONSE
+- NWE: ValueError: EMPTY_PROVIDER_RESPONSE
+- DV: ValueError: EMPTY_PROVIDER_RESPONSE
 - ALL.PRH: ValueError: EMPTY_PROVIDER_RESPONSE
-- ATKR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- ATKR: ValueError: EMPTY_PROVIDER_RESPONSE
 - WFC.PRY: ValueError: EMPTY_PROVIDER_RESPONSE
-- UUU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- UUU: ValueError: EMPTY_PROVIDER_RESPONSE
 - SVA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- WPRT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- DYNC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- WPRT: ValueError: EMPTY_PROVIDER_RESPONSE
+- DYNC: ValueError: EMPTY_PROVIDER_RESPONSE
 - BKH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BIPC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - GSL.PRB: ValueError: EMPTY_PROVIDER_RESPONSE
-- BWMN: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- BWMN: ValueError: EMPTY_PROVIDER_RESPONSE
 - SB.PRD: ValueError: EMPTY_PROVIDER_RESPONSE
 - MET.PRA: ValueError: EMPTY_PROVIDER_RESPONSE
-- WKEY: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- ACVA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- CBZ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- MIMI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- BZH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- NATH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- WALD: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- LRHC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- WKEY: ValueError: EMPTY_PROVIDER_RESPONSE
+- ACVA: ValueError: EMPTY_PROVIDER_RESPONSE
+- CBZ: ValueError: EMPTY_PROVIDER_RESPONSE
+- MIMI: ValueError: EMPTY_PROVIDER_RESPONSE
+- BZH: ValueError: EMPTY_PROVIDER_RESPONSE
+- NATH: ValueError: EMPTY_PROVIDER_RESPONSE
+- WALD: ValueError: EMPTY_PROVIDER_RESPONSE
+- LRHC: ValueError: EMPTY_PROVIDER_RESPONSE
 - WFC.PRL: ValueError: EMPTY_PROVIDER_RESPONSE
-- INDV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INDV: ValueError: EMPTY_PROVIDER_RESPONSE
 - MAMK: ValueError: EMPTY_PROVIDER_RESPONSE
 - MS.PRF: ValueError: EMPTY_PROVIDER_RESPONSE
-- PSKY: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- PSKY: ValueError: EMPTY_PROVIDER_RESPONSE
 - ALL.PRI: ValueError: EMPTY_PROVIDER_RESPONSE
 - USB.PRH: ValueError: EMPTY_PROVIDER_RESPONSE
-- ACA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- QRVO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- PERF: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- ACA: ValueError: EMPTY_PROVIDER_RESPONSE
+- QRVO: ValueError: EMPTY_PROVIDER_RESPONSE
+- PERF: ValueError: EMPTY_PROVIDER_RESPONSE
 - GAM.PRB: ValueError: EMPTY_PROVIDER_RESPONSE
 - SPG.PRJ: ValueError: EMPTY_PROVIDER_RESPONSE
 - GS.PRA: ValueError: EMPTY_PROVIDER_RESPONSE
-- NVNI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- NVNI: ValueError: EMPTY_PROVIDER_RESPONSE
 - SB.PRC: ValueError: EMPTY_PROVIDER_RESPONSE
-- SLP: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- SLP: ValueError: EMPTY_PROVIDER_RESPONSE
 - WBD: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- LNAI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- KVUE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- ADIL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- CCXI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- GNTA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- ALDF: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- LNAI: ValueError: EMPTY_PROVIDER_RESPONSE
+- KVUE: ValueError: EMPTY_PROVIDER_RESPONSE
+- ADIL: ValueError: EMPTY_PROVIDER_RESPONSE
+- CCXI: ValueError: EMPTY_PROVIDER_RESPONSE
+- GNTA: ValueError: EMPTY_PROVIDER_RESPONSE
+- ALDF: ValueError: EMPTY_PROVIDER_RESPONSE
 - MGPI: ValueError: EMPTY_PROVIDER_RESPONSE
-- ITGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- ITGR: ValueError: EMPTY_PROVIDER_RESPONSE
 - VSME: ValueError: EMPTY_PROVIDER_RESPONSE
-- IBO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- IBO: ValueError: EMPTY_PROVIDER_RESPONSE
 - KAZR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - KNRX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - LXFR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -444,24 +444,25 @@ Count: 2 of 70 scored CANDIDATE names
 - BOW: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - PASG: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - VAL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- BNT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- TECH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- AES: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- BNT: ValueError: EMPTY_PROVIDER_RESPONSE
+- TECH: ValueError: EMPTY_PROVIDER_RESPONSE
+- AES: ValueError: EMPTY_PROVIDER_RESPONSE
 - DSGR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - ACHV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - EZRA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- JATT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- JATT: ValueError: EMPTY_PROVIDER_RESPONSE
 - KPTI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- LAB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- LAB: ValueError: EMPTY_PROVIDER_RESPONSE
 - TCBI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- OMEX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- ALIS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- OMEX: ValueError: EMPTY_PROVIDER_RESPONSE
+- ALIS: ValueError: EMPTY_PROVIDER_RESPONSE
 - PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - CRMT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - PBK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- FULC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- JACS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- FULC: ValueError: EMPTY_PROVIDER_RESPONSE
+- JACS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - RPID: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - GWH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - SLE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- AZI: ValueError: EMPTY_PROVIDER_RESPONSE
+- PMAX: ValueError: EMPTY_PROVIDER_RESPONSE
