@@ -1,12 +1,13 @@
 {
-  "cursor": 4700,
+  "cursor": 4800,
   "retry": [
     "NXTC",
+    "PCRX",
+    "ARL",
     "MS.PRE",
     "OGN",
     "ROKU",
     "BLFS",
-    "YFOR",
     "HZO",
     "NWE",
     "DV",
@@ -86,12 +87,23 @@
     "INM",
     "CRMT",
     "PBK",
-    "SCNI",
-    "SNTI",
-    "SOS",
     "FULC",
     "JACS",
-    "RPID"
+    "RPID",
+    "ARTC",
+    "BDL",
+    "BIII",
+    "CCHH",
+    "GWH",
+    "KWY",
+    "MHLA",
+    "MPV",
+    "NMI",
+    "RDIB",
+    "SAGU",
+    "SLE",
+    "WENC",
+    "WPAC"
   ],
-  "last_session": "2026-12-15"
+  "last_session": "2026-12-16"
 }
