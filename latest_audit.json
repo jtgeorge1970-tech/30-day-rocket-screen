@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-17T07:52:59.968016+00:00",
+  "recorded_at": "2026-12-17T10:46:14.553667+00:00",
   "market_asof": "2026-12-16",
   "qualified_cohorts": 45,
   "all_prediction_files": 58,
-  "attempts": 221,
+  "attempts": 222,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 14830,
@@ -383,7 +383,8 @@
     "attempts/20261216T125117180286Z.json": "68dc7267087d1d6d2b1846613b909964f9b6a07468f74434699a914312815f2b",
     "attempts/20261216T144742608037Z.json": "196ed511884646463b4934ad64e16962a8adb4e233ebf86c134e1919a580fb15",
     "attempts/20261217T024604886815Z.json": "9766869d0b1bb11c2aa06fb22a68586edb753cdaf2a154b145e4919c5d6e74ea",
-    "attempts/20261217T074336079823Z.json": "e9f6f3365ed8934348d8f7fd52538c2ca930b6bff6c652c07d285f6be0d5dc53"
+    "attempts/20261217T074336079823Z.json": "e9f6f3365ed8934348d8f7fd52538c2ca930b6bff6c652c07d285f6be0d5dc53",
+    "attempts/20261217T102727174038Z.json": "d2cbc4d63ef4cd39843c2049974af1232a12a60695e0ce096c1731ffaa54eee5"
   },
   "control_unchanged": {
     "cursor": 4800,
@@ -470,14 +471,13 @@
       "OMEX",
       "ALIS",
       "PSNL",
+      "INM",
       "CRMT",
       "PBK",
       "FULC",
       "JACS",
       "RPID",
-      "CCHH",
       "GWH",
-      "RDIB",
       "SLE"
     ],
     "last_session": "2026-12-16"
@@ -487,7 +487,7 @@
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 128,
+    "fresh": 127,
     "selected": 215
   },
   "cycle_summary": {

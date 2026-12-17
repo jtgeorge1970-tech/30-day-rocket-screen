@@ -1,21 +1,21 @@
 # OFTS daily research
 
 Market session: 2026-12-16
-Selected: 215; refreshed: 128; refresh errors: 91
-Qualified prediction cohorts saved: 45; current coverage: 128/215
+Selected: 215; refreshed: 127; refresh errors: 90
+Qualified prediction cohorts saved: 45; current coverage: 127/215
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 130, 'INELIGIBLE_DATA': 7860, 'MATURE': 14830, 'MISSING_SESSIONS': 56, 'PENDING': 11714}
-Cycle fingerprints saved: 93/215
+Cycle fingerprints saved: 92/215
 Signal states: BUY=4, SELL=2, NO_TRADE=209
 Cycle ledger: pending entries=0; open positions=32; closed trades=70; SPY pairs=70
 Cycle-speed report card: READY; closed forward trades=70; groups=['MEDIUM_11_TO_25', 'SLOW_OVER_25']
 Score scale: theoretical 0-100; observed 10.493320334191221-64.99890178987437; validated BUY threshold=NONE
-Score distribution: {'BELOW_40': 14, '40_TO_49_999': 24, '50_TO_59_999': 48, '60_TO_69_999': 7, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
+Score distribution: {'BELOW_40': 14, '40_TO_49_999': 23, '50_TO_59_999': 48, '60_TO_69_999': 7, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
 System actionability gate: RESEARCH_ONLY_NO_GO; OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED
 Production approval: NO. These are quality scores, not BUY signals.
 Experimental recent viability v0.5: last three minor swings, last three UP legs, old-outlier dominance, peak/trough spacing 10-40 sessions, adjacent 3-vs-3 amplitude/cadence, and hypothetical capture after costs; NOT validated.
-Experimental viable REVIEW=2; viability NO_TRADE=90
+Experimental viable REVIEW=2; viability NO_TRADE=89
 Experimental swing-health v0.1: last-four-leg stability and lower-high/lower-low deterioration (NOT validated for trading).
-Experimental swing-health NO_TRADE=57; REVIEW=36; INSUFFICIENT=40
+Experimental swing-health NO_TRADE=56; REVIEW=36; INSUFFICIENT=40
 Forward returns use next-session open, exclude dividends, and assume 0.20% round-trip costs.
 Overlapping observations are not independent trades. No portfolio win rate or drawdown claim.
 
@@ -48,7 +48,7 @@ Overlapping observations are not independent trades. No portfolio win rate or dr
 | CRWV | 55.130 | CANDIDATE | BUY | STABLE_RANGE | 15.743501503733548 | [22.32, 28.31, 4.61] | [17.88, 7.16, 39.19] | 1.248802030915458 | 2 | UNSTABLE | [8, 7, 4] | [9, 4, 6] | [3, 8, 4] | [6, 3, 11] | 0.9166666666666667 | STABLE_OR_MIXED | False | 4.613326819923924 | 18.641607783076175 | TOO_SMALL_UPSIDE | NO_TRADE | FALLING | MIXED | 25 | 34.00256773530717 | LOW |
 
 ## Experimental recent-swing review shortlist (NOT BUY signals)
-Count: 2 of 71 scored CANDIDATE names
+Count: 2 of 70 scored CANDIDATE names
 | Symbol | Quality score | Last 3 swings % | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Historical avg % |
 |---|---:|---:|---|---|---:|---:|---|---|---|---|---:|---:|
 | ALKT | 60.883 | 11.270981787489042 | [14.68, 11.27, 5.34] | [9.97, 7.18, 16.75] | 1.1301276186000886 | 3 | [11, 13, 11] | [5, 19, 11] | [10, 15, 13] | [5, 14, 13] | 1.0 | 11.618537959239642 |
@@ -457,12 +457,11 @@ Count: 2 of 71 scored CANDIDATE names
 - OMEX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - ALIS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - PSNL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - CRMT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - PBK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - FULC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - JACS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - RPID: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- CCHH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - GWH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SLE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
