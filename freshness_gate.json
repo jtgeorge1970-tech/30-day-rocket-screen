@@ -1,8 +1,11 @@
 {
   "passed": false,
   "required_stale": [
-    "NXTC"
+    "BOLT",
+    "TRNS",
+    "NXTC",
+    "DNA"
   ],
-  "fresh": 128,
+  "fresh": 98,
   "selected": 215
 }
