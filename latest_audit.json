@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-18T10:11:52.005240+00:00",
+  "recorded_at": "2026-12-18T16:39:50.162698+00:00",
   "market_asof": "2026-12-17",
   "qualified_cohorts": 45,
   "all_prediction_files": 59,
-  "attempts": 226,
+  "attempts": 227,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 15298,
@@ -389,12 +389,14 @@
     "attempts/20261217T165314099283Z.json": "f4bea52f46f3037c39f9ed8d3fdcc4bcfdfba80f760b7375bdc932659e5fbde2",
     "attempts/20261218T014356237631Z.json": "8a5e78e6049ef29c017e0e3b807f7abf2e3678e0fd9cf054e97b0f396667fb21",
     "attempts/20261218T070647741493Z.json": "386fb85ef09f2e97bdd4ada3c32c866bf6d0aecb161c33d4ad229b9c4b9d6fa9",
-    "attempts/20261218T095933457083Z.json": "efcc2db43549d7e1f3a80a632a589d871c11796a50332524917b04547bab52b7"
+    "attempts/20261218T095933457083Z.json": "efcc2db43549d7e1f3a80a632a589d871c11796a50332524917b04547bab52b7",
+    "attempts/20261218T162836912681Z.json": "0b4684ee93b574e0acc5678295b898c9e7e88191ae0f7d811eaf96a0dde9aedb"
   },
   "control_unchanged": {
     "cursor": 4900,
     "retry": [
       "NXTC",
+      "DCX",
       "PCRX",
       "MS.PRE",
       "OGN",
@@ -484,7 +486,9 @@
       "GWH",
       "SLE",
       "CCHH",
-      "INM"
+      "RUBI",
+      "WFF",
+      "ZNB"
     ],
     "last_session": "2026-12-17"
   },
@@ -493,7 +497,7 @@
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 126,
+    "fresh": 125,
     "selected": 215
   },
   "cycle_summary": {
