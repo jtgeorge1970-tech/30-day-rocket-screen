@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-19T09:50:24.804359+00:00",
+  "recorded_at": "2026-12-19T15:49:51.556343+00:00",
   "market_asof": "2026-12-18",
   "qualified_cohorts": 45,
   "all_prediction_files": 60,
-  "attempts": 230,
+  "attempts": 231,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 15764,
@@ -394,7 +394,8 @@
     "attempts/20261218T162836912681Z.json": "0b4684ee93b574e0acc5678295b898c9e7e88191ae0f7d811eaf96a0dde9aedb",
     "attempts/20261219T013909618936Z.json": "f156e84072e7ba1828d69d9a187a44e894473a4d7c2f58d2c2e192b307de933c",
     "attempts/20261219T065332737283Z.json": "72f99312dd283d60fb1e904491de11aad044b3b9f729300fd7784a92b4a1d9ea",
-    "attempts/20261219T093607678026Z.json": "7ad129dbdfb67456659624bce1903c956a71f26418ad3a8be97dc636dcd185dd"
+    "attempts/20261219T093607678026Z.json": "7ad129dbdfb67456659624bce1903c956a71f26418ad3a8be97dc636dcd185dd",
+    "attempts/20261219T153515339791Z.json": "e3cadd1c249c8cc096e5d9f2d2391a356d794c91ac05fb1879de0905e62e3c4e"
   },
   "control_unchanged": {
     "cursor": 5000,
@@ -491,7 +492,6 @@
       "GWH",
       "SLE",
       "CCHH",
-      "INM",
       "IRDM",
       "SST"
     ],

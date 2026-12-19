@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-18",
-  "recorded_at": "2026-12-19T09:36:07.678026+00:00",
+  "recorded_at": "2026-12-19T15:35:15.339791+00:00",
   "symbols": {
     "TLN": {
       "status": "FRESH",
@@ -1746,21 +1746,13 @@
       "latest_date": "2026-12-18",
       "bars": 535
     },
-    "AYTU": {
+    "INM": {
       "status": "FRESH",
       "error": "",
       "source": "DAILY_PROVIDER",
-      "provider_ticker": "AYTU",
+      "provider_ticker": "INM",
       "latest_date": "2026-12-18",
       "bars": 536
-    },
-    "INM": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "INM",
-      "latest_date": "2026-12-17",
-      "bars": 535
     },
     "IRDM": {
       "status": "ERROR",
@@ -1769,14 +1761,6 @@
       "provider_ticker": "IRDM",
       "latest_date": "2026-12-17",
       "bars": 532
-    },
-    "RDIB": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "RDIB",
-      "latest_date": "2026-12-18",
-      "bars": 536
     },
     "SST": {
       "status": "ERROR",
@@ -5209,6 +5193,14 @@
       "provider_ticker": "AYI",
       "latest_date": "2026-12-18",
       "bars": 508
+    },
+    "AYTU": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "AYTU",
+      "latest_date": "2026-12-18",
+      "bars": 536
     },
     "AZ": {
       "status": "FRESH",
@@ -28209,6 +28201,14 @@
       "provider_ticker": "RDI",
       "latest_date": "2026-12-18",
       "bars": 543
+    },
+    "RDIB": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "RDIB",
+      "latest_date": "2026-12-18",
+      "bars": 536
     },
     "RDNT": {
       "status": "FRESH",
