@@ -1,7 +1,7 @@
 # OFTS daily research
 
 Market session: 2026-12-18
-Selected: 218; refreshed: 126; refresh errors: 97
+Selected: 218; refreshed: 126; refresh errors: 95
 Qualified prediction cohorts saved: 45; current coverage: 126/218
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 140, 'INELIGIBLE_DATA': 7860, 'MATURE': 15764, 'MISSING_SESSIONS': 61, 'PENDING': 10765}
 Cycle fingerprints saved: 90/218
@@ -465,8 +465,6 @@ Count: 0 of 66 scored CANDIDATE names
 - GWH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - SLE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - CCHH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- AYTU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - IRDM: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SST: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
