@@ -1,7 +1,9 @@
 {
-  "cursor": 5000,
+  "cursor": 5100,
   "retry": [
     "NXTC",
+    "RAMP",
+    "WEAV",
     "MLEC",
     "BOWN",
     "PCRX",
@@ -94,7 +96,21 @@
     "SLE",
     "CCHH",
     "IRDM",
-    "SST"
+    "SST",
+    "AAC",
+    "AYTU",
+    "BDL",
+    "BFS",
+    "BIII",
+    "CET",
+    "INM",
+    "MFAN",
+    "MKTX",
+    "RDIB",
+    "SAC",
+    "SITC",
+    "TRIB",
+    "WHG"
   ],
-  "last_session": "2026-12-18"
+  "last_session": "2026-12-21"
 }

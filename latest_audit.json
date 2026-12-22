@@ -1,15 +1,15 @@
 {
-  "recorded_at": "2026-12-19T15:49:51.556343+00:00",
-  "market_asof": "2026-12-18",
+  "recorded_at": "2026-12-22T03:44:13.061958+00:00",
+  "market_asof": "2026-12-21",
   "qualified_cohorts": 45,
-  "all_prediction_files": 60,
-  "attempts": 231,
+  "all_prediction_files": 61,
+  "attempts": 232,
   "cohort_rows": 6918,
   "outcome_counts": {
-    "MATURE": 15764,
-    "PENDING": 10765,
-    "CORPORATE_ACTION_REVIEW": 140,
-    "MISSING_SESSIONS": 61,
+    "MATURE": 16113,
+    "PENDING": 10409,
+    "CORPORATE_ACTION_REVIEW": 144,
+    "MISSING_SESSIONS": 64,
     "INELIGIBLE_DATA": 7860
   },
   "outcome_recompute_matches_saved": true,
@@ -74,6 +74,7 @@
     "predictions/2026-12-16.json": "b6277a408c2c76f4ab690b085669f4bd5da71387e6e387f12aea85d0e5624e8e",
     "predictions/2026-12-17.json": "826c7b2d04bb08f5ae3c96f528fc2f7f438ddca821a798636e4c354c958a7e1f",
     "predictions/2026-12-18.json": "b806a2c453e7e5f75f1a34660f58ce723f98cda1ce92d8f5b755bd63352908f2",
+    "predictions/2026-12-21.json": "966512a6e14986526b72d8817665ba0c8ae65fa3babe4b936494edee22086770",
     "signals/2026-10-09-qualified.json": "3b40ea3da1975073b3b3739b4bf427e24d5ea35fa85d49bbc047cb978f7b9053",
     "signals/2026-10-09.json": "8436c531b1afa83066eaf135c6b4fd3c7d1d96c3eed68a7091f167f9618204db",
     "signals/2026-10-12.json": "2d228eb3ebd97a3b2ddaad167e36e9d2ebe2d5674878dc988396048e036f6116",
@@ -395,12 +396,15 @@
     "attempts/20261219T013909618936Z.json": "f156e84072e7ba1828d69d9a187a44e894473a4d7c2f58d2c2e192b307de933c",
     "attempts/20261219T065332737283Z.json": "72f99312dd283d60fb1e904491de11aad044b3b9f729300fd7784a92b4a1d9ea",
     "attempts/20261219T093607678026Z.json": "7ad129dbdfb67456659624bce1903c956a71f26418ad3a8be97dc636dcd185dd",
-    "attempts/20261219T153515339791Z.json": "e3cadd1c249c8cc096e5d9f2d2391a356d794c91ac05fb1879de0905e62e3c4e"
+    "attempts/20261219T153515339791Z.json": "e3cadd1c249c8cc096e5d9f2d2391a356d794c91ac05fb1879de0905e62e3c4e",
+    "attempts/20261222T032942553141Z.json": "6d66696d0f17633e5cf1c527e45d4cf6fa70a89e4b988d4325c00187e6682111"
   },
   "control_unchanged": {
-    "cursor": 5000,
+    "cursor": 5100,
     "retry": [
       "NXTC",
+      "RAMP",
+      "WEAV",
       "MLEC",
       "BOWN",
       "PCRX",
@@ -493,16 +497,30 @@
       "SLE",
       "CCHH",
       "IRDM",
-      "SST"
+      "SST",
+      "AAC",
+      "AYTU",
+      "BDL",
+      "BFS",
+      "BIII",
+      "CET",
+      "INM",
+      "MFAN",
+      "MKTX",
+      "RDIB",
+      "SAC",
+      "SITC",
+      "TRIB",
+      "WHG"
     ],
-    "last_session": "2026-12-18"
+    "last_session": "2026-12-21"
   },
   "freshness_gate": {
     "passed": false,
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 126,
+    "fresh": 122,
     "selected": 218
   },
   "cycle_summary": {
@@ -1048,13 +1066,13 @@
         "MISSING_SESSIONS": 2
       },
       "mature": 1011,
-      "positive": 354,
-      "nonpositive": 657,
-      "average_net_pct": 9.510732692311556,
-      "average_positive_pct": 52.190614330098704,
-      "average_nonpositive_pct": -13.485733212980119,
+      "positive": 358,
+      "nonpositive": 653,
+      "average_net_pct": 15.030313040479854,
+      "average_positive_pct": 66.95827305277437,
+      "average_nonpositive_pct": -13.438614500716792,
       "benchmark_pairs": 1011,
-      "average_excess_gross_pct": 10.72338316762941,
+      "average_excess_gross_pct": 16.242963515797705,
       "worst_adverse_excursion_pct": -93.73015859124642
     },
     {
@@ -1063,19 +1081,19 @@
       "score_band": "<40",
       "observations": 582,
       "statuses": {
-        "MATURE": 507,
+        "MATURE": 518,
         "CORPORATE_ACTION_REVIEW": 2,
         "MISSING_SESSIONS": 5,
-        "PENDING": 68
+        "PENDING": 57
       },
-      "mature": 507,
-      "positive": 218,
-      "nonpositive": 289,
-      "average_net_pct": -2.345193543484592,
-      "average_positive_pct": 5.283959448061307,
-      "average_nonpositive_pct": -8.100056353716438,
-      "benchmark_pairs": 507,
-      "average_excess_gross_pct": -0.2894057837631807,
+      "mature": 518,
+      "positive": 222,
+      "nonpositive": 296,
+      "average_net_pct": -2.353689470232459,
+      "average_positive_pct": 5.238669022895587,
+      "average_nonpositive_pct": -8.047958340078484,
+      "benchmark_pairs": 518,
+      "average_excess_gross_pct": -0.3628414999709218,
       "worst_adverse_excursion_pct": -95.51242232978043
     },
     {
@@ -1084,19 +1102,19 @@
       "score_band": "40-<60",
       "observations": 3247,
       "statuses": {
-        "MATURE": 2870,
+        "MATURE": 2945,
         "CORPORATE_ACTION_REVIEW": 7,
-        "MISSING_SESSIONS": 6,
-        "PENDING": 364
+        "MISSING_SESSIONS": 7,
+        "PENDING": 288
       },
-      "mature": 2870,
-      "positive": 1143,
-      "nonpositive": 1727,
-      "average_net_pct": -1.8482331942341255,
-      "average_positive_pct": 9.225650380137413,
-      "average_nonpositive_pct": -9.177387175419243,
-      "benchmark_pairs": 2870,
-      "average_excess_gross_pct": 0.4777162183829804,
+      "mature": 2945,
+      "positive": 1166,
+      "nonpositive": 1779,
+      "average_net_pct": -1.9005158480421136,
+      "average_positive_pct": 9.148551660475663,
+      "average_nonpositive_pct": -9.14234424316958,
+      "benchmark_pairs": 2945,
+      "average_excess_gross_pct": 0.3406737502778759,
       "worst_adverse_excursion_pct": -90.10638271901553
     },
     {
@@ -1105,17 +1123,17 @@
       "score_band": "60-<80",
       "observations": 372,
       "statuses": {
-        "MATURE": 332,
-        "PENDING": 40
+        "MATURE": 343,
+        "PENDING": 29
       },
-      "mature": 332,
-      "positive": 157,
-      "nonpositive": 175,
-      "average_net_pct": -1.4727362834816302,
-      "average_positive_pct": 7.29481450880922,
-      "average_nonpositive_pct": -9.338481851422573,
-      "benchmark_pairs": 332,
-      "average_excess_gross_pct": 0.47841093338018165,
+      "mature": 343,
+      "positive": 161,
+      "nonpositive": 182,
+      "average_net_pct": -1.4843577075664804,
+      "average_positive_pct": 7.232207045125573,
+      "average_nonpositive_pct": -9.195164988794076,
+      "benchmark_pairs": 343,
+      "average_excess_gross_pct": 0.3720729933514263,
       "worst_adverse_excursion_pct": -54.17457361302592
     },
     {
@@ -1141,19 +1159,19 @@
       "observations": 2592,
       "statuses": {
         "INELIGIBLE_DATA": 1568,
-        "MATURE": 866,
-        "CORPORATE_ACTION_REVIEW": 24,
+        "MATURE": 883,
+        "CORPORATE_ACTION_REVIEW": 25,
         "MISSING_SESSIONS": 1,
-        "PENDING": 133
+        "PENDING": 115
       },
-      "mature": 866,
-      "positive": 280,
-      "nonpositive": 586,
-      "average_net_pct": 15.456896277600837,
-      "average_positive_pct": 88.20338944527512,
-      "average_nonpositive_pct": -19.3025202530285,
-      "benchmark_pairs": 866,
-      "average_excess_gross_pct": 17.639373217975514,
+      "mature": 883,
+      "positive": 283,
+      "nonpositive": 600,
+      "average_net_pct": 15.45815210385304,
+      "average_positive_pct": 89.17107846991581,
+      "average_nonpositive_pct": -19.30977816547322,
+      "benchmark_pairs": 883,
+      "average_excess_gross_pct": 17.57931424316051,
       "worst_adverse_excursion_pct": -97.29411771769755
     },
     {
@@ -1162,19 +1180,19 @@
       "score_band": "<40",
       "observations": 582,
       "statuses": {
-        "MATURE": 363,
+        "MATURE": 376,
         "CORPORATE_ACTION_REVIEW": 2,
-        "MISSING_SESSIONS": 6,
-        "PENDING": 211
+        "MISSING_SESSIONS": 7,
+        "PENDING": 197
       },
-      "mature": 363,
-      "positive": 162,
-      "nonpositive": 201,
-      "average_net_pct": -4.218957761142671,
-      "average_positive_pct": 7.151074753646937,
-      "average_nonpositive_pct": -13.382864564107416,
-      "benchmark_pairs": 363,
-      "average_excess_gross_pct": 0.08459742453211508,
+      "mature": 376,
+      "positive": 169,
+      "nonpositive": 207,
+      "average_net_pct": -3.8918450995473894,
+      "average_positive_pct": 7.26260283890345,
+      "average_nonpositive_pct": -12.99861660485265,
+      "benchmark_pairs": 376,
+      "average_excess_gross_pct": 0.23570290505018693,
       "worst_adverse_excursion_pct": -98.15217388688697
     },
     {
@@ -1183,19 +1201,19 @@
       "score_band": "40-<60",
       "observations": 3247,
       "statuses": {
-        "MATURE": 2143,
+        "MATURE": 2206,
         "CORPORATE_ACTION_REVIEW": 1,
         "MISSING_SESSIONS": 6,
-        "PENDING": 1097
+        "PENDING": 1034
       },
-      "mature": 2143,
-      "positive": 770,
-      "nonpositive": 1373,
-      "average_net_pct": -4.102775121098992,
-      "average_positive_pct": 13.156569793852519,
-      "average_nonpositive_pct": -13.782087272965459,
-      "benchmark_pairs": 2143,
-      "average_excess_gross_pct": 0.2073673143152343,
+      "mature": 2206,
+      "positive": 800,
+      "nonpositive": 1406,
+      "average_net_pct": -3.9981352546488904,
+      "average_positive_pct": 13.025514293950707,
+      "average_nonpositive_pct": -13.684422337778111,
+      "benchmark_pairs": 2206,
+      "average_excess_gross_pct": 0.1664372992222163,
       "worst_adverse_excursion_pct": -96.258503494454
     },
     {
@@ -1204,17 +1222,17 @@
       "score_band": "60-<80",
       "observations": 372,
       "statuses": {
-        "MATURE": 248,
-        "PENDING": 124
+        "MATURE": 259,
+        "PENDING": 113
       },
-      "mature": 248,
-      "positive": 100,
-      "nonpositive": 148,
-      "average_net_pct": -3.40584149947029,
-      "average_positive_pct": 11.777020144640737,
-      "average_nonpositive_pct": -13.664531799545307,
-      "benchmark_pairs": 248,
-      "average_excess_gross_pct": 0.9053976165479779,
+      "mature": 259,
+      "positive": 107,
+      "nonpositive": 152,
+      "average_net_pct": -3.1944586857170143,
+      "average_positive_pct": 11.5499394397299,
+      "average_nonpositive_pct": -13.573738945077668,
+      "benchmark_pairs": 259,
+      "average_excess_gross_pct": 0.9002480563854656,
       "worst_adverse_excursion_pct": -54.17457361302592
     },
     {
@@ -1240,19 +1258,19 @@
       "observations": 2592,
       "statuses": {
         "INELIGIBLE_DATA": 1568,
-        "MATURE": 599,
-        "CORPORATE_ACTION_REVIEW": 43,
+        "MATURE": 630,
+        "CORPORATE_ACTION_REVIEW": 44,
         "MISSING_SESSIONS": 7,
-        "PENDING": 375
+        "PENDING": 343
       },
-      "mature": 599,
-      "positive": 137,
-      "nonpositive": 462,
-      "average_net_pct": -5.587080554625544,
-      "average_positive_pct": 66.02901207232628,
-      "average_nonpositive_pct": -26.823887242704366,
-      "benchmark_pairs": 599,
-      "average_excess_gross_pct": -1.3282425944049676,
+      "mature": 630,
+      "positive": 150,
+      "nonpositive": 480,
+      "average_net_pct": -5.3435763733042,
+      "average_positive_pct": 63.195072647206445,
+      "average_nonpositive_pct": -26.76190419221381,
+      "benchmark_pairs": 630,
+      "average_excess_gross_pct": -1.3330312898574863,
       "worst_adverse_excursion_pct": -98.1693363244544
     },
     {
@@ -1261,19 +1279,19 @@
       "score_band": "<40",
       "observations": 582,
       "statuses": {
-        "MATURE": 216,
+        "MATURE": 226,
         "MISSING_SESSIONS": 7,
         "CORPORATE_ACTION_REVIEW": 1,
-        "PENDING": 358
+        "PENDING": 348
       },
-      "mature": 216,
-      "positive": 93,
-      "nonpositive": 123,
-      "average_net_pct": -7.551603685003624,
-      "average_positive_pct": 6.642969336725076,
-      "average_nonpositive_pct": -18.28408572582289,
-      "benchmark_pairs": 216,
-      "average_excess_gross_pct": -1.571045427842407,
+      "mature": 226,
+      "positive": 98,
+      "nonpositive": 128,
+      "average_net_pct": -6.9946798868721,
+      "average_positive_pct": 7.161814742393812,
+      "average_nonpositive_pct": -17.83324608740382,
+      "benchmark_pairs": 226,
+      "average_excess_gross_pct": -1.2074582535619645,
       "worst_adverse_excursion_pct": -99.17613638287857
     },
     {
@@ -1282,19 +1300,19 @@
       "score_band": "40-<60",
       "observations": 3247,
       "statuses": {
-        "MATURE": 1400,
+        "MATURE": 1483,
         "CORPORATE_ACTION_REVIEW": 2,
-        "MISSING_SESSIONS": 6,
-        "PENDING": 1839
+        "MISSING_SESSIONS": 7,
+        "PENDING": 1755
       },
-      "mature": 1400,
-      "positive": 498,
-      "nonpositive": 902,
-      "average_net_pct": -5.341924097914475,
-      "average_positive_pct": 15.460301080892696,
-      "average_nonpositive_pct": -16.826966380670537,
-      "benchmark_pairs": 1400,
-      "average_excess_gross_pct": 0.776105720985066,
+      "mature": 1483,
+      "positive": 518,
+      "nonpositive": 965,
+      "average_net_pct": -5.5081444219231015,
+      "average_positive_pct": 15.2430383378139,
+      "average_nonpositive_pct": -16.647121281553947,
+      "benchmark_pairs": 1483,
+      "average_excess_gross_pct": 0.35764603174101134,
       "worst_adverse_excursion_pct": -94.60807610366281
     },
     {
@@ -1303,17 +1321,17 @@
       "score_band": "60-<80",
       "observations": 372,
       "statuses": {
-        "MATURE": 159,
-        "PENDING": 213
+        "MATURE": 166,
+        "PENDING": 206
       },
-      "mature": 159,
-      "positive": 64,
-      "nonpositive": 95,
-      "average_net_pct": -6.15207694138608,
-      "average_positive_pct": 12.203984318864729,
-      "average_nonpositive_pct": -18.518265579870846,
-      "benchmark_pairs": 159,
-      "average_excess_gross_pct": -0.060069625984846185,
+      "mature": 166,
+      "positive": 67,
+      "nonpositive": 99,
+      "average_net_pct": -5.267055418428346,
+      "average_positive_pct": 13.358788661995561,
+      "average_nonpositive_pct": -17.87242464457383,
+      "benchmark_pairs": 166,
+      "average_excess_gross_pct": 0.6360001060034834,
       "worst_adverse_excursion_pct": -59.81042943637307
     },
     {
@@ -1339,19 +1357,19 @@
       "observations": 2592,
       "statuses": {
         "INELIGIBLE_DATA": 1568,
-        "MATURE": 380,
-        "CORPORATE_ACTION_REVIEW": 42,
+        "MATURE": 397,
+        "CORPORATE_ACTION_REVIEW": 44,
         "MISSING_SESSIONS": 5,
-        "PENDING": 597
+        "PENDING": 578
       },
-      "mature": 380,
-      "positive": 83,
-      "nonpositive": 297,
-      "average_net_pct": -13.096754324959473,
-      "average_positive_pct": 58.63961462236129,
-      "average_nonpositive_pct": -33.14429177488416,
-      "benchmark_pairs": 380,
-      "average_excess_gross_pct": -6.961492146839111,
+      "mature": 397,
+      "positive": 86,
+      "nonpositive": 311,
+      "average_net_pct": -13.281431634741498,
+      "average_positive_pct": 57.785145842579084,
+      "average_nonpositive_pct": -32.93328264133178,
+      "benchmark_pairs": 397,
+      "average_excess_gross_pct": -7.339897158232943,
       "worst_adverse_excursion_pct": -98.87804875221016
     },
     {
