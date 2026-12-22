@@ -1,9 +1,9 @@
 # OFTS daily research
 
 Market session: 2026-12-21
-Selected: 218; refreshed: 122; refresh errors: 101
+Selected: 218; refreshed: 122; refresh errors: 96
 Qualified prediction cohorts saved: 45; current coverage: 122/218
-Outcome counts: {'CORPORATE_ACTION_REVIEW': 144, 'INELIGIBLE_DATA': 7860, 'MATURE': 16113, 'MISSING_SESSIONS': 64, 'PENDING': 10409}
+Outcome counts: {'CORPORATE_ACTION_REVIEW': 144, 'INELIGIBLE_DATA': 7860, 'MATURE': 16114, 'MISSING_SESSIONS': 63, 'PENDING': 10409}
 Cycle fingerprints saved: 94/218
 Signal states: BUY=4, SELL=0, NO_TRADE=214
 Cycle ledger: pending entries=0; open positions=32; closed trades=70; SPY pairs=70
@@ -270,13 +270,13 @@ Count: 3 of 81 scored CANDIDATE names
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
     "horizon": 10,
     "score_band": "40-60",
-    "observations": 2945,
-    "positive_net_pct": 39.592529711375214,
-    "average_net_pct": -1.9005158480421136,
-    "average_positive_pct": 9.148551660475663,
+    "observations": 2946,
+    "positive_net_pct": 39.61303462321792,
+    "average_net_pct": -1.8996993014047527,
+    "average_positive_pct": 9.141145044267562,
     "average_nonpositive_pct": -9.14234424316958,
-    "benchmark_pairs": 2945,
-    "average_excess_pct": 0.3406737502778759,
+    "benchmark_pairs": 2946,
+    "average_excess_pct": 0.3403893208254755,
     "worst_adverse_excursion_pct": -90.10638271901553
   },
   {
@@ -472,8 +472,3 @@ Count: 3 of 81 scored CANDIDATE names
 - CCHH: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - IRDM: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SST: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- AYTU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- MKTX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- SITC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- TRIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE

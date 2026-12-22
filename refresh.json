@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-21",
-  "recorded_at": "2026-12-22T07:54:40.489536+00:00",
+  "recorded_at": "2026-12-22T10:42:36.522684+00:00",
   "symbols": {
     "TLN": {
       "status": "FRESH",
@@ -1746,117 +1746,45 @@
       "latest_date": "2026-12-17",
       "bars": 12
     },
-    "AAC": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "AAC",
-      "latest_date": "2026-12-21",
-      "bars": 81
-    },
     "AYTU": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "AYTU",
-      "latest_date": "2026-12-18",
-      "bars": 536
-    },
-    "BDL": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "BDL",
-      "latest_date": "2026-12-21",
-      "bars": 516
-    },
-    "BFS": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "BFS",
-      "latest_date": "2026-12-21",
-      "bars": 526
-    },
-    "BIII": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "BIII",
-      "latest_date": "2026-12-21",
-      "bars": 226
-    },
-    "CET": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "CET",
-      "latest_date": "2026-12-21",
-      "bars": 538
-    },
-    "INM": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "INM",
       "latest_date": "2026-12-21",
       "bars": 537
     },
-    "MFAN": {
+    "MKTX": {
       "status": "FRESH",
       "error": "",
       "source": "DAILY_PROVIDER",
-      "provider_ticker": "MFAN",
-      "latest_date": "2026-12-21",
-      "bars": 515
-    },
-    "MKTX": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
       "provider_ticker": "MKTX",
-      "latest_date": "2026-12-18",
-      "bars": 509
+      "latest_date": "2026-12-21",
+      "bars": 510
     },
     "RDIB": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "RDIB",
-      "latest_date": "2026-12-18",
-      "bars": 536
-    },
-    "SAC": {
       "status": "FRESH",
       "error": "",
       "source": "DAILY_PROVIDER",
-      "provider_ticker": "SAC",
+      "provider_ticker": "RDIB",
       "latest_date": "2026-12-21",
-      "bars": 229
+      "bars": 537
     },
     "SITC": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "SITC",
-      "latest_date": "2026-12-18",
-      "bars": 535
-    },
-    "TRIB": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "TRIB",
-      "latest_date": "2026-12-18",
-      "bars": 514
-    },
-    "WHG": {
       "status": "FRESH",
       "error": "",
       "source": "DAILY_PROVIDER",
-      "provider_ticker": "WHG",
+      "provider_ticker": "SITC",
       "latest_date": "2026-12-21",
       "bars": 536
+    },
+    "TRIB": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "TRIB",
+      "latest_date": "2026-12-21",
+      "bars": 515
     },
     "A": {
       "status": "FRESH",
@@ -1873,6 +1801,14 @@
       "provider_ticker": "AA",
       "latest_date": "2026-12-21",
       "bars": 548
+    },
+    "AAC": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "AAC",
+      "latest_date": "2026-12-21",
+      "bars": 81
     },
     "AACG": {
       "status": "FRESH",
@@ -5770,6 +5706,14 @@
       "latest_date": "2026-12-21",
       "bars": 297
     },
+    "BDL": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "BDL",
+      "latest_date": "2026-12-21",
+      "bars": 516
+    },
     "BDMD": {
       "status": "FRESH",
       "error": "",
@@ -5962,6 +5906,14 @@
       "latest_date": "2026-12-21",
       "bars": 524
     },
+    "BFS": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "BFS",
+      "latest_date": "2026-12-21",
+      "bars": 526
+    },
     "BFST": {
       "status": "FRESH",
       "error": "",
@@ -6153,6 +6105,14 @@
       "provider_ticker": "BIIB",
       "latest_date": "2026-12-21",
       "bars": 515
+    },
+    "BIII": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "BIII",
+      "latest_date": "2026-12-21",
+      "bars": 226
     },
     "BILI": {
       "status": "FRESH",
@@ -8257,6 +8217,14 @@
       "provider_ticker": "CERT",
       "latest_date": "2026-12-21",
       "bars": 507
+    },
+    "CET": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "CET",
+      "latest_date": "2026-12-21",
+      "bars": 538
     },
     "CETX": {
       "status": "FRESH",
@@ -18026,6 +17994,14 @@
       "latest_date": "2026-12-21",
       "bars": 494
     },
+    "INM": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "INM",
+      "latest_date": "2026-12-21",
+      "bars": 537
+    },
     "INMB": {
       "status": "FRESH",
       "error": "",
@@ -21729,6 +21705,14 @@
       "provider_ticker": "MFA",
       "latest_date": "2026-12-21",
       "bars": 508
+    },
+    "MFAN": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "MFAN",
+      "latest_date": "2026-12-21",
+      "bars": 515
     },
     "MFC": {
       "status": "FRESH",
@@ -29330,6 +29314,14 @@
       "latest_date": "2026-12-21",
       "bars": 516
     },
+    "SAC": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "SAC",
+      "latest_date": "2026-12-21",
+      "bars": 229
+    },
     "SACH": {
       "status": "FRESH",
       "error": "",
@@ -35497,6 +35489,14 @@
       "provider_ticker": "WHF",
       "latest_date": "2026-12-21",
       "bars": 526
+    },
+    "WHG": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "WHG",
+      "latest_date": "2026-12-21",
+      "bars": 536
     },
     "WHK": {
       "status": "FRESH",
