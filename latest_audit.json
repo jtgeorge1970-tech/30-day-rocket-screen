@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-22T03:44:13.061958+00:00",
+  "recorded_at": "2026-12-22T08:13:07.929893+00:00",
   "market_asof": "2026-12-21",
   "qualified_cohorts": 45,
   "all_prediction_files": 61,
-  "attempts": 232,
+  "attempts": 233,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 16113,
@@ -397,7 +397,8 @@
     "attempts/20261219T065332737283Z.json": "72f99312dd283d60fb1e904491de11aad044b3b9f729300fd7784a92b4a1d9ea",
     "attempts/20261219T093607678026Z.json": "7ad129dbdfb67456659624bce1903c956a71f26418ad3a8be97dc636dcd185dd",
     "attempts/20261219T153515339791Z.json": "e3cadd1c249c8cc096e5d9f2d2391a356d794c91ac05fb1879de0905e62e3c4e",
-    "attempts/20261222T032942553141Z.json": "6d66696d0f17633e5cf1c527e45d4cf6fa70a89e4b988d4325c00187e6682111"
+    "attempts/20261222T032942553141Z.json": "6d66696d0f17633e5cf1c527e45d4cf6fa70a89e4b988d4325c00187e6682111",
+    "attempts/20261222T075440489536Z.json": "e722069a43c15a848dd7bba764cf7209d50074778c87fcb8273a5067c0268fd0"
   },
   "control_unchanged": {
     "cursor": 5100,
@@ -498,20 +499,11 @@
       "CCHH",
       "IRDM",
       "SST",
-      "AAC",
       "AYTU",
-      "BDL",
-      "BFS",
-      "BIII",
-      "CET",
-      "INM",
-      "MFAN",
       "MKTX",
       "RDIB",
-      "SAC",
       "SITC",
-      "TRIB",
-      "WHG"
+      "TRIB"
     ],
     "last_session": "2026-12-21"
   },
