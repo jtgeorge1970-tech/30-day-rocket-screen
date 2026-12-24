@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-24T08:09:08.296234+00:00",
+  "recorded_at": "2026-12-24T11:07:01.070850+00:00",
   "market_asof": "2026-12-23",
   "qualified_cohorts": 45,
   "all_prediction_files": 63,
-  "attempts": 239,
+  "attempts": 240,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 16826,
@@ -406,7 +406,8 @@
     "attempts/20261223T074656329668Z.json": "dbd3e31f6cdb5227fe8a76c6ca38676e03f9b071b06ea85aef45ea3898fec015",
     "attempts/20261223T104741608047Z.json": "684469e377a1a30f5d4315d2bddc7cebc64a62f7739c14c8caa622acc6d8618b",
     "attempts/20261224T025528497447Z.json": "a6a7da54998353f4ec08fc91fe012fc5649c0d2220deaa6c6cabc97f6152357e",
-    "attempts/20261224T074918705675Z.json": "750a41cfd16c25af3cd14ead2ac3b6008169dd04199a820c92e1dc2fe1378d02"
+    "attempts/20261224T074918705675Z.json": "750a41cfd16c25af3cd14ead2ac3b6008169dd04199a820c92e1dc2fe1378d02",
+    "attempts/20261224T105230372867Z.json": "f0783c0ddb4811e26fcf74290cdb58856d66141a377a49af37a8f5d5e67d2e22"
   },
   "control_unchanged": {
     "cursor": 5300,
@@ -513,22 +514,9 @@
       "BOLD",
       "INM",
       "LVWR",
-      "ACH",
       "AYTU",
-      "BH.A",
-      "CIG.C",
-      "GCDT",
-      "INV",
       "MKTX",
-      "RDIB",
-      "RYET",
-      "SITC",
-      "SOS",
-      "TGHL",
-      "TRIB",
-      "UHAL.B",
-      "WLY",
-      "XPON"
+      "SOS"
     ],
     "last_session": "2026-12-23"
   },
