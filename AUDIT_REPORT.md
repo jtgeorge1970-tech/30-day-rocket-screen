@@ -1,9 +1,9 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-25T08:15:21.028977+00:00
-Market as-of: 2026-12-24; qualified cohorts: 45; cohort rows: 6918; attempts retained: 242.
-Outcome counts: {'MATURE': 17186, 'PENDING': 9311, 'CORPORATE_ACTION_REVIEW': 158, 'MISSING_SESSIONS': 75, 'INELIGIBLE_DATA': 7860}.
-Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 125, 'selected': 229}.
+Audit UTC: 2026-12-25T11:10:23.160289+00:00
+Market as-of: 2026-12-24; qualified cohorts: 45; cohort rows: 6918; attempts retained: 243.
+Outcome counts: {'MATURE': 17190, 'PENDING': 9311, 'CORPORATE_ACTION_REVIEW': 158, 'MISSING_SESSIONS': 71, 'INELIGIBLE_DATA': 7860}.
+Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 127, 'selected': 229}.
 Cycle ledger: {'complete_signal_cohorts': 45, 'pending_entries': 0, 'open_positions': 32, 'closed_trades': 70, 'benchmark_pairs': 70, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
@@ -12,8 +12,8 @@ Rejected candidates are controls. Overlapping horizons are not independent trade
 | Horizon (sessions) | Mature | Pending | Data-ineligible | Other errors | First exit date |
 |---|---:|---:|---:|---:|---|
 | 5 | 5321 | 0 | 1572 | 25 | 2026-10-16 |
-| 10 | 5173 | 118 | 1572 | 55 | 2026-10-23 |
-| 20 | 3946 | 1325 | 1572 | 75 | 2026-11-06 |
+| 10 | 5176 | 118 | 1572 | 52 | 2026-10-23 |
+| 20 | 3947 | 1325 | 1572 | 74 | 2026-11-06 |
 | 30 | 2746 | 2522 | 1572 | 78 | 2026-11-20 |
 | 60 | 0 | 5346 | 1572 | 0 | 2027-01-06 |
 
@@ -151,13 +151,11 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - IRDM: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - SST: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BOLD: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
-- LVWR: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - AYTU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - MKTX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - AFJK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BEPC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - RACC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- SPKL: ValueError: EMPTY_PROVIDER_RESPONSE
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.
