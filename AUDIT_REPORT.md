@@ -1,7 +1,7 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-26T02:52:23.064448+00:00
-Market as-of: 2026-12-24; qualified cohorts: 45; cohort rows: 6918; attempts retained: 244.
+Audit UTC: 2026-12-26T08:02:46.052443+00:00
+Market as-of: 2026-12-24; qualified cohorts: 45; cohort rows: 6918; attempts retained: 245.
 Outcome counts: {'MATURE': 17190, 'PENDING': 9311, 'CORPORATE_ACTION_REVIEW': 158, 'MISSING_SESSIONS': 71, 'INELIGIBLE_DATA': 7860}.
 Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 126, 'selected': 229}.
 Cycle ledger: {'complete_signal_cohorts': 45, 'pending_entries': 0, 'open_positions': 32, 'closed_trades': 70, 'benchmark_pairs': 70, 'review_trades': 0}.
