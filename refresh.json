@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-24",
-  "recorded_at": "2026-12-25T11:00:38.729419+00:00",
+  "recorded_at": "2026-12-26T02:37:09.284353+00:00",
   "symbols": {
     "TLN": {
       "status": "FRESH",
@@ -1795,9 +1795,9 @@
       "bars": 529
     },
     "INM": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "INM",
       "latest_date": "2026-12-24",
       "bars": 540
@@ -1858,13 +1858,13 @@
       "latest_date": "2026-12-23",
       "bars": 151
     },
-    "RDIB": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "RDIB",
+    "SPKL": {
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
+      "provider_ticker": "SPKL",
       "latest_date": "2026-12-24",
-      "bars": 540
+      "bars": 113
     },
     "A": {
       "status": "FRESH",
@@ -28242,6 +28242,14 @@
       "latest_date": "2026-12-24",
       "bars": 547
     },
+    "RDIB": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "RDIB",
+      "latest_date": "2026-12-24",
+      "bars": 540
+    },
     "RDNT": {
       "status": "FRESH",
       "error": "",
@@ -31145,14 +31153,6 @@
       "provider_ticker": "SPIR",
       "latest_date": "2026-12-24",
       "bars": 552
-    },
-    "SPKL": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "SPKL",
-      "latest_date": "2026-12-24",
-      "bars": 113
     },
     "SPMC": {
       "status": "FRESH",
