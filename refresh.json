@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-24",
-  "recorded_at": "2026-12-26T07:46:02.015934+00:00",
+  "recorded_at": "2026-12-26T10:33:01.259364+00:00",
   "symbols": {
     "TLN": {
       "status": "FRESH",
@@ -1795,9 +1795,9 @@
       "bars": 529
     },
     "INM": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "INM",
       "latest_date": "2026-12-24",
       "bars": 540

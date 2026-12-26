@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-26T08:02:46.052443+00:00",
+  "recorded_at": "2026-12-26T10:42:58.080065+00:00",
   "market_asof": "2026-12-24",
   "qualified_cohorts": 45,
   "all_prediction_files": 64,
-  "attempts": 245,
+  "attempts": 246,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 17190,
@@ -413,7 +413,8 @@
     "attempts/20261225T080138331049Z.json": "8c45f7a4e8a62dcfa4afb061347aa502209327ff0a87706cd4978069307189b0",
     "attempts/20261225T110038729419Z.json": "8432a0d57ba40c85f0a677d73ef3b565bb034096d5f8d1c88b175abcd7189d2a",
     "attempts/20261226T023709284353Z.json": "d5203d137353fe251b3dd6ed1ac68124f409b7883cb96876532f998d5636ee32",
-    "attempts/20261226T074602015934Z.json": "40c37741e6ae92529147a70c44cc1419a05369b6a5dd9a254a0f4720b37878b9"
+    "attempts/20261226T074602015934Z.json": "40c37741e6ae92529147a70c44cc1419a05369b6a5dd9a254a0f4720b37878b9",
+    "attempts/20261226T103301259364Z.json": "88dfef7023ecff4a38456109e0e13674682c57f6bdeeeee47420b174e405d422"
   },
   "control_unchanged": {
     "cursor": 5400,
@@ -518,7 +519,6 @@
       "IRDM",
       "SST",
       "BOLD",
-      "INM",
       "AYTU",
       "MKTX",
       "AFJK",
@@ -533,7 +533,7 @@
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 126,
+    "fresh": 127,
     "selected": 229
   },
   "cycle_summary": {

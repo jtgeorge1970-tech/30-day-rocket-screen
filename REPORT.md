@@ -1,21 +1,21 @@
 # OFTS daily research
 
 Market session: 2026-12-24
-Selected: 229; refreshed: 126; refresh errors: 107
-Qualified prediction cohorts saved: 45; current coverage: 126/229
+Selected: 229; refreshed: 127; refresh errors: 106
+Qualified prediction cohorts saved: 45; current coverage: 127/229
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 158, 'INELIGIBLE_DATA': 7860, 'MATURE': 17190, 'MISSING_SESSIONS': 71, 'PENDING': 9311}
-Cycle fingerprints saved: 93/229
-Signal states: BUY=3, SELL=0, NO_TRADE=226
+Cycle fingerprints saved: 94/229
+Signal states: BUY=3, SELL=1, NO_TRADE=225
 Cycle ledger: pending entries=0; open positions=32; closed trades=70; SPY pairs=70
 Cycle-speed report card: READY; closed forward trades=70; groups=['MEDIUM_11_TO_25', 'SLOW_OVER_25']
 Score scale: theoretical 0-100; observed 11.964284374538257-62.20596773885578; validated BUY threshold=NONE
-Score distribution: {'BELOW_40': 10, '40_TO_49_999': 31, '50_TO_59_999': 45, '60_TO_69_999': 7, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
+Score distribution: {'BELOW_40': 11, '40_TO_49_999': 31, '50_TO_59_999': 45, '60_TO_69_999': 7, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
 System actionability gate: RESEARCH_ONLY_NO_GO; OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED
 Production approval: NO. These are quality scores, not BUY signals.
 Experimental recent viability v0.5: last three minor swings, last three UP legs, old-outlier dominance, peak/trough spacing 10-40 sessions, adjacent 3-vs-3 amplitude/cadence, and hypothetical capture after costs; NOT validated.
-Experimental viable REVIEW=0; viability NO_TRADE=92
+Experimental viable REVIEW=0; viability NO_TRADE=93
 Experimental swing-health v0.1: last-four-leg stability and lower-high/lower-low deterioration (NOT validated for trading).
-Experimental swing-health NO_TRADE=60; REVIEW=33; INSUFFICIENT=44
+Experimental swing-health NO_TRADE=60; REVIEW=34; INSUFFICIENT=44
 Forward returns use next-session open, exclude dividends, and assume 0.20% round-trip costs.
 Overlapping observations are not independent trades. No portfolio win rate or drawdown claim.
 
@@ -48,7 +48,7 @@ Overlapping observations are not independent trades. No portfolio win rate or dr
 | GFR | 54.391 | CANDIDATE | NO_TRADE | STABLE_RANGE | 21.714285441807334 | [6.36, 4.95, 41.42] | [14.36, 2.62, 21.29] | 0.4427697303378492 | 2 | WATCH_2_OF_3 | [6, 3, 22] | [16, 2, 18] | [10, 5, 10] | [7, 12, 11] | 0.6420454545454546 | DISSIPATING | False | 41.42335717200065 | 8.779237382944128 | WATCH | NO_TRADE | RISING | FALLING | 16.0 | 14.64788698341325 | MEDIUM |
 
 ## Experimental recent-swing review shortlist (NOT BUY signals)
-Count: 0 of 69 scored CANDIDATE names
+Count: 0 of 70 scored CANDIDATE names
 | Symbol | Quality score | Last 3 swings % | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Historical avg % |
 |---|---:|---:|---|---|---:|---:|---|---|---|---|---:|---:|
 
@@ -473,7 +473,6 @@ Count: 0 of 69 scored CANDIDATE names
 - IRDM: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - SST: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BOLD: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AYTU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - MKTX: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - AFJK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
