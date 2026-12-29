@@ -1,15 +1,15 @@
 {
-  "recorded_at": "2026-12-29T04:44:19.603338+00:00",
+  "recorded_at": "2026-12-29T09:00:16.839675+00:00",
   "market_asof": "2026-12-28",
   "qualified_cohorts": 45,
   "all_prediction_files": 65,
-  "attempts": 248,
+  "attempts": 249,
   "cohort_rows": 6918,
   "outcome_counts": {
-    "MATURE": 17536,
+    "MATURE": 17537,
     "PENDING": 8955,
     "CORPORATE_ACTION_REVIEW": 164,
-    "MISSING_SESSIONS": 75,
+    "MISSING_SESSIONS": 74,
     "INELIGIBLE_DATA": 7860
   },
   "outcome_recompute_matches_saved": true,
@@ -417,15 +417,14 @@
     "attempts/20261226T074602015934Z.json": "40c37741e6ae92529147a70c44cc1419a05369b6a5dd9a254a0f4720b37878b9",
     "attempts/20261226T103301259364Z.json": "88dfef7023ecff4a38456109e0e13674682c57f6bdeeeee47420b174e405d422",
     "attempts/20261226T163733079675Z.json": "0b7f3e6003307ffeaf7cb171c01d29f2e9f043546b02ab2a2aa6d5c94ab98524",
-    "attempts/20261229T042417201219Z.json": "e29bc2be72a5878f403fd6084d9c440fc9ba0c1bc8410123e5290394c4d33111"
+    "attempts/20261229T042417201219Z.json": "e29bc2be72a5878f403fd6084d9c440fc9ba0c1bc8410123e5290394c4d33111",
+    "attempts/20261229T084748079125Z.json": "9e35e9b61916e63b17c2641aa9c478bb7d420f69e56509a5cf8ff1a14328ac97"
   },
   "control_unchanged": {
     "cursor": 5500,
     "retry": [
       "NXTC",
       "IPXG",
-      "WLYB",
-      "CSTE",
       "GS.PRC",
       "CCO",
       "ELME",
@@ -525,29 +524,17 @@
       "IRDM",
       "SST",
       "BOLD",
+      "INM",
       "AYTU",
       "MKTX",
       "BEPC",
       "RACC",
       "SPKL",
       "ACH",
-      "ASA",
       "ASPC",
-      "BCCQ",
-      "BRAG",
-      "CPAC",
-      "GCDT",
       "LAWR",
-      "LVWR",
-      "MFAN",
-      "MPV",
-      "MTAL",
       "PULM",
-      "RDIB",
-      "RYET",
-      "SITC",
-      "TRIB",
-      "XPON"
+      "RYET"
     ],
     "last_session": "2026-12-28"
   },
@@ -556,7 +543,7 @@
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 123,
+    "fresh": 124,
     "selected": 231
   },
   "cycle_summary": {
@@ -1389,19 +1376,19 @@
       "observations": 2592,
       "statuses": {
         "INELIGIBLE_DATA": 1568,
-        "MATURE": 469,
+        "MATURE": 470,
         "CORPORATE_ACTION_REVIEW": 51,
-        "MISSING_SESSIONS": 7,
+        "MISSING_SESSIONS": 6,
         "PENDING": 497
       },
-      "mature": 469,
+      "mature": 470,
       "positive": 109,
-      "nonpositive": 360,
-      "average_net_pct": -9.698857602367633,
+      "nonpositive": 361,
+      "average_net_pct": -9.731805824850136,
       "average_positive_pct": 66.36335414562761,
-      "average_nonpositive_pct": -32.72880504828842,
-      "benchmark_pairs": 469,
-      "average_excess_gross_pct": -4.2478573070062,
+      "average_nonpositive_pct": -32.707906757764476,
+      "benchmark_pairs": 470,
+      "average_excess_gross_pct": -4.285962190008397,
       "worst_adverse_excursion_pct": -98.87804875221016
     },
     {
