@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-30T03:13:17.673741+00:00",
+  "recorded_at": "2026-12-30T08:42:31.958585+00:00",
   "market_asof": "2026-12-29",
   "qualified_cohorts": 45,
   "all_prediction_files": 66,
-  "attempts": 251,
+  "attempts": 252,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 17771,
@@ -421,7 +421,8 @@
     "attempts/20261229T042417201219Z.json": "e29bc2be72a5878f403fd6084d9c440fc9ba0c1bc8410123e5290394c4d33111",
     "attempts/20261229T084748079125Z.json": "9e35e9b61916e63b17c2641aa9c478bb7d420f69e56509a5cf8ff1a14328ac97",
     "attempts/20261229T113313524304Z.json": "0544cface1a008b4e4d267b7cba650954aaa039a47c831010380122fe2897b30",
-    "attempts/20261230T025850276254Z.json": "de9510ac02f3dfc098706c66aadb3da72179206e9a0789a23a9633d03847e168"
+    "attempts/20261230T025850276254Z.json": "de9510ac02f3dfc098706c66aadb3da72179206e9a0789a23a9633d03847e168",
+    "attempts/20261230T082947734523Z.json": "d064fbd9de2d14389f199a7cd5c9ccb068205a6bd641db738f62eabed5279e5d"
   },
   "control_unchanged": {
     "cursor": 98,
@@ -429,7 +430,6 @@
       "NXTC",
       "KVUE",
       "HTCO",
-      "KTTA",
       "IPXG",
       "GS.PRC",
       "CCO",
@@ -539,20 +539,12 @@
       "PULM",
       "RYET",
       "BCCQ",
-      "BDL",
-      "BOXL",
       "CPAC",
-      "FFAI",
       "GCDT",
       "HOWL",
-      "INM",
-      "MCI",
-      "MHNC",
-      "NMI",
       "RDIB",
       "SVAQ",
-      "VRNS",
-      "WHG"
+      "VRNS"
     ],
     "last_session": "2026-12-29"
   },
@@ -561,7 +553,7 @@
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 122,
+    "fresh": 123,
     "selected": 234
   },
   "cycle_summary": {
@@ -1246,11 +1238,11 @@
       "mature": 2565,
       "positive": 946,
       "nonpositive": 1619,
-      "average_net_pct": -3.757033087158838,
+      "average_net_pct": -3.7571144107728784,
       "average_positive_pct": 12.567488752593967,
-      "average_nonpositive_pct": -13.29563571866357,
+      "average_nonpositive_pct": -13.295764560584516,
       "benchmark_pairs": 2565,
-      "average_excess_gross_pct": -0.39217510914967274,
+      "average_excess_gross_pct": -0.3922564327637126,
       "worst_adverse_excursion_pct": -96.258503494454
     },
     {
@@ -1402,11 +1394,11 @@
       "mature": 491,
       "positive": 112,
       "nonpositive": 379,
-      "average_net_pct": -10.424842017943911,
+      "average_net_pct": -10.424310719578033,
       "average_positive_pct": 65.31891760885149,
-      "average_nonpositive_pct": -32.80822217150878,
+      "average_nonpositive_pct": -32.80753386676565,
       "benchmark_pairs": 491,
-      "average_excess_gross_pct": -5.126969545725075,
+      "average_excess_gross_pct": -5.126438247359196,
       "worst_adverse_excursion_pct": -98.87804875221016
     },
     {

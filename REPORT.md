@@ -1,21 +1,21 @@
 # OFTS daily research
 
 Market session: 2026-12-29
-Selected: 234; refreshed: 122; refresh errors: 127
-Qualified prediction cohorts saved: 45; current coverage: 122/234
+Selected: 234; refreshed: 123; refresh errors: 118
+Qualified prediction cohorts saved: 45; current coverage: 123/234
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 167, 'INELIGIBLE_DATA': 7860, 'MATURE': 17771, 'MISSING_SESSIONS': 79, 'PENDING': 8713}
-Cycle fingerprints saved: 91/234
+Cycle fingerprints saved: 92/234
 Signal states: BUY=1, SELL=1, NO_TRADE=232
 Cycle ledger: pending entries=0; open positions=32; closed trades=70; SPY pairs=70
 Cycle-speed report card: READY; closed forward trades=70; groups=['MEDIUM_11_TO_25', 'SLOW_OVER_25']
 Score scale: theoretical 0-100; observed 11.003739728346606-62.744600164738316; validated BUY threshold=NONE
-Score distribution: {'BELOW_40': 13, '40_TO_49_999': 27, '50_TO_59_999': 46, '60_TO_69_999': 5, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
+Score distribution: {'BELOW_40': 13, '40_TO_49_999': 28, '50_TO_59_999': 46, '60_TO_69_999': 5, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
 System actionability gate: RESEARCH_ONLY_NO_GO; OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED
 Production approval: NO. These are quality scores, not BUY signals.
 Experimental recent viability v0.5: last three minor swings, last three UP legs, old-outlier dominance, peak/trough spacing 10-40 sessions, adjacent 3-vs-3 amplitude/cadence, and hypothetical capture after costs; NOT validated.
-Experimental viable REVIEW=1; viability NO_TRADE=90
+Experimental viable REVIEW=1; viability NO_TRADE=91
 Experimental swing-health v0.1: last-four-leg stability and lower-high/lower-low deterioration (NOT validated for trading).
-Experimental swing-health NO_TRADE=56; REVIEW=35; INSUFFICIENT=45
+Experimental swing-health NO_TRADE=57; REVIEW=35; INSUFFICIENT=45
 Forward returns use next-session open, exclude dividends, and assume 0.20% round-trip costs.
 Overlapping observations are not independent trades. No portfolio win rate or drawdown claim.
 
@@ -48,7 +48,7 @@ Overlapping observations are not independent trades. No portfolio win rate or dr
 | CGNX | 54.917 | CANDIDATE | NO_TRADE | STABLE_RANGE | 12.447415710323995 | [9.27, 12.52, 9.72] | [8.0, 3.49, 8.88] | 1.2142283087188468 | 3 | STABLE_3_OF_3 | [8, 5, 14] | [6, 3, 6] | [11, 2, 13] | [4, 6, 4] | 2.0416666666666665 | DISSIPATING | False | 9.718280572102934 | 9.656225480121375 | CYCLE_TIMING | NO_TRADE | MIXED | MIXED | 17 | 13.550698081419434 | LOW |
 
 ## Experimental recent-swing review shortlist (NOT BUY signals)
-Count: 1 of 67 scored CANDIDATE names
+Count: 1 of 68 scored CANDIDATE names
 | Symbol | Quality score | Last 3 swings % | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Historical avg % |
 |---|---:|---:|---|---|---:|---:|---|---|---|---|---:|---:|
 | CTSH | 46.922 | 15.374210101414532 | [29.17, 6.43, 17.24] | [14.18, 10.14, 7.28] | 1.7010012297469743 | 3 | [15, 10, 20] | [15, 6, 13] | [16, 15, 18] | [16, 13, 7] | 1.1923076923076923 | 10.299270652289488 |
@@ -309,11 +309,11 @@ Count: 1 of 67 scored CANDIDATE names
     "score_band": "40-60",
     "observations": 2565,
     "positive_net_pct": 36.88109161793372,
-    "average_net_pct": -3.757033087158838,
+    "average_net_pct": -3.7571144107728784,
     "average_positive_pct": 12.567488752593967,
-    "average_nonpositive_pct": -13.29563571866357,
+    "average_nonpositive_pct": -13.295764560584516,
     "benchmark_pairs": 2565,
-    "average_excess_pct": -0.39217510914967274,
+    "average_excess_pct": -0.3922564327637126,
     "worst_adverse_excursion_pct": -96.258503494454
   },
   {
@@ -377,7 +377,6 @@ Count: 1 of 67 scored CANDIDATE names
 - NXTC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - KVUE: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - HTCO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- KTTA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - IPXG: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - GS.PRC: ValueError: EMPTY_PROVIDER_RESPONSE
 - CCO: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
@@ -487,17 +486,9 @@ Count: 1 of 67 scored CANDIDATE names
 - PULM: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - RYET: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - BCCQ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- BDL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- BOXL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - CPAC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- FFAI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SPLIT_REQUIRES_DAILY_ACTION_AUDIT
 - GCDT: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - HOWL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
-- MCI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- MHNC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- NMI: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SVAQ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - VRNS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- WHG: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
