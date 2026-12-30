@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-30T08:42:31.958585+00:00",
+  "recorded_at": "2026-12-30T11:35:56.293064+00:00",
   "market_asof": "2026-12-29",
   "qualified_cohorts": 45,
   "all_prediction_files": 66,
-  "attempts": 252,
+  "attempts": 253,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 17771,
@@ -422,7 +422,8 @@
     "attempts/20261229T084748079125Z.json": "9e35e9b61916e63b17c2641aa9c478bb7d420f69e56509a5cf8ff1a14328ac97",
     "attempts/20261229T113313524304Z.json": "0544cface1a008b4e4d267b7cba650954aaa039a47c831010380122fe2897b30",
     "attempts/20261230T025850276254Z.json": "de9510ac02f3dfc098706c66aadb3da72179206e9a0789a23a9633d03847e168",
-    "attempts/20261230T082947734523Z.json": "d064fbd9de2d14389f199a7cd5c9ccb068205a6bd641db738f62eabed5279e5d"
+    "attempts/20261230T082947734523Z.json": "d064fbd9de2d14389f199a7cd5c9ccb068205a6bd641db738f62eabed5279e5d",
+    "attempts/20261230T111154948984Z.json": "35639320362604768be7bef01f043186e63e1d75ecb147e2aae5990d7b83900a"
   },
   "control_unchanged": {
     "cursor": 98,
@@ -538,13 +539,9 @@
       "LAWR",
       "PULM",
       "RYET",
-      "BCCQ",
-      "CPAC",
-      "GCDT",
       "HOWL",
-      "RDIB",
       "SVAQ",
-      "VRNS"
+      "INM"
     ],
     "last_session": "2026-12-29"
   },
