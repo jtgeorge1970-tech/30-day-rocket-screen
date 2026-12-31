@@ -1,9 +1,9 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2026-12-31T08:42:09.647528+00:00
-Market as-of: 2026-12-30; qualified cohorts: 45; cohort rows: 6918; attempts retained: 255.
+Audit UTC: 2026-12-31T11:43:17.169858+00:00
+Market as-of: 2026-12-30; qualified cohorts: 45; cohort rows: 6918; attempts retained: 256.
 Outcome counts: {'MATURE': 18006, 'PENDING': 8473, 'CORPORATE_ACTION_REVIEW': 170, 'MISSING_SESSIONS': 81, 'INELIGIBLE_DATA': 7860}.
-Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 125, 'selected': 237}.
+Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 124, 'selected': 237}.
 Cycle ledger: {'complete_signal_cohorts': 45, 'pending_entries': 0, 'open_positions': 32, 'closed_trades': 70, 'benchmark_pairs': 70, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
@@ -163,9 +163,7 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - RYET: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - HOWL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SVAQ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AFJK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- SITC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- VRNS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.

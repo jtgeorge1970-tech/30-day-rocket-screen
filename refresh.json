@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-30",
-  "recorded_at": "2026-12-31T08:32:19.554093+00:00",
+  "recorded_at": "2026-12-31T11:29:43.475386+00:00",
   "symbols": {
     "TLN": {
       "status": "FRESH",
@@ -1891,9 +1891,9 @@
       "bars": 220
     },
     "INM": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
       "provider_ticker": "INM",
       "latest_date": "2026-12-30",
       "bars": 543
@@ -1906,53 +1906,29 @@
       "latest_date": "2026-12-29",
       "bars": 551
     },
-    "BDL": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "BDL",
-      "latest_date": "2026-12-30",
-      "bars": 522
-    },
-    "BFS": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "BFS",
-      "latest_date": "2026-12-30",
-      "bars": 532
-    },
-    "KTN": {
-      "status": "FRESH",
-      "error": "",
-      "source": "DAILY_PROVIDER",
-      "provider_ticker": "KTN",
-      "latest_date": "2026-12-30",
-      "bars": 524
-    },
     "RDIB": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "RDIB",
-      "latest_date": "2026-12-29",
-      "bars": 542
+      "latest_date": "2026-12-30",
+      "bars": 543
     },
     "SITC": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "SITC",
-      "latest_date": "2026-12-29",
-      "bars": 541
+      "latest_date": "2026-12-30",
+      "bars": 542
     },
     "VRNS": {
-      "status": "ERROR",
-      "error": "ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE",
-      "source": "UNVERIFIED",
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
       "provider_ticker": "VRNS",
-      "latest_date": "2026-12-29",
-      "bars": 542
+      "latest_date": "2026-12-30",
+      "bars": 543
     },
     "A": {
       "status": "FRESH",
@@ -5786,6 +5762,14 @@
       "latest_date": "2026-12-30",
       "bars": 303
     },
+    "BDL": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "BDL",
+      "latest_date": "2026-12-30",
+      "bars": 522
+    },
     "BDMD": {
       "status": "FRESH",
       "error": "",
@@ -5969,6 +5953,14 @@
       "provider_ticker": "BFRG",
       "latest_date": "2026-12-30",
       "bars": 530
+    },
+    "BFS": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "BFS",
+      "latest_date": "2026-12-30",
+      "bars": 532
     },
     "BFST": {
       "status": "FRESH",
@@ -19369,6 +19361,14 @@
       "provider_ticker": "KTCC",
       "latest_date": "2026-12-30",
       "bars": 525
+    },
+    "KTN": {
+      "status": "FRESH",
+      "error": "",
+      "source": "DAILY_PROVIDER",
+      "provider_ticker": "KTN",
+      "latest_date": "2026-12-30",
+      "bars": 524
     },
     "KTTA": {
       "status": "FRESH",
