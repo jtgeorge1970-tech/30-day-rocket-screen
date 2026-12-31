@@ -1,21 +1,21 @@
 # OFTS daily research
 
 Market session: 2026-12-30
-Selected: 237; refreshed: 124; refresh errors: 120
-Qualified prediction cohorts saved: 45; current coverage: 124/237
+Selected: 237; refreshed: 125; refresh errors: 116
+Qualified prediction cohorts saved: 45; current coverage: 125/237
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 170, 'INELIGIBLE_DATA': 7860, 'MATURE': 18006, 'MISSING_SESSIONS': 81, 'PENDING': 8473}
-Cycle fingerprints saved: 102/237
+Cycle fingerprints saved: 103/237
 Signal states: BUY=0, SELL=0, NO_TRADE=237
 Cycle ledger: pending entries=0; open positions=32; closed trades=70; SPY pairs=70
 Cycle-speed report card: READY; closed forward trades=70; groups=['MEDIUM_11_TO_25', 'SLOW_OVER_25']
 Score scale: theoretical 0-100; observed 11.454105412888438-62.95390173730855; validated BUY threshold=NONE
-Score distribution: {'BELOW_40': 10, '40_TO_49_999': 40, '50_TO_59_999': 47, '60_TO_69_999': 5, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
+Score distribution: {'BELOW_40': 10, '40_TO_49_999': 41, '50_TO_59_999': 47, '60_TO_69_999': 5, '70_TO_79_999': 0, '80_TO_89_999': 0, '90_TO_100': 0}
 System actionability gate: RESEARCH_ONLY_NO_GO; OUT_OF_SAMPLE_PREDICTIVE_VALIDATION_NOT_VERIFIED
 Production approval: NO. These are quality scores, not BUY signals.
 Experimental recent viability v0.5: last three minor swings, last three UP legs, old-outlier dominance, peak/trough spacing 10-40 sessions, adjacent 3-vs-3 amplitude/cadence, and hypothetical capture after costs; NOT validated.
-Experimental viable REVIEW=2; viability NO_TRADE=97
+Experimental viable REVIEW=2; viability NO_TRADE=98
 Experimental swing-health v0.1: last-four-leg stability and lower-high/lower-low deterioration (NOT validated for trading).
-Experimental swing-health NO_TRADE=58; REVIEW=44; INSUFFICIENT=43
+Experimental swing-health NO_TRADE=58; REVIEW=45; INSUFFICIENT=43
 Forward returns use next-session open, exclude dividends, and assume 0.20% round-trip costs.
 Overlapping observations are not independent trades. No portfolio win rate or drawdown claim.
 
@@ -48,7 +48,7 @@ Overlapping observations are not independent trades. No portfolio win rate or dr
 | VCTR | 54.121 | CANDIDATE | NO_TRADE | STABLE_UPTREND | 5.667756296185522 | [16.17, 3.51, 5.67] | [7.26, 8.65, 12.8] | 0.6551381787296039 | 2 | WATCH_2_OF_3 | [17, 3, 7] | [18, 4, 3] | [11, 10, 6] | [16, 12, 4] | 1.2916666666666667 | DISSIPATING | False | 5.667756296185522 | 7.916076245739762 | WATCH | NO_TRADE | RISING | RISING | 43 | 15.105416942083433 | MEDIUM |
 
 ## Experimental recent-swing review shortlist (NOT BUY signals)
-Count: 2 of 73 scored CANDIDATE names
+Count: 2 of 74 scored CANDIDATE names
 | Symbol | Quality score | Last 3 swings % | Last 3 UP % | Prior 3 UP % | UP ratio | >=5% count | Peak gaps | Prior peak gaps | Trough gaps | Prior trough gaps | Cadence ratio | Historical avg % |
 |---|---:|---:|---|---|---:|---:|---|---|---|---|---:|---:|
 | NEXT | 55.298 | 15.331013058028265 | [24.87, 12.76, 15.33] | [4.5, 8.24, 4.16] | 3.4099898242852125 | 3 | [10, 8, 14] | [6, 18, 8] | [11, 10, 16] | [18, 10, 5] | 1.175 | 11.072777888667392 |
@@ -487,11 +487,7 @@ Count: 2 of 73 scored CANDIDATE names
 - RYET: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - HOWL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SVAQ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AFJK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- BDL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- BFS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- KTN: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - RDIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SITC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - VRNS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE

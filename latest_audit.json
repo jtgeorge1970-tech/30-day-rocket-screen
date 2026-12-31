@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2026-12-31T03:16:37.078756+00:00",
+  "recorded_at": "2026-12-31T08:42:09.647528+00:00",
   "market_asof": "2026-12-30",
   "qualified_cohorts": 45,
   "all_prediction_files": 67,
-  "attempts": 254,
+  "attempts": 255,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 18006,
@@ -425,7 +425,8 @@
     "attempts/20261230T025850276254Z.json": "de9510ac02f3dfc098706c66aadb3da72179206e9a0789a23a9633d03847e168",
     "attempts/20261230T082947734523Z.json": "d064fbd9de2d14389f199a7cd5c9ccb068205a6bd641db738f62eabed5279e5d",
     "attempts/20261230T111154948984Z.json": "35639320362604768be7bef01f043186e63e1d75ecb147e2aae5990d7b83900a",
-    "attempts/20261231T030151463518Z.json": "8f8967d081fd24ceda1ba8c80ba66691417b4c89f5a3b6714ea9ab8422280a8f"
+    "attempts/20261231T030151463518Z.json": "8f8967d081fd24ceda1ba8c80ba66691417b4c89f5a3b6714ea9ab8422280a8f",
+    "attempts/20261231T083219554093Z.json": "82737f60acb6b1d37381259e84da20d356f3f5ee13e40eeb5d739d670ccc9068"
   },
   "control_unchanged": {
     "cursor": 198,
@@ -542,11 +543,7 @@
       "RYET",
       "HOWL",
       "SVAQ",
-      "INM",
       "AFJK",
-      "BDL",
-      "BFS",
-      "KTN",
       "RDIB",
       "SITC",
       "VRNS"
@@ -558,7 +555,7 @@
     "required_stale": [
       "NXTC"
     ],
-    "fresh": 124,
+    "fresh": 125,
     "selected": 237
   },
   "cycle_summary": {
