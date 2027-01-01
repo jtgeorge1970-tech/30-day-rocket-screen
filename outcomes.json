@@ -388738,9 +388738,14 @@
     "score": 25.84708716189606,
     "classification": "CANDIDATE",
     "model_hash": "a6ecf528ef92f072a3b6060380e01465574677be19e3fa4c75e4bcc7ae79519b",
-    "status": "MISSING_SESSIONS",
+    "status": "MATURE",
     "entry_date": "2026-12-03",
-    "end_date": "2026-12-31"
+    "end_date": "2026-12-31",
+    "gross_price_return_pct": -21.521032113272742,
+    "net_assumed_return_pct": -21.72103211327274,
+    "adverse_excursion_pct": -31.310680438790495,
+    "benchmark_price_return_pct": -1.3217845811086537,
+    "excess_gross_pct": -20.199247532164087
   },
   {
     "symbol": "SOS",

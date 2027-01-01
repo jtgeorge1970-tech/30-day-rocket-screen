@@ -1,9 +1,9 @@
 # OFTS saved-evidence report card
 
-Audit UTC: 2027-01-01T03:23:03.038441+00:00
-Market as-of: 2026-12-31; qualified cohorts: 45; cohort rows: 6918; attempts retained: 257.
-Outcome counts: {'MATURE': 18246, 'PENDING': 8229, 'CORPORATE_ACTION_REVIEW': 172, 'MISSING_SESSIONS': 83, 'INELIGIBLE_DATA': 7860}.
-Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 124, 'selected': 238}.
+Audit UTC: 2027-01-01T09:02:39.327333+00:00
+Market as-of: 2026-12-31; qualified cohorts: 45; cohort rows: 6918; attempts retained: 258.
+Outcome counts: {'MATURE': 18247, 'PENDING': 8229, 'CORPORATE_ACTION_REVIEW': 172, 'MISSING_SESSIONS': 82, 'INELIGIBLE_DATA': 7860}.
+Saved-data freshness gate: {'passed': False, 'required_stale': ['NXTC'], 'fresh': 125, 'selected': 238}.
 Cycle ledger: {'complete_signal_cohorts': 45, 'pending_entries': 0, 'open_positions': 32, 'closed_trades': 70, 'benchmark_pairs': 70, 'review_trades': 0}.
 Validated BUY threshold: NONE. Production gate: RESEARCH_ONLY_NO_GO.
 Hypothetical next-open entry, price returns excluding dividends, 0.20% round-trip costs.
@@ -13,7 +13,7 @@ Rejected candidates are controls. Overlapping horizons are not independent trade
 |---|---:|---:|---:|---:|---|
 | 5 | 5321 | 0 | 1572 | 25 | 2026-10-16 |
 | 10 | 5292 | 0 | 1572 | 54 | 2026-10-23 |
-| 20 | 4422 | 840 | 1572 | 84 | 2026-11-06 |
+| 20 | 4423 | 840 | 1572 | 83 | 2026-11-06 |
 | 30 | 3211 | 2043 | 1572 | 92 | 2026-11-20 |
 | 60 | 0 | 5346 | 1572 | 0 | 2027-01-06 |
 
@@ -163,23 +163,11 @@ Score distribution: {'theoretical_scale_min': 0, 'theoretical_scale_max': 100, '
 - RYET: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - HOWL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SVAQ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- INM: ValueError: EMPTY_PROVIDER_RESPONSE
 - AFJK: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - ASPC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- BCCQ: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- BDL: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- BRAG: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- CET: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- FTRA: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- IPVV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - MERC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
-- MHNC: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- MPV: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- SAGU: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - SKK: ValueError: EMPTY_PROVIDER_RESPONSE
-- SOS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
 - TRIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - VRNS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
-- XPON: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 
 Immutable predictions, signals, fingerprints and attempts verified unchanged; rotation cursor unchanged.
