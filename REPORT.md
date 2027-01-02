@@ -1,7 +1,7 @@
 # OFTS daily research
 
 Market session: 2026-12-31
-Selected: 238; refreshed: 125; refresh errors: 118
+Selected: 238; refreshed: 125; refresh errors: 119
 Qualified prediction cohorts saved: 45; current coverage: 125/238
 Outcome counts: {'CORPORATE_ACTION_REVIEW': 172, 'INELIGIBLE_DATA': 7860, 'MATURE': 18247, 'MISSING_SESSIONS': 82, 'PENDING': 8229}
 Cycle fingerprints saved: 93/238
@@ -492,3 +492,4 @@ Count: 1 of 72 scored CANDIDATE names
 - SKK: ValueError: EMPTY_PROVIDER_RESPONSE
 - TRIB: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_EMPTY
 - VRNS: ValueError: LATEST_SESSION_MISSING | 15m: ValueError: INTRADAY_SESSION_INCOMPLETE
+- YHNA: ValueError: EMPTY_PROVIDER_RESPONSE

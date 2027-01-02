@@ -1,9 +1,9 @@
 {
-  "recorded_at": "2027-01-01T11:56:47.387796+00:00",
+  "recorded_at": "2027-01-02T03:15:14.071033+00:00",
   "market_asof": "2026-12-31",
   "qualified_cohorts": 45,
   "all_prediction_files": 68,
-  "attempts": 259,
+  "attempts": 260,
   "cohort_rows": 6918,
   "outcome_counts": {
     "MATURE": 18247,
@@ -431,7 +431,8 @@
     "attempts/20261231T112943475386Z.json": "76221b133276ce377b09d54d1a5574e576c16b8d2962d04c7e4f5a36e3df5c89",
     "attempts/20270101T031124300122Z.json": "5b22bf8c8ecc9c6e965afbbcfedb3beee3177b20175f5bc961e53662a3222e73",
     "attempts/20270101T085306673618Z.json": "5497748b1944dfd94c70b13eb00701c11222576ca5704ea53cb7a22be49d8f4b",
-    "attempts/20270101T114533202930Z.json": "52edd1d067727c358b13b7cb4f696593bc10b33738d9a3b70565e8656fbebbad"
+    "attempts/20270101T114533202930Z.json": "52edd1d067727c358b13b7cb4f696593bc10b33738d9a3b70565e8656fbebbad",
+    "attempts/20270102T025424241036Z.json": "781e62a16621b344c64b174e80518073a31d8b2adcf3e0c2481d84e00620ba3c"
   },
   "control_unchanged": {
     "cursor": 298,
@@ -553,7 +554,8 @@
       "MERC",
       "SKK",
       "TRIB",
-      "VRNS"
+      "VRNS",
+      "YHNA"
     ],
     "last_session": "2026-12-31"
   },
