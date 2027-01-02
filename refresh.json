@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-31",
-  "recorded_at": "2027-01-02T02:54:24.241036+00:00",
+  "recorded_at": "2027-01-02T08:23:11.905701+00:00",
   "symbols": {
     "TLN": {
       "status": "FRESH",
@@ -1945,6 +1945,14 @@
       "provider_ticker": "VRNS",
       "latest_date": "2026-12-30",
       "bars": 543
+    },
+    "YHNA": {
+      "status": "ERROR",
+      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
+      "source": "UNVERIFIED",
+      "provider_ticker": "YHNA",
+      "latest_date": "2026-12-31",
+      "bars": 537
     },
     "A": {
       "status": "FRESH",
@@ -35729,14 +35737,6 @@
       "provider_ticker": "YHGJ",
       "latest_date": "2026-12-31",
       "bars": 522
-    },
-    "YHNA": {
-      "status": "ERROR",
-      "error": "ValueError: EMPTY_PROVIDER_RESPONSE",
-      "source": "UNVERIFIED",
-      "provider_ticker": "YHNA",
-      "latest_date": "2026-12-31",
-      "bars": 537
     },
     "YI": {
       "status": "FRESH",
